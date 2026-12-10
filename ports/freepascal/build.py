@@ -24,6 +24,9 @@ def build(program=None):
         if os.name=='nt':
             # FPC 3.2.2 looks for libSDL2.a rather than MinGW's .dll.a suffix.
             shutil.copy2(prefix/'lib/libSDL2.dll.a',OUT/'obj/libSDL2.a')
+            crt=Path(subprocess.check_output([compiler,'-print-file-name=libmsvcrt.a'],text=True).strip())
+            if not crt.is_file():raise SystemExit('MinGW MSVCRT import library is required')
+            shutil.copy2(crt,OUT/'obj/libmsvcrt.a')
             cflags+=['-D__USE_MINGW_ANSI_STDIO=0']
     else:
         cflags=shlex.split(subprocess.check_output(['sdl2-config','--cflags'],text=True))
