@@ -34,7 +34,13 @@ def main():
         folder=Path(temporary);stage=folder/name;stage.mkdir()
         exe=stage/('vampyr.exe'if system=='Windows'else'vampyr')
         shutil.copy2(OUT/'bin'/exe.name,exe)
-        shutil.copytree(ROOT/'assets/original',stage/'data',ignore=shutil.ignore_patterns('.DS_Store'))
+        (stage/'data').mkdir()
+        manifest=json.loads((ROOT/'original/manifest.json').read_text())
+        for entry in manifest['assets']:
+            source=ROOT/entry['path']
+            if hashlib.sha256(source.read_bytes()).hexdigest()!=entry['sha256']:
+                raise SystemExit('Original asset changed: '+entry['path'])
+            shutil.copy2(source,stage/'data'/source.name)
         licenses=stage/'licenses';licenses.mkdir()
         shutil.copy2(ROOT/'LICENSE.md',stage/'LICENSE.md')
         shutil.copytree(ROOT/'licenses',licenses,dirs_exist_ok=True)
@@ -89,7 +95,7 @@ def main():
         replay.write_text(f'R 4A\nS {picture}\nP 51\nR 59\n')
         env.update(SDL_VIDEODRIVER='dummy',SDL_AUDIODRIVER='dummy',VAMPYR_FAST='1',VAMPYR_REPLAY=str(replay))
         if system=='Windows':
-            env['PATH']=str(stage)+os.pathsep+str(Path(env['SystemRoot'])/'System32')
+            env['PATH']=str(stage)+os.pathsep+str(Path(os.environ['SystemRoot'])/'System32')
         run([launch,'--saves',saves,'--mute'],env=env,cwd=folder,timeout=60)
         assert picture.read_bytes()[:2]==b'BM','Packaged game did not render'
         if system=='Linux':
