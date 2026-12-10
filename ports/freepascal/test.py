@@ -39,9 +39,10 @@ def environment():
 
 def hexes(data):return' '.join(f'{b:02X}'for b in data)
 
-def replay(exe,folder,name,lines,saves,expected=0,window=False):
+def replay(exe,folder,name,lines,saves,expected=0,window=False,trace=False):
     path=folder/(name+'.replay');path.write_text('\n'.join(lines)+'\n')
     env=environment();env['VAMPYR_REPLAY']=str(path)
+    if trace:env['VAMPYR_TRACE']='1'
     if window:env.pop('SDL_VIDEODRIVER',None)
     result=run([exe,'--assets',ROOT/'assets/original','--saves',saves],env,expected)
     (folder/(name+'.log')).write_text(result.stdout+result.stderr)
@@ -65,6 +66,9 @@ def main():
     story_source=OUT/'story_scenarios.pas'
     story_source.write_text(source.split(marker)[0]+'\n'+(PORT/'tests/story.inc').read_text())
     story=compile_program(story_source)
+    rejection_source=OUT/'rejection_scenario.pas'
+    rejection_source.write_text(source.split(marker)[0]+'\n'+(PORT/'tests/rejection.inc').read_text())
+    rejection=compile_program(rejection_source)
     game=compile_program()
     checks=[]
     with tempfile.TemporaryDirectory(prefix='native tests ',dir=OUT)as temporary:
@@ -107,8 +111,21 @@ def main():
         result=replay(story,folder,'story',['R 4A','P 20'],story_saves)
         assert 'PASS: complete ending animation'in result.stdout
         ended=(story_saves/'PLAYER.SAV').read_bytes()
-        assert len(ended)==77 and ended[61:63]==bytes([43,42])and ended[60]==0
+        assert len(ended)==77 and ended[61:63]==bytes([43,42])and ended[51]==0
         print(result.stdout.strip());checks.append('five quest rewards, resurrection and complete ending scenario')
+        result=replay(rejection,folder,'rejection',['R 4A','R 20'],story_saves)
+        assert 'Rejection scenario ready'in result.stdout
+        assert(story_saves/'PLAYER.SAV').read_bytes()==ended
+        print('PASS: unfavorable judgment, permanent-death animation and exit prompt');checks.append('permanent death and exit')
+        dead_saves=folder/'dead saves';dead_saves.mkdir()
+        dead=bytearray(player);dead[15:17]=b'\0\0'
+        (dead_saves/'PLAYER.SAV').write_bytes(dead)
+        heaven=folder/'heaven.bmp'
+        result=replay(game,folder,'death-transition',['R 4A','P 00 4D','S '+str(heaven),'P 51','R 59'],dead_saves,trace=True)
+        assert 'after.map'in result.stderr.lower(),'main game did not enter the afterlife'
+        screenshot(heaven)
+        assert(dead_saves/'PLAYER.SAV').read_bytes()==dead
+        print('PASS: real main-loop death transition to the afterlife');checks.append('main-loop death transition')
         if '--window' in sys.argv:
             picture=folder/'native-window.bmp'
             replay(game,folder,'native-window',['R 4A','S '+str(picture),'P 51','R 59'],saves,window=True)

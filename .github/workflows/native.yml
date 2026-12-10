@@ -67,7 +67,7 @@ jobs:
           path: dist/*-windows-*.zip
           if-no-files-found: error
   macos:
-    runs-on: macos-14
+    runs-on: macos-15
     env:
       SDL2_PREFIX: ${{ github.workspace }}/build/sdl2
     steps:

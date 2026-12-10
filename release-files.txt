@@ -114,6 +114,7 @@ ports/freepascal/src/WORLD.PAS
 ports/freepascal/test.py
 ports/freepascal/tests/combat_smoke.pas
 ports/freepascal/tests/contracts.pas
+ports/freepascal/tests/rejection.inc
 ports/freepascal/tests/story.inc
 ports/freepascal/vendor/sdl-bgi/LICENSE
 ports/freepascal/vendor/sdl-bgi/SDL2_bgi.c
