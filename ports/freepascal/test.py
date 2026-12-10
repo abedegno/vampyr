@@ -107,7 +107,7 @@ def main():
     checks.append('original assets unchanged')
     report={'status':'passed','platform':platform.system(),'machine':platform.machine(),
             'compiler':subprocess.check_output(['fpc','-iV'],text=True).strip(),
-            'sdl2':subprocess.check_output(['sdl2-config','--version'],text=True).strip(),'checks':checks}
+            'sdl2':('2.32.10 (pinned runtime)'if os.environ.get('SDL2_PREFIX')else subprocess.check_output(['sdl2-config','--version'],text=True).strip()),'checks':checks}
     (OUT/'verification.json').write_text(json.dumps(report,indent=2)+'\n')
     print('PASS: all native tests; original assets unchanged')
 

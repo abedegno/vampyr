@@ -9,21 +9,28 @@ OUT=ROOT/'build/freepascal'
 def run(argv):
     subprocess.run([str(a)for a in argv],cwd=ROOT,check=True)
 def build(program=None):
-    for name in ['fpc','cc','ar','sdl2-config']:
+    compiler=os.environ.get('CC','cc')
+    for name in ['fpc',compiler,'ar']+([]if os.environ.get('SDL2_PREFIX')else['sdl2-config']):
         if not shutil.which(name):raise SystemExit(f'{name} is required; see ports/freepascal/README.md')
     lock=json.loads((PORT/'dependencies.lock.json').read_text())
     vendor=PORT/'vendor/sdl-bgi'
     for name,sha in lock['files'].items():
         if hashlib.sha256((vendor/name).read_bytes()).hexdigest()!=sha:raise SystemExit('Vendored SDL_bgi changed: '+name)
     for name in ['obj','units','bin']:(OUT/name).mkdir(parents=True,exist_ok=True)
-    cflags=shlex.split(subprocess.check_output(['sdl2-config','--cflags'],text=True))
-    libs=shlex.split(subprocess.check_output(['sdl2-config','--libs'],text=True))
+    if os.environ.get('SDL2_PREFIX'):
+        prefix=Path(os.environ['SDL2_PREFIX']).resolve()
+        cflags=['-I'+str(prefix/'include/SDL2')]
+        libs=['-L'+str(prefix/'lib'),'-lSDL2']
+        if os.name=='nt':libs+=['-lmsvcrt']
+    else:
+        cflags=shlex.split(subprocess.check_output(['sdl2-config','--cflags'],text=True))
+        libs=shlex.split(subprocess.check_output(['sdl2-config','--libs'],text=True))
     # Some installations return only include/SDL2; the upstream header includes SDL2/SDL.h.
     for flag in list(cflags):
         if flag.startswith('-I') and Path(flag[2:]).name=='SDL2':cflags+=['-I'+str(Path(flag[2:]).parent)]
     objects=[]
     for path in [vendor/'SDL2_bgi.c',PORT/'native/platform.c']:
-        obj=OUT/'obj'/(path.stem+'.o');run(['cc','-std=c99','-O2','-fPIC','-I'+str(vendor),*cflags,'-c',path,'-o',obj]);objects.append(obj)
+        obj=OUT/'obj'/(path.stem+'.o');run([compiler,'-std=c99','-O2','-fPIC','-I'+str(vendor),*cflags,'-c',path,'-o',obj]);objects.append(obj)
     run(['ar','rcs',OUT/'obj/libvampyr_native.a',*objects])
     source=Path(program).resolve()if program else PORT/'src/VAMPYR.PAS'
     exe=OUT/'bin'/(source.stem.lower()+('.exe'if os.name=='nt'else''))
@@ -34,6 +41,9 @@ def build(program=None):
         elif flag.startswith('-Wl,'):opts+=['-k'+v for v in flag[4:].split(',')]
         elif flag.startswith('-l'):opts+=['-k'+flag]
         else:opts+=['-k'+flag]
-    run([*opts,source]);return exe
+    run([*opts,source])
+    if os.name=='nt' and os.environ.get('SDL2_PREFIX'):
+        shutil.copy2(prefix/'bin/SDL2.dll',exe.parent/'SDL2.dll')
+    return exe
 if __name__=='__main__':
     print(build(sys.argv[1]if len(sys.argv)>1 else None))
