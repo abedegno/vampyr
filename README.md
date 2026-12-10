@@ -54,6 +54,12 @@ Equivalent `make verify`, `make build`, and `make check` targets are available.
 
 ## Native Free Pascal version
 
+Download a native preview from [Releases](https://github.com/abedegno/vampyr/releases).
+Native ZIPs include SDL2 and the unchanged original assets. On Linux run
+`./play.sh`; on macOS run `./vampyr`; on Windows launch `vampyr.exe`.
+Linux packages target Ubuntu 24.04 or a compatible newer glibc system. macOS
+packages use ad-hoc signatures and are not notarized.
+
 Install Free Pascal, a C compiler, and SDL2 development files, then run:
 
 ```sh
@@ -64,7 +70,9 @@ build/freepascal/bin/vampyr --assets assets/original
 This runs natively, without DOSBox or Borland tools. Saves use a separate writable
 user directory. [Native build/run instructions](ports/freepascal/README.md) cover
 options, tests, and current platform validation. `make native-test` exercises
-character creation, world/castle loading, saving and combat with SDL dummy devices.
+character creation, world/castle loading, saving, combat, quest rewards,
+resurrection and ending scenarios with SDL dummy devices. A full story
+playthrough remains pending; the native release is a preview.
 The main branch contains the native port; `v0.1.0` remains the preservation baseline.
 
 ## Releases

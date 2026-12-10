@@ -51,6 +51,18 @@ source bundle without relying on any earlier build directories or generated OBJ.
 
 ## Publishing
 
+For native releases, run the matrix in `.github/workflows/native.yml`. Each job
+builds pinned SDL2, runs the native scenarios, tests a relocated package and
+uploads a ZIP. See `ports/freepascal/README.md` for local reproduction. Download
+the artifacts from the workflow run on the tagged commit and attach them with
+the preservation source/DOS archives and their reports. Regenerate the external
+`SHA256SUMS` to cover all release assets. The per-package inventory covers its
+executable, bundled runtime, original assets and notices.
+
+Version 0.2.0 is a native preview and should be marked as a GitHub prerelease
+until a complete story playthrough has been validated. Fixture scenarios cover
+quest rewards, resurrection and ending, but do not replace a full playthrough.
+
 Tag the reviewed commit as `v0.1.0` and attach the four artifacts to its GitHub
 release. The public repository and initial release are under
 `https://github.com/abedegno/vampyr`.

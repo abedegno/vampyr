@@ -4,9 +4,8 @@ A playable native port of the complete recovered game, using Free Pascal's Turbo
 Pascal mode and the existing SDL_bgi 3.0.4 implementation of BGI drawing and fonts.
 No DOS emulator, Borland compiler, BGI driver, or converted game assets are needed.
 
-The port runs on macOS/Apple Silicon and has a Linux build/test workflow. SDL2
-and SDL_bgi also target Windows, but this repository's Windows toolchain and
-packaging have not yet been validated. The recovered DOS reference in
+The port has Windows, Linux and macOS build/test workflows, including portable
+packages with a pinned SDL2 runtime and original assets. The recovered DOS reference in
 `original/` and its byte-matching release remain separate.
 
 ## Build
@@ -86,6 +85,8 @@ and audio backends. They check:
 - Loading a save and entering the castle with its map and encounter records.
 - A real ranged combat, victory, experience, and loot prompts.
 - Truncated save rejection and preservation of all original asset hashes.
+- All five quest rewards, duplicate claims, afterlife loading and resurrection.
+- The complete ending animation and post-ending save, using fixture state.
 
 Screenshots and `verification.json` are written under `build/freepascal/`.
 Compile logs are retained there. Add `--window` to also open and test a real
@@ -116,8 +117,37 @@ requires a little-endian target and rejects big-endian compilation explicitly.
 A native runtime uses Free Pascal arithmetic and random-number facilities; it
 is not claimed to reproduce the DOS executable's instruction or random stream.
 Gameplay branches and data are retained, with the native scenarios above tested.
-A complete story/ending playthrough and Windows build validation remain future
-validation work.
+A complete story playthrough remains future validation work. Late-game scenarios
+exercise the real recovered procedures with prepared state; they do not validate
+every intervening map, encounter or route.
+
+## Portable packages
+
+CI uses Free Pascal 3.2.2, a native C compiler and SDL2 2.32.10 built from its
+checksum-pinned source archive. On Windows it selects 64-bit FPC from Lazarus
+3.8 and the matching MSYS2 MINGW64 GCC toolchain. The workflow records the exact
+setup commands. Python 3.12 and CMake are required for this packaging path.
+
+```sh
+python3 ports/freepascal/runtime.py
+export SDL2_PREFIX="$PWD/build/sdl2"
+# Linux also needs: export LD_LIBRARY_PATH="$SDL2_PREFIX/lib"
+python3 ports/freepascal/test.py
+python3 ports/freepascal/package.py
+```
+
+In PowerShell use `$env:SDL2_PREFIX="$PWD/build/sdl2"` and set `CC` to your
+64-bit MinGW GCC executable. Put its `ar` and `mingw32-make` on PATH.
+
+Packages include SDL2, its license, game notices, original assets and a SHA256SUMS
+inventory. The packaging gate runs the copied game from an unrelated directory,
+without development library search paths. Windows drops compiler directories
+from PATH. macOS library paths are rewritten relative to the executable and
+binaries receive ad-hoc signatures; they are not notarized. Linux uses `play.sh`
+to select the included SDL2; system libraries must be compatible with the Ubuntu
+24.04 CI build. SDL2 uses the host window and audio services. Native binary byte
+identity across compiler/OS versions is not claimed; the original Turbo Pascal
+build retains its separate byte-match gate.
 
 ## Licensing
 

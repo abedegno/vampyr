@@ -88,6 +88,8 @@ def main():
         replay=folder/'package.replay';picture=folder/'package.bmp'
         replay.write_text(f'R 4A\nS {picture}\nP 51\nR 59\n')
         env.update(SDL_VIDEODRIVER='dummy',SDL_AUDIODRIVER='dummy',VAMPYR_FAST='1',VAMPYR_REPLAY=str(replay))
+        if system=='Windows':
+            env['PATH']=str(stage)+os.pathsep+str(Path(env['SystemRoot'])/'System32')
         run([launch,'--saves',saves,'--mute'],env=env,cwd=folder,timeout=60)
         assert picture.read_bytes()[:2]==b'BM','Packaged game did not render'
         if system=='Linux':
