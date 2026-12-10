@@ -89,7 +89,7 @@ static void load_replay(void) {
     if(r->mode=='W'){r->count=atoi(line+1);if(r->count<1||r->count>10000){fprintf(stderr,"Invalid replay wait\n");exit(2);}}
     else if(r->mode=='S') {
       char *p=line+1;while(isspace((unsigned char)*p))p++;
-      p[strcspn(p,"\r\n")]=0;snprintf(r->path,sizeof(r->path),"%s",p);
+      p[strcspn(p,"\r\n")]=0;SDL_snprintf(r->path,sizeof(r->path),"%s",p);
     } else if(r->mode=='R'||r->mode=='P') {
       char *p=line+1,*end;
       while(1){unsigned long n=strtoul(p,&end,16);if(end==p)break;
