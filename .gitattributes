@@ -1,0 +1,7 @@
+* text=auto eol=lf
+assets/original/** binary
+original/src/*.PAS -text
+*.OBJ -text
+*.png -text
+*.webp -text
+licenses/game-original-notice.txt -text -diff

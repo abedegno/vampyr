@@ -1,0 +1,14 @@
+{
+  "profile": "Turbo Pascal 5.5",
+  "files": {
+    "EGAVGA.BGI": "190307b996f1977f5a9acd684b35b90b347a6fea577ece75b858586b42ad1e85",
+    "GRAPH.TPU": "434823b34baf0f5f7b659a8e66c4fa43d0cdc0e2afc322a51d5a41ee6b3521e0",
+    "TPC.EXE": "3155758683fc993653ad7076a0fa2b7d269d8838f4725f424b791f43dc56a909",
+    "TURBO.TPL": "98d24b53817139cb83b7f4ed2723de103772af93a43c9e1e9d8d6d01298b6949"
+  },
+  "generated_object_sha256": "a9b7100aae53376b51bb300709b592837db0670bb39cc11db9321c5a9e813cac",
+  "exhume": {
+    "repository": "https://github.com/abedegno/Exhume.git",
+    "revision": "9ca322b24029dc4ec2e43da343365f71f3d8f41f"
+  }
+}

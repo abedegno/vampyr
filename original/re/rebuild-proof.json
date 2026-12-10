@@ -1,0 +1,69 @@
+{
+  "verified_at_utc": "2026-12-10T22:10:19.971295+00:00",
+  "reference": "assets/original/VAMPYR.EXE",
+  "rebuilt": "build/tp/rebuild/VAMPYR.EXE",
+  "file_size": 180592,
+  "sha256": "efcb03d74aa640742afbcdfdae4ac036ddd0a28d5f583e8cb25f6f534a579e95",
+  "differing_file_bytes": 0,
+  "header_bytes": 16144,
+  "relocation_entries": 4026,
+  "header_identical": true,
+  "relocations_identical": true,
+  "loaded_image_identical": true,
+  "source_language": "Turbo Pascal 5.5",
+  "compiler_files": {
+    "toolchain/tp55/TPC.EXE": "3155758683fc993653ad7076a0fa2b7d269d8838f4725f424b791f43dc56a909",
+    "toolchain/tp55/TURBO.TPL": "98d24b53817139cb83b7f4ed2723de103772af93a43c9e1e9d8d6d01298b6949",
+    "toolchain/tp55/GRAPH.TPU": "434823b34baf0f5f7b659a8e66c4fa43d0cdc0e2afc322a51d5a41ee6b3521e0"
+  },
+  "toolkit_revision": "9ca322b24029dc4ec2e43da343365f71f3d8f41f",
+  "source_files": {
+    "original/src/BGIDRVR.PAS": "24c58fd98b29f22a914d7aec0307586f252dc2ed9f110d6c9af35fda98e4e7f3",
+    "original/src/COMBAT.PAS": "7bf1ffe7ef762e8c509b3c42c437f1ab374ab4ea2998b207904f83f0dbb83edb",
+    "original/src/GAMEIO.PAS": "ee066b701c425185e9f150777fcf97dc57ba815551f6c8b29cb188f8c1672fda",
+    "original/src/GLOBALS.PAS": "6580c783251b1f82e396faf2e2546146c27400bf71afcc28606bf1a37bfa8678",
+    "original/src/MONSTERS.PAS": "dc55877145bf5891636897af7ac8af271a1a25b01c116927edf80d93065460b1",
+    "original/src/MUSIC.PAS": "22ab58abf2066f14738c206c8aa137324d67fea85e4d221d4a71f80d6f3d8dca",
+    "original/src/SHOPS.PAS": "463be2af828b8b45e1b58b8789e865ff5645eb369dbc3a9a7059d33c0ccfebe8",
+    "original/src/TEXTIO.PAS": "878299d6f60a0e31447bf3629f0daaa1c272aef2810e0046439041367d73902d",
+    "original/src/TITLE.PAS": "3ebc832e54c96c6d695de310ab4f3df9ea8a1d81a797de849fcc496b1315fab4",
+    "original/src/VAMPYR.PAS": "25b53400e6a2ae11f1cb7433aca79f1eca0ad074f76734a5c100b04eabe5bb69",
+    "original/src/WORLD.PAS": "10436499a258cbf584983ed4d593025d37868e51ea48209b649a206a46469457"
+  },
+  "verification": {
+    "command": "python3 tools/Exhume/tools/gate.py check --all --fail-test",
+    "exit_code": 0,
+    "compilation_units": 9,
+    "registered_routines_matched": 92,
+    "registered_routines_total": 92,
+    "application_code_and_pool_bytes": 136153,
+    "mutation_detected": true,
+    "full_exact_rebuild_passed": true
+  },
+  "source_notes": [
+    "Routine, unit and field names are inferred; naming evidence is recorded in re/source-names.json.",
+    "Natural Pascal variables and records preserve original data offsets; small variant records retain overlapping array views.",
+    "Conventional Turbo Pascal formatting and descriptive identifiers preserve the entire original executable.",
+    "The Borland runtime and stock EGAVGA graphics driver are toolchain dependencies.",
+    "Named constants and corrected X/Y coordinates preserve the byte-exact executable. All pre-existing Pascal string literals are unchanged.",
+    "Quest completion/reward flags, the victory flag, effect timer, backpack slots, monster abilities and treasure classes have evidence-backed names. See re/state-semantics.json and docs/state-semantics.md."
+  ],
+  "humanized_source": true,
+  "generated_driver_object": {
+    "path": "original/src/EGAVGA.OBJ",
+    "sha256": "a9b7100aae53376b51bb300709b592837db0670bb39cc11db9321c5a9e813cac",
+    "distributed": false
+  },
+  "release_validation": {
+    "version": "0.1.0",
+    "clean_source_archive_rebuild": true,
+    "compiler_inputs": "original/toolchain.lock.json",
+    "manifest": "original/manifest.json",
+    "host_platform": "Darwin",
+    "command": "python3 tools/release.py check --toolchain /path/to/supplied/tp55",
+    "registered_routines_matched": 92,
+    "application_bytes_matched": 136153,
+    "entire_executable_bytes_identical": 180592,
+    "toolchain_binaries_distributed": false
+  }
+}

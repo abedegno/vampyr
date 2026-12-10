@@ -1,0 +1,21 @@
+                                   LISENSE
+
+  By using this product, you are accepting a number of licensing terms:
+  1) No one may modify Vampyr: The Talisman of Invocation for any reason, in
+     any way, including but not limited to decompiling, recompiling, patching,
+     and disassembling.
+  2) Vampyr: The Talisman of Invocation must be copied in unmodified form and
+     distributed with all of its files together.
+  3) No copying fee of any type may be charged other than basic fees for the
+     cost of the copying medium.
+  4) The authors of Vampyr: The Talisman of Invocation are not liable for any
+     damages to hardware or software with the use of this program.
+
+
+
+
+Additional statement from the same original document:
+Vampyr: The Talisman of Invocation is distributed as public domain
+software, meaning that the authors do not expect anything in return.  We did
+it mainly because we wanted to prove to ourselves that we are capable of doing
+some big-time programming if we put our minds to it.  

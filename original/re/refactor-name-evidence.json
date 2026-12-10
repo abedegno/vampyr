@@ -1,0 +1,110 @@
+{
+  "binary": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/vampyr_classic.exe",
+  "sha256": "906967f70f2e7fb0ddfe252324e9939aed2537d17fc7f467678e4015e3d9a40f",
+  "compiler_marker": "FPC 3.2.2 [2021/05/15] for i386 - Win32",
+  "pe_debug_directory_rva": 0,
+  "pe_debug_directory_size": 0,
+  "coff_symbol_table_offset": 0,
+  "coff_symbol_count": 0,
+  "codeview_rsds_present": false,
+  "codeview_nb10_present": false,
+  "pdb_path_found": false,
+  "debug_sections": [],
+  "names": [
+    {
+      "name": "TPlayer",
+      "name_file_offsets": [
+        "0x05728A"
+      ]
+    },
+    {
+      "name": "TNPC",
+      "name_file_offsets": [
+        "0x05737A"
+      ]
+    },
+    {
+      "name": "TMap",
+      "name_file_offsets": [
+        "0x057EDA"
+      ]
+    },
+    {
+      "name": "TCombatMsgLine",
+      "name_file_offsets": [
+        "0x057FBA"
+      ]
+    },
+    {
+      "name": "TVendorStock",
+      "name_file_offsets": [
+        "0x05AE9A"
+      ]
+    },
+    {
+      "name": "TIndexImage",
+      "name_file_offsets": [
+        "0x05876A"
+      ]
+    },
+    {
+      "name": "TTileARGB",
+      "name_file_offsets": [
+        "0x056F92"
+      ]
+    },
+    {
+      "name": "TTileArray",
+      "name_file_offsets": [
+        "0x056FB2"
+      ]
+    },
+    {
+      "name": "UConTiles",
+      "name_file_offsets": [
+        "0x056FCD"
+      ]
+    },
+    {
+      "name": "UMonster",
+      "name_file_offsets": [
+        "0x0573AB"
+      ]
+    },
+    {
+      "name": "uShops",
+      "name_file_offsets": [
+        "0x057D63",
+        "0x057D83",
+        "0x057DA3"
+      ]
+    },
+    {
+      "name": "uDisplay",
+      "name_file_offsets": [
+        "0x057ECB"
+      ]
+    },
+    {
+      "name": "uTitle",
+      "name_file_offsets": [
+        "0x058786"
+      ]
+    },
+    {
+      "name": "uMerchant",
+      "name_file_offsets": [
+        "0x05AE8B"
+      ]
+    },
+    {
+      "name": "ugfx_fb",
+      "name_file_offsets": [
+        "0x056B73",
+        "0x056B93",
+        "0x056BB3"
+      ]
+    }
+  ],
+  "scope": "Surviving runtime type and unit names in the modern refactor. Historical DOS name equivalence requires separate validation."
+}

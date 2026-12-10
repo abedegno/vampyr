@@ -1,0 +1,710 @@
+{
+  "note": "Descriptive names inferred from byte-matching recovered source and supplied files; no original debug names are asserted.",
+  "missions": [
+    {
+      "field": "ParchmentFound",
+      "save_offset": 46,
+      "write_site": "VAMPYR.SpecialDialogue(55)",
+      "evidence": "Takes the parchment while speaking to a cleric."
+    },
+    {
+      "field": "DalagashKnown",
+      "save_offset": 47,
+      "write_site": "VAMPYR.SpecialDialogue(54)",
+      "evidence": "Conversation explains Dalagash and his invocation plan."
+    },
+    {
+      "field": "MyronLeaderChallenged",
+      "save_offset": 48,
+      "write_site": "VAMPYR.Attack",
+      "evidence": "Set before ResolveCombat when town kind 5 is selected at world Y=92; dispatches dialogue 65."
+    },
+    {
+      "field": "TalismanFound",
+      "save_offset": 49,
+      "write_site": "COMBAT.CollectTreasure",
+      "evidence": "Treasure class 6 announces the talisman."
+    },
+    {
+      "field": "SageFound",
+      "save_offset": 50,
+      "write_site": "VAMPYR.SpecialDialogue(56)",
+      "evidence": "Conversation with the captured sage."
+    }
+  ],
+  "mission_rewards": [
+    {
+      "field": "ParchmentRewarded",
+      "save_offset": 52,
+      "indexed_alias": "Claims.MissionRewards[1]",
+      "write_site": "VAMPYR.SpecialDialogue(50)"
+    },
+    {
+      "field": "DalagashRewarded",
+      "save_offset": 53,
+      "indexed_alias": "Claims.MissionRewards[2]",
+      "write_site": "VAMPYR.SpecialDialogue(50)"
+    },
+    {
+      "field": "MyronRewarded",
+      "save_offset": 54,
+      "indexed_alias": "Claims.MissionRewards[3]",
+      "write_site": "VAMPYR.SpecialDialogue(50)"
+    },
+    {
+      "field": "TalismanRewarded",
+      "save_offset": 55,
+      "indexed_alias": "Claims.MissionRewards[4]",
+      "write_site": "VAMPYR.SpecialDialogue(50)"
+    },
+    {
+      "field": "SageRewarded",
+      "save_offset": 56,
+      "indexed_alias": "Claims.MissionRewards[5]",
+      "write_site": "VAMPYR.SpecialDialogue(50)"
+    }
+  ],
+  "victory": {
+    "field": "Claims.VampyrDefeated",
+    "save_offset": 51,
+    "set_site": "COMBAT.CollectTreasure(TreasureVampyr)",
+    "reset_site": "SHOPS.ShowEnding",
+    "read_site": "VAMPYR main loop exit"
+  },
+  "inventory": {
+    "effect_counter": {
+      "field": "Inventory.EffectTurns",
+      "save_offset": 64,
+      "reset_site": "COMBAT.ResetStatusEffects",
+      "expiry_condition": "> 100"
+    },
+    "weapons": {
+      "field": "Inventory.Backpack[1..5]",
+      "save_offsets": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "empty_value": 0
+    },
+    "condition_slots": {
+      "equipped_weapon": 70,
+      "backpack_weapons": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "armor": 76,
+      "note": "Preserve signed and unsigned weapon-condition views."
+    }
+  },
+  "monster_abilities": {
+    "disk_offset": 27,
+    "codes": {
+      "0": "AbilityNone",
+      "1": "AbilityMagicMissiles",
+      "2": "AbilityFireball",
+      "3": "AbilityRustArmor",
+      "4": "AbilityRegeneration"
+    },
+    "source_sites": [
+      "COMBAT.MonsterAttack",
+      "COMBAT.ResolveCombat"
+    ],
+    "additional_vampyr_behavior": "Bite uses kind/location checks; summoning uses the The Vampyr name check."
+  },
+  "treasure_classes": {
+    "disk_offset": 26,
+    "codes": {
+      "0": "TreasureNoGold",
+      "1": "TreasureSmall",
+      "2": "TreasureMedium",
+      "3": "TreasureLarge",
+      "5": "TreasureVampyr",
+      "6": "TreasureTalisman"
+    },
+    "source_site": "COMBAT.CollectTreasure",
+    "unobserved_unnamed_code": 4
+  },
+  "globals": {
+    "AreaTreasureClass": {
+      "dgroup_offset": "0x0804",
+      "old_name": "InRegion",
+      "read_site": "VAMPYR.GetChest"
+    },
+    "SignAreaIndex": {
+      "dgroup_offset": "0x0805",
+      "old_name": "EncounterMode",
+      "read_site": "VAMPYR.ReadSign"
+    },
+    "Screen.Keys.HearMonsters": {
+      "dgroup_offset": "0x028C",
+      "old_name": "Track",
+      "read_site": "VAMPYR.CheckPerception"
+    }
+  },
+  "unresolved": [
+    {
+      "dgroup_offset": "0x028D",
+      "field": "Screen.Keys.Reserved",
+      "reason": "No observed reads or independent purpose identified; ending visibility-margin writes overlap this byte."
+    },
+    "Unused monster ability values and treasure class 4 have no assigned meanings."
+  ],
+  "monster_files": [
+    {
+      "file": "assets/original/DUNGMON.DAT",
+      "sha256": "c8b0bda642f6da71b9159072fa9a4c2b03f59cdc82a29d9b5b903468bdc4329c",
+      "records": [
+        {
+          "index": 0,
+          "name": "Green Slime",
+          "ability_code": 3,
+          "ability": "AbilityRustArmor",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 1,
+          "name": "Giant Spider",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 2,
+          "name": "Bat",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 3,
+          "name": "Skeleton",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 4,
+          "name": "Zombie",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 5,
+          "name": "Goblin",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 6,
+          "name": "Conquer Worm",
+          "ability_code": 4,
+          "ability": "AbilityRegeneration",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 7,
+          "name": "Rust Monster",
+          "ability_code": 3,
+          "ability": "AbilityRustArmor",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 8,
+          "name": "Banshee",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 9,
+          "name": "Evil Cleric",
+          "ability_code": 1,
+          "ability": "AbilityMagicMissiles",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 10,
+          "name": "Thief",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 11,
+          "name": "Minotaur",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 12,
+          "name": "Dragon",
+          "ability_code": 2,
+          "ability": "AbilityFireball",
+          "treasure_code": 6,
+          "treasure_class": "TreasureTalisman"
+        }
+      ]
+    },
+    {
+      "file": "assets/original/LANDMON.DAT",
+      "sha256": "8e87a0d8365e857b9c559d9a588ec6d6065239cea6c365673bb0ec85def1d630",
+      "records": [
+        {
+          "index": 0,
+          "name": "Goblin",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 1,
+          "name": "Troll",
+          "ability_code": 4,
+          "ability": "AbilityRegeneration",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 2,
+          "name": "Treant",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 3,
+          "name": "Thief",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 4,
+          "name": "Cyclops",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 5,
+          "name": "Bat",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 6,
+          "name": "Evil Cleric",
+          "ability_code": 1,
+          "ability": "AbilityMagicMissiles",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 7,
+          "name": "Wolf",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 8,
+          "name": "Orc",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 9,
+          "name": "Barbarian",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 10,
+          "name": "Zombie",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 11,
+          "name": "Skeleton",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 12,
+          "name": "Giant Spider",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        }
+      ]
+    },
+    {
+      "file": "assets/original/LIFEMON.DAT",
+      "sha256": "1a552012ea8a25aaeeab3c35829a633aa57aeaa6095c525e08f455098935287c",
+      "records": [
+        {
+          "index": 0,
+          "name": "Victor Shao",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 1,
+          "name": "Brian Weston",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 2,
+          "name": "Erik",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 3,
+          "name": "Bard",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 4,
+          "name": "Guard",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 5,
+          "name": "Merchant",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 6,
+          "name": "Jester",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 7,
+          "name": "Janitor Smith",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 8,
+          "name": "Good Cleric",
+          "ability_code": 1,
+          "ability": "AbilityMagicMissiles",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 9,
+          "name": "Angel",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 10,
+          "name": "Wolf",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 11,
+          "name": "Human Player",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 12,
+          "name": "Player Dwarf",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        }
+      ]
+    },
+    {
+      "file": "assets/original/RUINMON.DAT",
+      "sha256": "18ddb2c3fab994931e957d38280a2d5eddb7273962d31ebe9489deb3c31aa13e",
+      "records": [
+        {
+          "index": 0,
+          "name": "Bat",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 1,
+          "name": "Green Slime",
+          "ability_code": 3,
+          "ability": "AbilityRustArmor",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 2,
+          "name": "Conquer Worm",
+          "ability_code": 4,
+          "ability": "AbilityRegeneration",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 3,
+          "name": "Giant Spider",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 4,
+          "name": "Goblin",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 5,
+          "name": "Wolf",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 0,
+          "treasure_class": "TreasureNoGold"
+        },
+        {
+          "index": 6,
+          "name": "Evil Cleric",
+          "ability_code": 1,
+          "ability": "AbilityMagicMissiles",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 7,
+          "name": "Vampire",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 8,
+          "name": "Minotaur",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 9,
+          "name": "Giant",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 10,
+          "name": "Old Man",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 11,
+          "name": "Dalagash",
+          "ability_code": 2,
+          "ability": "AbilityFireball",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 12,
+          "name": "The Vampyr",
+          "ability_code": 4,
+          "ability": "AbilityRegeneration",
+          "treasure_code": 5,
+          "treasure_class": "TreasureVampyr"
+        }
+      ]
+    },
+    {
+      "file": "assets/original/TOWNMON.DAT",
+      "sha256": "029e3845bbc78a9dade3b183fc2071d9de28d11ca39f9d643ac176aced6946fe",
+      "records": [
+        {
+          "index": 0,
+          "name": "Good Cleric",
+          "ability_code": 1,
+          "ability": "AbilityMagicMissiles",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 1,
+          "name": "Merchant",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 2,
+          "name": "Guards",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 3,
+          "name": "Bard",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 4,
+          "name": "Drunk",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 5,
+          "name": "Vampire",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 6,
+          "name": "Evil Cleric",
+          "ability_code": 1,
+          "ability": "AbilityMagicMissiles",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 7,
+          "name": "Thief",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 8,
+          "name": "Jester",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 9,
+          "name": "The King",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 3,
+          "treasure_class": "TreasureLarge"
+        },
+        {
+          "index": 10,
+          "name": "Barbarian",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        },
+        {
+          "index": 11,
+          "name": "Sleeper",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 1,
+          "treasure_class": "TreasureSmall"
+        },
+        {
+          "index": 12,
+          "name": "Pirate",
+          "ability_code": 0,
+          "ability": "AbilityNone",
+          "treasure_code": 2,
+          "treasure_class": "TreasureMedium"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+# Named application globals and typed ABSOLUTE aliases. Offsets are original DGROUP offsets.
+# Record fields resolve through their containing global; aliases allocate no storage.
+
+[[global]]
+offset = 0x0288
+name = "Screen"
+type = "TScreenState"
+size = 57
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x02C2
+name = "LocalMap"
+type = "^TLocalMap"
+size = 4
+unit = "SHOPS"
+comment = "ABSOLUTE Globals.LocalMap; no storage allocated."
+
+[[global]]
+offset = 0x02C2
+name = "LocalMap"
+type = "^TMap"
+size = 4
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.LocalMap; no storage allocated."
+
+[[global]]
+offset = 0x02C2
+name = "LocalMap"
+type = "^TMap50"
+size = 4
+unit = "MONSTERS"
+comment = "ABSOLUTE Globals.LocalMap; no storage allocated."
+
+[[global]]
+offset = 0x02C2
+name = "LocalMap"
+type = "^TMap50"
+size = 4
+unit = "WORLD"
+comment = "ABSOLUTE Globals.LocalMap; no storage allocated."
+
+[[global]]
+offset = 0x02C2
+name = "LocalMap"
+type = "^TMap"
+size = 4
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x02C2
+name = "LocalMap"
+type = "^TLocalMap"
+size = 4
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.LocalMap; no storage allocated."
+
+[[global]]
+offset = 0x02C6
+name = "WorldMap"
+type = "^TWorldMap"
+size = 4
+unit = "SHOPS"
+comment = "ABSOLUTE Globals.WorldMap; no storage allocated."
+
+[[global]]
+offset = 0x02C6
+name = "WorldMap"
+type = "^TMap100"
+size = 4
+unit = "MONSTERS"
+comment = "ABSOLUTE Globals.WorldMap; no storage allocated."
+
+[[global]]
+offset = 0x02C6
+name = "WorldMap"
+type = "^TMap100"
+size = 4
+unit = "WORLD"
+comment = "ABSOLUTE Globals.WorldMap; no storage allocated."
+
+[[global]]
+offset = 0x02C6
+name = "WorldMap"
+type = "^TWorldMap"
+size = 4
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x02C6
+name = "WorldMap"
+type = "^TWorldMap"
+size = 4
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.WorldMap; no storage allocated."
+
+[[global]]
+offset = 0x02CA
+name = "BlocksMovement"
+type = "array[0..29] of Byte"
+size = 30
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.BlocksMovement; no storage allocated."
+
+[[global]]
+offset = 0x02CA
+name = "BlocksMovement"
+type = "array[0..29] of Byte"
+size = 30
+unit = "MONSTERS"
+comment = "ABSOLUTE Globals.BlocksMovement; no storage allocated."
+
+[[global]]
+offset = 0x02CA
+name = "BlocksMovement"
+type = "array[0..29] of Byte"
+size = 30
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x02CA
+name = "BlocksMovement"
+type = "array[0..29] of Byte"
+size = 30
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.BlocksMovement; no storage allocated."
+
+[[global]]
+offset = 0x02E8
+name = "BlocksSight"
+type = "array[0..29] of Byte"
+size = 30
+unit = "SHOPS"
+comment = "ABSOLUTE Globals.BlocksSight; no storage allocated."
+
+[[global]]
+offset = 0x02E8
+name = "BlocksSight"
+type = "array[0..29] of Byte"
+size = 30
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.BlocksSight; no storage allocated."
+
+[[global]]
+offset = 0x02E8
+name = "BlocksSight"
+type = "array[0..29] of Byte"
+size = 30
+unit = "WORLD"
+comment = "ABSOLUTE Globals.BlocksSight; no storage allocated."
+
+[[global]]
+offset = 0x02E8
+name = "BlocksSight"
+type = "array[0..29] of Byte"
+size = 30
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0306
+name = "TileImages"
+type = "array[0..19] of Pointer"
+size = 80
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.TileImages; no storage allocated."
+
+[[global]]
+offset = 0x0306
+name = "TileImages"
+type = "array[0..19] of Pointer"
+size = 80
+unit = "WORLD"
+comment = "ABSOLUTE Globals.TileImages; no storage allocated."
+
+[[global]]
+offset = 0x0306
+name = "TileImages"
+type = "array[0..15] of Pointer"
+size = 64
+unit = "TITLE"
+comment = "ABSOLUTE Globals.TileImages; no storage allocated."
+
+[[global]]
+offset = 0x0306
+name = "TileImages"
+type = "array[0..19] of Pointer"
+size = 80
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0306
+name = "TileImages"
+type = "array[0..19] of Pointer"
+size = 80
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.TileImages; no storage allocated."
+
+[[global]]
+offset = 0x0356
+name = "ActorImages"
+type = "array[0..14] of Pointer"
+size = 60
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.ActorImages; no storage allocated."
+
+[[global]]
+offset = 0x0356
+name = "ActorImages"
+type = "array[0..20] of Pointer"
+size = 84
+unit = "COMBAT"
+comment = "ABSOLUTE Globals.ActorImages; no storage allocated."
+
+[[global]]
+offset = 0x0356
+name = "ActorImages"
+type = "array[0..14] of Pointer"
+size = 60
+unit = "WORLD"
+comment = "ABSOLUTE Globals.ActorImages; no storage allocated."
+
+[[global]]
+offset = 0x0356
+name = "ActorImages"
+type = "array[0..7] of Pointer"
+size = 32
+unit = "TITLE"
+comment = "ABSOLUTE Globals.ActorImages; no storage allocated."
+
+[[global]]
+offset = 0x0356
+name = "ActorImages"
+type = "array[0..14] of Pointer"
+size = 60
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0356
+name = "ActorImages"
+type = "array[0..14] of Pointer"
+size = 60
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.ActorImages; no storage allocated."
+
+[[global]]
+offset = 0x0392
+name = "BlankTileImage"
+type = "Pointer"
+size = 4
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0396
+name = "Player"
+type = "TPlayer"
+size = 77
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x03E4
+name = "EnemyTemplates"
+type = "array[0..12] of TMonsterInfo"
+size = 364
+unit = "COMBAT"
+comment = "ABSOLUTE Globals.EnemyTemplates; no storage allocated."
+
+[[global]]
+offset = 0x03E4
+name = "EnemyTemplates"
+type = "array[0..12] of TEnemyTemplate"
+size = 364
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x03E4
+name = "EnemyTemplates"
+type = "array[0..12] of TMonsterType"
+size = 364
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.EnemyTemplates; no storage allocated."
+
+[[global]]
+offset = 0x0550
+name = "ItemImages"
+type = "array[0..25] of Pointer"
+size = 104
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.ItemImages; no storage allocated."
+
+[[global]]
+offset = 0x0550
+name = "ItemImages"
+type = "array[0..100] of Pointer"
+size = 404
+unit = "COMBAT"
+comment = "ABSOLUTE Globals.ItemImages; no storage allocated."
+
+[[global]]
+offset = 0x0550
+name = "ItemImages"
+type = "array[0..24] of Pointer"
+size = 100
+unit = "WORLD"
+comment = "ABSOLUTE Globals.ItemImages; no storage allocated."
+
+[[global]]
+offset = 0x0550
+name = "ItemImages"
+type = "array[0..24] of Pointer"
+size = 100
+unit = "TITLE"
+comment = "ABSOLUTE Globals.ItemImages; no storage allocated."
+
+[[global]]
+offset = 0x0550
+name = "ItemImages"
+type = "array[0..24] of Pointer"
+size = 100
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x05B4
+name = "ShortEntities"
+type = "array[0..3] of ^TShortRecord"
+size = 16
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.ShortEntities; no storage allocated."
+
+[[global]]
+offset = 0x05B4
+name = "ShortEntities"
+type = "array[0..3] of PWanderingMonster"
+size = 16
+unit = "MONSTERS"
+comment = "ABSOLUTE Globals.ShortEntities; no storage allocated."
+
+[[global]]
+offset = 0x05B4
+name = "ShortEntities"
+type = "array[0..3] of ^TEntity"
+size = 16
+unit = "WORLD"
+comment = "ABSOLUTE Globals.ShortEntities; no storage allocated."
+
+[[global]]
+offset = 0x05B4
+name = "ShortEntities"
+type = "array[0..3] of PWanderingMonster"
+size = 16
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x05B4
+name = "ShortEntities"
+type = "array[0..3] of ^TWanderingMonster"
+size = 16
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.ShortEntities; no storage allocated."
+
+[[global]]
+offset = 0x05C4
+name = "Encounters"
+type = "array[0..24] of ^TEncounterRecord"
+size = 100
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.Encounters; no storage allocated."
+
+[[global]]
+offset = 0x05C4
+name = "Encounters"
+type = "array[0..24] of PMapCharacter"
+size = 100
+unit = "MONSTERS"
+comment = "ABSOLUTE Globals.Encounters; no storage allocated."
+
+[[global]]
+offset = 0x05C4
+name = "Encounters"
+type = "array[0..24] of ^TMonster"
+size = 100
+unit = "WORLD"
+comment = "ABSOLUTE Globals.Encounters; no storage allocated."
+
+[[global]]
+offset = 0x05C4
+name = "Encounters"
+type = "array[0..24] of PMapCharacter"
+size = 100
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x05C4
+name = "Encounters"
+type = "array[0..24] of ^TMapCharacter"
+size = 100
+unit = "VAMPYR"
+comment = "ABSOLUTE Globals.Encounters; no storage allocated."
+
+[[global]]
+offset = 0x0628
+name = "LocalX"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0629
+name = "LocalY"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x062A
+name = "GameFile"
+type = "File"
+size = 128
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x06AA
+name = "ImageSizeBytes"
+type = "Word"
+size = 2
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x06AC
+name = "ImagePixels"
+type = "array[1..18,1..18] of Byte"
+size = 324
+unit = "GAMEIO"
+comment = "ABSOLUTE Globals.ImagePixels; no storage allocated."
+
+[[global]]
+offset = 0x06AC
+name = "ImagePixels"
+type = "array[1..18,1..18] of Byte"
+size = 324
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x07F0
+name = "BlankMessage"
+type = "Pointer"
+size = 4
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x07F4
+name = "MessageScroll"
+type = "Pointer"
+size = 4
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x07F8
+name = "RightMessageLine"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x07F9
+name = "LeftMessageLine"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x07FA
+name = "ImageIndex"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x07FC
+name = "PlayerImage"
+type = "Pointer"
+size = 4
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0800
+name = "DungeonLevel"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0801
+name = "ViewY"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0802
+name = "ViewX"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0803
+name = "Suspicion"
+type = "ShortInt"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0804
+name = "AreaTreasureClass"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0805
+name = "SignAreaIndex"
+type = "Byte"
+size = 1
+unit = "GLOBALS"
+
+[[global]]
+offset = 0x0806
+name = "GraphGetMemPtr"
+type = "Pointer"
+size = 4
+unit = "GRAPH"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x080A
+name = "GraphFreeMemPtr"
+type = "Pointer"
+size = 4
+unit = "GRAPH"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09EA
+name = "CheckBreak"
+type = "Boolean"
+size = 1
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09EA
+name = "BreakCheck"
+type = "Byte"
+size = 1
+unit = "VAMPYR"
+comment = "ABSOLUTE Crt.CheckBreak; no storage allocated."
+
+[[global]]
+offset = 0x09EB
+name = "CheckEOF"
+type = "Boolean"
+size = 1
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09EB
+name = "EOFCheck"
+type = "Byte"
+size = 1
+unit = "VAMPYR"
+comment = "ABSOLUTE Crt.CheckEOF; no storage allocated."
+
+[[global]]
+offset = 0x09EC
+name = "DirectVideo"
+type = "Boolean"
+size = 1
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09EC
+name = "VideoDirect"
+type = "Byte"
+size = 1
+unit = "VAMPYR"
+comment = "ABSOLUTE Crt.DirectVideo; no storage allocated."
+
+[[global]]
+offset = 0x09ED
+name = "CheckSnow"
+type = "Boolean"
+size = 1
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09ED
+name = "SnowCheck"
+type = "Byte"
+size = 1
+unit = "VAMPYR"
+comment = "ABSOLUTE Crt.CheckSnow; no storage allocated."
+
+[[global]]
+offset = 0x09EE
+name = "LastMode"
+type = "Word"
+size = 2
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09F0
+name = "TextAttr"
+type = "Byte"
+size = 1
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09F2
+name = "WindMin"
+type = "Word"
+size = 2
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09F4
+name = "WindMax"
+type = "Word"
+size = 2
+unit = "CRT"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x09FE
+name = "Input"
+type = "Text"
+size = 256
+unit = "SYSTEM"
+comment = "Turbo Pascal runtime variable."
+
+[[global]]
+offset = 0x0AFE
+name = "Output"
+type = "Text"
+size = 256
+unit = "SYSTEM"
+comment = "Turbo Pascal runtime variable."

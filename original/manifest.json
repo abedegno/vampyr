@@ -1,0 +1,308 @@
+{
+  "format_version": 1,
+  "reference": "assets/original/VAMPYR.EXE",
+  "assets": [
+    {
+      "path": "assets/original/AFTER.CON",
+      "bytes": 6480,
+      "sha256": "adf20d357cd1539d96d674f1d3f565befb9966f13fddae4c918d4098e1873e57"
+    },
+    {
+      "path": "assets/original/AFTER.MAP",
+      "bytes": 2500,
+      "sha256": "a9d54f1cfe8687e93760b04975883089f9b1681bf51fac7f36a83f7218623597"
+    },
+    {
+      "path": "assets/original/BOAT.DAT",
+      "bytes": 500,
+      "sha256": "0de62d782f4ade689dbc8182f378de85bafa171101ab6cabab03b41cdc4bf260"
+    },
+    {
+      "path": "assets/original/CASTLE.MAP",
+      "bytes": 7500,
+      "sha256": "4682615f92d5b8875afac30f11e9561e6801379d412dcf52f1f60adf9c82f4d3"
+    },
+    {
+      "path": "assets/original/DUNGEON.CON",
+      "bytes": 6480,
+      "sha256": "da8b5ea8d13df4176441d7b11092d6454cc6fe8c9b4b66cbb8cb9c0b810765e4"
+    },
+    {
+      "path": "assets/original/DUNGEON.MAP",
+      "bytes": 15000,
+      "sha256": "51a6e02aa75facacd37132a0da2de61cd84e7c42d795b0792429a8631e6e6192"
+    },
+    {
+      "path": "assets/original/DUNGMON.CON",
+      "bytes": 8424,
+      "sha256": "7310dd188b4d7c3241e350020e52c51d0cdcf29b6b9c87eea15db11508d0672e"
+    },
+    {
+      "path": "assets/original/DUNGMON.DAT",
+      "bytes": 364,
+      "sha256": "c8b0bda642f6da71b9159072fa9a4c2b03f59cdc82a29d9b5b903468bdc4329c"
+    },
+    {
+      "path": "assets/original/ENCONTER.SET",
+      "bytes": 43806,
+      "sha256": "ca3491db0d602d5ef6918a59c070f0b3e53498daa08738f7b07cba1fc44a0649"
+    },
+    {
+      "path": "assets/original/ENDMON.CON",
+      "bytes": 8424,
+      "sha256": "227d1c0a1c3610e2b47a7ba6e9338cd61ff30655f1b08d2900ace9f59471e6cf"
+    },
+    {
+      "path": "assets/original/ITEM.001",
+      "bytes": 625,
+      "sha256": "57578e4e6d339a1429525b7acfa0977ad5227600a331aff6e34759689636c376"
+    },
+    {
+      "path": "assets/original/ITEM.002",
+      "bytes": 625,
+      "sha256": "68dde156b5372abe76d6d805e77347a563f0d536d274149fd04c0cbd217397d0"
+    },
+    {
+      "path": "assets/original/ITEM.003",
+      "bytes": 625,
+      "sha256": "6fb9fcee5f0816b5715eb0e2f841da043f5182729f7ff2594b65c4748cce6206"
+    },
+    {
+      "path": "assets/original/ITEM.004",
+      "bytes": 625,
+      "sha256": "55b1135f3e4027caa21989d2d8e6eb86e8a108e2d36b70e32fad6c3ad3848cc2"
+    },
+    {
+      "path": "assets/original/ITEM.005",
+      "bytes": 625,
+      "sha256": "5ca563aeffe703f652630b77dc850f4adaaf050b10728e94257350d2e4c126fc"
+    },
+    {
+      "path": "assets/original/ITEM.006",
+      "bytes": 625,
+      "sha256": "c9c9718acdc4527e28f905ebc20bee34d4939523f55058aa71419fec661aa8aa"
+    },
+    {
+      "path": "assets/original/ITEM.007",
+      "bytes": 625,
+      "sha256": "368b1103d2972240b38fef79b76f685485cbdc22bd1c8ba4cafe2e6e656faaa5"
+    },
+    {
+      "path": "assets/original/LAND.CON",
+      "bytes": 6480,
+      "sha256": "34511172ae8d3d4dcfccaa428796a206ce94e5cd8838df31e70a922a3ba54a12"
+    },
+    {
+      "path": "assets/original/LANDMON.CON",
+      "bytes": 8424,
+      "sha256": "0253bd301f095661337a74ef790d906ee1556b2756ef0706a1e65556fdbf2e19"
+    },
+    {
+      "path": "assets/original/LANDMON.DAT",
+      "bytes": 364,
+      "sha256": "8e87a0d8365e857b9c559d9a588ec6d6065239cea6c365673bb0ec85def1d630"
+    },
+    {
+      "path": "assets/original/LIFEMON.CON",
+      "bytes": 8424,
+      "sha256": "7fc886540ba697593948d7948ab002b1c06c7c7dac80667090a1d3fced369206"
+    },
+    {
+      "path": "assets/original/LIFEMON.DAT",
+      "bytes": 364,
+      "sha256": "1a552012ea8a25aaeeab3c35829a633aa57aeaa6095c525e08f455098935287c"
+    },
+    {
+      "path": "assets/original/MSCROLL.PIC",
+      "bytes": 1925,
+      "sha256": "08d5cceb3736b93ea477a0d98ec893f9589bae3fd4d712373d89f9a1f1816e31"
+    },
+    {
+      "path": "assets/original/PLAYER.CON",
+      "bytes": 4860,
+      "sha256": "6a7d7224f168d43d1c2ce487203733b6196d1eb246ca69764e10e9d2fb12cb3c"
+    },
+    {
+      "path": "assets/original/READ.ME",
+      "bytes": 393,
+      "sha256": "b8bf25f804447b6961efcd96adf412522e2edb03bc18a75a9f9bf9b795dbc603"
+    },
+    {
+      "path": "assets/original/README.NOW",
+      "bytes": 4644,
+      "sha256": "53520f0f647e24cc1e853b78108487a658165becd52d2d31f04d7bcd41accd3c"
+    },
+    {
+      "path": "assets/original/RUIN.MAP",
+      "bytes": 5000,
+      "sha256": "f6a4279f858c6d1ee381c6d730a5c82ac8be72077a29cf8abeeb30b7bae283aa"
+    },
+    {
+      "path": "assets/original/RUINMON.CON",
+      "bytes": 8424,
+      "sha256": "5eed62d97f54e5bed64fcb544e63996e34cb0fe20cb4ee8cbca9953fa3ab6066"
+    },
+    {
+      "path": "assets/original/RUINMON.DAT",
+      "bytes": 364,
+      "sha256": "18ddb2c3fab994931e957d38280a2d5eddb7273962d31ebe9489deb3c31aa13e"
+    },
+    {
+      "path": "assets/original/SCROLL.PIC",
+      "bytes": 22330,
+      "sha256": "a7b35081a3bbe5bfd8874ed1fb960547fa911e06b3c02121444918b0b2748889"
+    },
+    {
+      "path": "assets/original/SIGN.DAT",
+      "bytes": 6480,
+      "sha256": "a5c531ea271e16519b96b79cba9bd8c0d2577c9ff18cd66787f8e5735104db12"
+    },
+    {
+      "path": "assets/original/THEEND.CON",
+      "bytes": 6480,
+      "sha256": "2b569c08efae83568c9e3b3b773d91adf0eebff488c2d77d6c2a9c9956b5ac89"
+    },
+    {
+      "path": "assets/original/THEEND.MAP",
+      "bytes": 2500,
+      "sha256": "e1eba107da1bc3875bdb0ae2a64b41e6b56ceba39e3a784363baf9f4205e395c"
+    },
+    {
+      "path": "assets/original/TITLE.001",
+      "bytes": 10494,
+      "sha256": "737256dd56b7199c5df236fb76d6ed131c3ecb0ce8b18119980b0de73f87a858"
+    },
+    {
+      "path": "assets/original/TITLE.002",
+      "bytes": 10494,
+      "sha256": "d3f4b71c64c96438336e8eed9f34c05f3fe7a4bcc396a1206058f565c215b4d5"
+    },
+    {
+      "path": "assets/original/TITLE.003",
+      "bytes": 10494,
+      "sha256": "f87d26122d6dddaec5afee569e36255b262965800485eacdedf5f0a6a26efbef"
+    },
+    {
+      "path": "assets/original/TITLE.004",
+      "bytes": 10494,
+      "sha256": "8bf2b5a4394dfec965912f43178a043945c383ff8f7458c960618791780d7bc0"
+    },
+    {
+      "path": "assets/original/TITLE.005",
+      "bytes": 10494,
+      "sha256": "9ab246ac0198cec5dca5775c5672c5930be59ed798590e67c03b636d9b1f2fc2"
+    },
+    {
+      "path": "assets/original/TITLE.006",
+      "bytes": 10494,
+      "sha256": "b1d35ca5e867f6a2336cb7b3377d9c42af57495141c63636e2a47db7250d4ca6"
+    },
+    {
+      "path": "assets/original/TOWN.CON",
+      "bytes": 6480,
+      "sha256": "975493ecd91ea21c5bd39580bb859bedda75a983c14492a4f4c07e468dcbc51c"
+    },
+    {
+      "path": "assets/original/TOWN.MAP",
+      "bytes": 15000,
+      "sha256": "5b04bea76136c3f2a418db80d2adbfe756f6cb03e156b81eed82fa1644d567fe"
+    },
+    {
+      "path": "assets/original/TOWNMON.CON",
+      "bytes": 8424,
+      "sha256": "795df830cb239f66cac381938504b87fb95e1c3b9c1be3d6b14d11424a5dd94c"
+    },
+    {
+      "path": "assets/original/TOWNMON.DAT",
+      "bytes": 364,
+      "sha256": "029e3845bbc78a9dade3b183fc2071d9de28d11ca39f9d643ac176aced6946fe"
+    },
+    {
+      "path": "assets/original/UNIV.CON",
+      "bytes": 4860,
+      "sha256": "454c4c9bbe7c84eb2098209747373b9168607ac1db870be282bc87360246c450"
+    },
+    {
+      "path": "assets/original/VAMPYR.001",
+      "bytes": 3625,
+      "sha256": "271d5106b8a2b13559320d269bd0660b41c4515a85d0317f1ba1c7dd463cce47"
+    },
+    {
+      "path": "assets/original/VAMPYR.DOC",
+      "bytes": 7667,
+      "sha256": "35a2745f2c315ec5f62e9c29974812e3e21a8489dac1b6b2e7180debdb7dec15"
+    },
+    {
+      "path": "assets/original/VAMPYR.EXE",
+      "bytes": 180592,
+      "sha256": "efcb03d74aa640742afbcdfdae4ac036ddd0a28d5f583e8cb25f6f534a579e95"
+    },
+    {
+      "path": "assets/original/VCASTLE.MAP",
+      "bytes": 7500,
+      "sha256": "c8f8d155bc92db881d7ccb7d459ca5213ff1c23e89e818c8606d5022ad260023"
+    },
+    {
+      "path": "assets/original/WORLD.MAP",
+      "bytes": 11000,
+      "sha256": "3f07d96fd91e8204b44192f5336cb757e64d8a272bb19b19979b8afc1d89bd4d"
+    }
+  ],
+  "sources": [
+    {
+      "path": "original/src/BGIDRVR.PAS",
+      "bytes": 123,
+      "sha256": "24c58fd98b29f22a914d7aec0307586f252dc2ed9f110d6c9af35fda98e4e7f3"
+    },
+    {
+      "path": "original/src/COMBAT.PAS",
+      "bytes": 71534,
+      "sha256": "7bf1ffe7ef762e8c509b3c42c437f1ab374ab4ea2998b207904f83f0dbb83edb"
+    },
+    {
+      "path": "original/src/GAMEIO.PAS",
+      "bytes": 22594,
+      "sha256": "ee066b701c425185e9f150777fcf97dc57ba815551f6c8b29cb188f8c1672fda"
+    },
+    {
+      "path": "original/src/GLOBALS.PAS",
+      "bytes": 5905,
+      "sha256": "6580c783251b1f82e396faf2e2546146c27400bf71afcc28606bf1a37bfa8678"
+    },
+    {
+      "path": "original/src/MONSTERS.PAS",
+      "bytes": 31780,
+      "sha256": "dc55877145bf5891636897af7ac8af271a1a25b01c116927edf80d93065460b1"
+    },
+    {
+      "path": "original/src/MUSIC.PAS",
+      "bytes": 10313,
+      "sha256": "22ab58abf2066f14738c206c8aa137324d67fea85e4d221d4a71f80d6f3d8dca"
+    },
+    {
+      "path": "original/src/SHOPS.PAS",
+      "bytes": 33302,
+      "sha256": "463be2af828b8b45e1b58b8789e865ff5645eb369dbc3a9a7059d33c0ccfebe8"
+    },
+    {
+      "path": "original/src/TEXTIO.PAS",
+      "bytes": 5572,
+      "sha256": "878299d6f60a0e31447bf3629f0daaa1c272aef2810e0046439041367d73902d"
+    },
+    {
+      "path": "original/src/TITLE.PAS",
+      "bytes": 23993,
+      "sha256": "3ebc832e54c96c6d695de310ab4f3df9ea8a1d81a797de849fcc496b1315fab4"
+    },
+    {
+      "path": "original/src/VAMPYR.PAS",
+      "bytes": 78776,
+      "sha256": "25b53400e6a2ae11f1cb7433aca79f1eca0ad074f76734a5c100b04eabe5bb69"
+    },
+    {
+      "path": "original/src/WORLD.PAS",
+      "bytes": 21791,
+      "sha256": "10436499a258cbf584983ed4d593025d37868e51ea48209b649a206a46469457"
+    }
+  ]
+}

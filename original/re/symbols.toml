@@ -1,0 +1,1208 @@
+# Turbo Pascal routine symbol registry (offset & size within unit code segment)
+
+[[symbol]]
+unit = "CRT"
+name = "crt_init"
+offset = 0x0000
+size = 0x620
+level = "L0"
+is_init = true
+
+[[symbol]]
+unit = "CRT"
+name = "TEXTMODE"
+offset = 0x016D
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "WINDOW"
+offset = 0x0182
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "CLRSCR"
+offset = 0x01C2
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "CLREOL"
+offset = 0x01DC
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "INSLINE"
+offset = 0x01F0
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "DELLINE"
+offset = 0x01F5
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "GOTOXY"
+offset = 0x0215
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "WHEREX"
+offset = 0x0241
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "WHEREY"
+offset = 0x024D
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "TEXTCOLOR"
+offset = 0x0259
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "TEXTBACKGROUND"
+offset = 0x0273
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "LOWVIDEO"
+offset = 0x028B
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "HIGHVIDEO"
+offset = 0x0291
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "NORMVIDEO"
+offset = 0x0297
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "DELAY"
+offset = 0x029E
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "SOUND"
+offset = 0x02C6
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "NOSOUND"
+offset = 0x02F3
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "KEYPRESSED"
+offset = 0x02FA
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "READKEY"
+offset = 0x030C
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "CRT"
+name = "ASSIGNCRT"
+offset = 0x032E
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "REGISTERBGIDRIVER"
+offset = 0x016F
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "REGISTERBGIFONT"
+offset = 0x026A
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GRAPHDEFAULTS"
+offset = 0x0699
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "INITGRAPH"
+offset = 0x0759
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "RESTORECRTMODE"
+offset = 0x0A35
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "CLOSEGRAPH"
+offset = 0x0A63
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "CLEARDEVICE"
+offset = 0x0B31
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETVIEWPORT"
+offset = 0x0B46
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "MOVETO"
+offset = 0x0BDD
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETLINESTYLE"
+offset = 0x0BFC
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "RECTANGLE"
+offset = 0x0C38
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETFILLSTYLE"
+offset = 0x0C81
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETFILLPATTERN"
+offset = 0x0CAE
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETBKCOLOR"
+offset = 0x0D09
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETALLPALETTE"
+offset = 0x0D40
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETPALETTE"
+offset = 0x0DE8
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GETDEFAULTPALETTE"
+offset = 0x0E2C
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "IMAGESIZE"
+offset = 0x0E4D
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "PUTIMAGE"
+offset = 0x0E81
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "OUTTEXT"
+offset = 0x0F3C
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETTEXTJUSTIFY"
+offset = 0x0F9E
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETTEXTSTYLE"
+offset = 0x0FE2
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "graph_init"
+offset = 0x1231
+size = 0x223F
+level = "L0"
+is_init = true
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETVISUALPAGE"
+offset = 0x13A3
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETACTIVEPAGE"
+offset = 0x13BD
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETWRITEMODE"
+offset = 0x13DB
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "LINE"
+offset = 0x157A
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "DRAWPOLY"
+offset = 0x1594
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "FILLPOLY"
+offset = 0x15AB
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "BAR"
+offset = 0x15C2
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "BAR3D"
+offset = 0x15DC
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "ELLIPSE"
+offset = 0x1614
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "FILLELLIPSE"
+offset = 0x163B
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SECTOR"
+offset = 0x166F
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GETARCCOORDS"
+offset = 0x1696
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETCOLOR"
+offset = 0x16B6
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GETMAXCOLOR"
+offset = 0x16CE
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GETPALETTESIZE"
+offset = 0x16DE
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GETMAXMODE"
+offset = 0x1717
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "SETRGBPALETTE"
+offset = 0x173E
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "FLOODFILL"
+offset = 0x17A3
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "OUTTEXTXY"
+offset = 0x1806
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "TEXTWIDTH"
+offset = 0x188F
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GETPIXEL"
+offset = 0x18C0
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "PUTPIXEL"
+offset = 0x18D8
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "GRAPH"
+name = "GETIMAGE"
+offset = 0x18EF
+size = 0x0
+level = "L0"
+
+[[symbol]]
+unit = "SHOPS"
+name = "Sail"
+offset = 0x0044
+size = 0x27E
+level = "L2"
+signature = "procedure Sail(RouteRecord: Byte);"
+
+[[symbol]]
+unit = "SHOPS"
+name = "VisitMerchant"
+offset = 0x1711
+size = 0x11D3
+level = "L2"
+signature = "procedure VisitMerchant(person: PInteractionRecord);"
+
+[[symbol]]
+unit = "SHOPS"
+name = "ShowEnding"
+offset = 0x301C
+size = 0xCAB
+level = "L2"
+signature = "procedure ShowEnding;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadPlayer"
+offset = 0x003B
+size = 0x9A
+level = "L2"
+signature = "procedure LoadPlayer;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadTerrainImages"
+offset = 0x00D5
+size = 0x150
+level = "L2"
+signature = "procedure LoadTerrainImages;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadMonsterImages"
+offset = 0x0225
+size = 0x150
+level = "L2"
+signature = "procedure LoadMonsterImages;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadMonsterTypes"
+offset = 0x0375
+size = 0x5F
+level = "L2"
+signature = "procedure LoadMonsterTypes;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadPlayerImage"
+offset = 0x03DF
+size = 0x144
+level = "L2"
+signature = "procedure LoadPlayerImage(ImageIndex: Byte);"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "FreeWanderingGroups"
+offset = 0x0523
+size = 0x5F
+level = "L2"
+signature = "procedure FreeWanderingGroups;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "FreeEncounters"
+offset = 0x0582
+size = 0x5F
+level = "L2"
+signature = "procedure FreeEncounters;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadEncounters"
+offset = 0x05EE
+size = 0x194
+level = "L2"
+signature = "procedure LoadEncounters(FirstRecord, LastRecord: Word);"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadRegion"
+offset = 0x0B26
+size = 0xB96
+level = "L2"
+signature = "procedure LoadRegion(region: Byte);"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "LoadFloor"
+offset = 0x171F
+size = 0x2BD
+level = "L2"
+signature = "procedure LoadFloor;"
+
+[[symbol]]
+unit = "GAMEIO"
+name = "InitWorld"
+offset = 0x1C28
+size = 0x85E
+level = "L2"
+signature = "procedure InitWorld;"
+
+[[symbol]]
+unit = "MONSTERS"
+name = "AlertMonsters"
+offset = 0x0000
+size = 0x92
+level = "L2"
+signature = "procedure AlertMonsters;"
+
+[[symbol]]
+unit = "MONSTERS"
+name = "SpawnEncounters"
+offset = 0x00D2
+size = 0xED0
+level = "L2"
+signature = "procedure SpawnEncounters;"
+
+[[symbol]]
+unit = "MONSTERS"
+name = "MoveEncounters"
+offset = 0x0FC2
+size = 0x2E01
+level = "L2"
+signature = "procedure MoveEncounters;"
+
+[[symbol]]
+unit = "COMBAT"
+name = "DrawStatsText"
+offset = 0x0072
+size = 0x39A
+level = "L2"
+signature = "procedure DrawStatsText(Mode: Byte);"
+
+[[symbol]]
+unit = "COMBAT"
+name = "UpdateStats"
+offset = 0x040C
+size = 0x1BD
+level = "L2"
+signature = "procedure UpdateStats(Mode: Byte);"
+
+[[symbol]]
+unit = "COMBAT"
+name = "DrawStatsPanel"
+offset = 0x0672
+size = 0x134
+level = "L2"
+signature = "procedure DrawStatsPanel;"
+
+[[symbol]]
+unit = "COMBAT"
+name = "DescribeWeapon"
+offset = 0x0871
+size = 0x533
+level = "L2"
+signature = "procedure DescribeWeapon(Item: Byte; var Name: TItemName; var Rating, Bonus: Byte);"
+
+[[symbol]]
+unit = "COMBAT"
+name = "DescribeArmor"
+offset = 0x0E59
+size = 0x37D
+level = "L2"
+signature = "procedure DescribeArmor(Item: Byte; var Name: TItemName; var Rating: Byte);"
+
+[[symbol]]
+unit = "COMBAT"
+name = "WeaponValue"
+offset = 0x11D6
+size = 0x1AD
+level = "L2"
+signature = "procedure WeaponValue(Item: Byte; var Value: Integer);"
+
+[[symbol]]
+unit = "COMBAT"
+name = "ArmorValue"
+offset = 0x1383
+size = 0x1AD
+level = "L2"
+signature = "procedure ArmorValue(Item: Byte; var Value: Integer);"
+
+[[symbol]]
+unit = "COMBAT"
+name = "AdjacentCharacter"
+offset = 0x1B99
+size = 0x83
+level = "L2"
+signature = "function AdjacentCharacter(var Entity: PMapCharacter): Boolean;"
+
+[[symbol]]
+unit = "COMBAT"
+name = "CheckOutdoorContact"
+offset = 0x1C43
+size = 0x102
+level = "L2"
+signature = "function CheckOutdoorContact(var Entity: PWanderingMonster): Boolean;"
+
+[[symbol]]
+unit = "COMBAT"
+name = "AdjacentMonster"
+offset = 0x1D45
+size = 0x85
+level = "L2"
+signature = "function AdjacentMonster(var Entity: PWanderingMonster): Boolean;"
+
+[[symbol]]
+unit = "COMBAT"
+name = "ResetStatusEffects"
+offset = 0x347A
+size = 0x86
+level = "L2"
+signature = "procedure ResetStatusEffects;"
+
+[[symbol]]
+unit = "COMBAT"
+name = "ResolveCombat"
+offset = 0x517E
+size = 0x273A
+level = "L2"
+signature = "function ResolveCombat(var Kind, State, MonsterCount: Byte): Byte;"
+
+[[symbol]]
+unit = "WORLD"
+name = "BuildVisibility"
+offset = 0x0000
+size = 0x3A2
+level = "L2"
+signature = "procedure BuildVisibility;"
+
+[[symbol]]
+unit = "WORLD"
+name = "DrawEntities"
+offset = 0x03E2
+size = 0x46B
+level = "L2"
+signature = "procedure DrawEntities(Mode: Byte);"
+
+[[symbol]]
+unit = "WORLD"
+name = "DrawTerrain"
+offset = 0x084D
+size = 0x2F8
+level = "L2"
+signature = "procedure DrawTerrain(var X, Y: Byte);"
+
+[[symbol]]
+unit = "WORLD"
+name = "DrawOutdoorTerrain"
+offset = 0x0B45
+size = 0x2F8
+level = "L2"
+signature = "procedure DrawOutdoorTerrain(var X, Y: Byte);"
+
+[[symbol]]
+unit = "WORLD"
+name = "AnimateTerrain"
+offset = 0x0E9D
+size = 0xA68
+level = "L2"
+signature = "procedure AnimateTerrain(Mode: Byte);"
+
+[[symbol]]
+unit = "WORLD"
+name = "UpdateVisibility"
+offset = 0x1905
+size = 0x238
+level = "L2"
+signature = "procedure UpdateVisibility(var X, Y: Byte);"
+
+[[symbol]]
+unit = "WORLD"
+name = "RedrawAfterMovement"
+offset = 0x1B5D
+size = 0xDA6
+level = "L2"
+signature = "procedure RedrawAfterMovement(Mode: Byte);"
+
+[[symbol]]
+unit = "TITLE"
+name = "SavePlayer"
+offset = 0x0C5F
+size = 0x4E
+level = "L2"
+signature = "procedure SavePlayer;"
+
+[[symbol]]
+unit = "TITLE"
+name = "FadePalette"
+offset = 0x31DF
+size = 0x92
+level = "L2"
+signature = "procedure FadePalette(Mode: Byte);"
+
+[[symbol]]
+unit = "TITLE"
+name = "InitDisplay"
+offset = 0x32C9
+size = 0x542
+level = "L2"
+signature = "procedure InitDisplay;"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "PrintLeft"
+offset = 0x0000
+size = 0xB3
+level = "L2"
+signature = "procedure PrintLeft(Text: string);"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "CheckIO"
+offset = 0x0141
+size = 0x140
+level = "L2"
+signature = "procedure CheckIO;"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "PrintRight"
+offset = 0x0281
+size = 0x112
+level = "L2"
+signature = "procedure PrintRight(Text: string; MessageColor: Byte);"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "WearWeapon"
+offset = 0x03A9
+size = 0x53
+level = "L2"
+signature = "procedure WearWeapon(Damage: Byte);"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "WearArmor"
+offset = 0x0416
+size = 0x5F
+level = "L2"
+signature = "procedure WearArmor(Damage: Byte);"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "WeaponRating"
+offset = 0x0475
+size = 0xF5
+level = "L2"
+signature = "procedure WeaponRating(Item: Byte; var Rating: ShortInt);"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "ArmorRating"
+offset = 0x056A
+size = 0xD3
+level = "L2"
+signature = "procedure ArmorRating(Item: Byte; var Rating: ShortInt);"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "PrintRating"
+offset = 0x0671
+size = 0x174
+level = "L2"
+signature = "procedure PrintRating(ItemKind, Item: Byte; Condition: ShortInt; MessageSide: Byte);"
+
+[[symbol]]
+unit = "TEXTIO"
+name = "FlushKeyboard"
+offset = 0x07E5
+size = 0x1D
+level = "L2"
+signature = "procedure FlushKeyboard;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "TitleSong"
+offset = 0x01D6
+size = 0x62C
+level = "L2"
+signature = "procedure TitleSong;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "RipSound"
+offset = 0x0802
+size = 0xBD
+level = "L2"
+signature = "procedure RipSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "ReallyDeadSound"
+offset = 0x08BF
+size = 0x16F
+level = "L2"
+signature = "procedure ReallyDeadSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "ScarySound"
+offset = 0x0A2E
+size = 0x1D2
+level = "L2"
+signature = "procedure ScarySound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "TwZoneSound"
+offset = 0x0C00
+size = 0x54
+level = "L2"
+signature = "procedure TwZoneSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "CongratsSound"
+offset = 0x0C54
+size = 0x61
+level = "L2"
+signature = "procedure CongratsSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "MagicSound"
+offset = 0x0CB5
+size = 0x3E
+level = "L2"
+signature = "procedure MagicSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "MagicSound2"
+offset = 0x0CF3
+size = 0x3E
+level = "L2"
+signature = "procedure MagicSound2;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "MagicSound3"
+offset = 0x0D31
+size = 0x3E
+level = "L2"
+signature = "procedure MagicSound3;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "CrunchSound"
+offset = 0x0D6F
+size = 0x5F
+level = "L2"
+signature = "procedure CrunchSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "PunchSound"
+offset = 0x0DCE
+size = 0x3E
+level = "L2"
+signature = "procedure PunchSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "MissSound"
+offset = 0x0E0C
+size = 0x3E
+level = "L2"
+signature = "procedure MissSound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "BattleCrySound"
+offset = 0x0E4A
+size = 0x4B
+level = "L2"
+signature = "procedure BattleCrySound;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "BattleCrySound2"
+offset = 0x0E95
+size = 0x8E
+level = "L2"
+signature = "procedure BattleCrySound2;"
+
+[[symbol]]
+unit = "MUSIC"
+name = "SirenSound"
+offset = 0x0F23
+size = 0x7F
+level = "L2"
+signature = "procedure SirenSound;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "AvoidDetection"
+offset = 0x0000
+size = 0x33
+level = "L2"
+signature = "function AvoidDetection: Boolean;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "AttemptLockPicking"
+offset = 0x0085
+size = 0x156
+level = "L2"
+signature = "function AttemptLockPicking: Boolean;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "PickLock"
+offset = 0x027D
+size = 0x17B
+level = "L2"
+signature = "procedure PickLock;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "CastMiscSpell"
+offset = 0x058A
+size = 0x3DD
+level = "L2"
+signature = "procedure CastMiscSpell;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "AttemptClimb"
+offset = 0x0988
+size = 0x113
+level = "L2"
+signature = "function AttemptClimb(ClimbKind: Byte): Boolean;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "ClimbWall"
+offset = 0x0C46
+size = 0x37A
+level = "L2"
+signature = "procedure ClimbWall;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "UseStairs"
+offset = 0x1021
+size = 0x192
+level = "L2"
+signature = "procedure UseStairs;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "ClearStatusArea"
+offset = 0x11B3
+size = 0x6E
+level = "L2"
+signature = "procedure ClearStatusArea;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "ShowSkillsAndPack"
+offset = 0x138A
+size = 0x488
+level = "L2"
+signature = "procedure ShowSkillsAndPack;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "EnterStructure"
+offset = 0x1839
+size = 0x11A
+level = "L2"
+signature = "procedure EnterStructure;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "RejectResurrection"
+offset = 0x1A95
+size = 0x870
+level = "L2"
+signature = "procedure RejectResurrection;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "GrantResurrection"
+offset = 0x234B
+size = 0x9D
+level = "L2"
+signature = "procedure GrantResurrection;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "ResurrectionScore"
+offset = 0x24D5
+size = 0x14C
+level = "L2"
+signature = "function ResurrectionScore: Byte;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "JudgePlayer"
+offset = 0x27BA
+size = 0x178
+level = "L2"
+signature = "procedure JudgePlayer;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "SpecialDialogue"
+offset = 0x3883
+size = 0x82A
+level = "L2"
+signature = "procedure SpecialDialogue(Topic: Byte);"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "Talk"
+offset = 0x41C8
+size = 0x3BC
+level = "L2"
+signature = "procedure Talk;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "CollectTreasure"
+offset = 0x4625
+size = 0x2F1
+level = "L2"
+signature = "procedure CollectTreasure(var TreasureClass: Byte; Stealing: Byte);"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "Attack"
+offset = 0x4B09
+size = 0x5E6
+level = "L2"
+signature = "procedure Attack;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "AttemptPickPocket"
+offset = 0x5155
+size = 0x17D
+level = "L2"
+signature = "function AttemptPickPocket: Boolean;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "PickPockets"
+offset = 0x5386
+size = 0x13A
+level = "L2"
+signature = "procedure PickPockets;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "DescribeMonsterGroup"
+offset = 0x54F1
+size = 0xFD
+level = "L2"
+signature = "procedure DescribeMonsterGroup(var Entity: TWanderingMonster);"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "DescribeEncounterGroup"
+offset = 0x561F
+size = 0x10B
+level = "L2"
+signature = "procedure DescribeEncounterGroup(var Entity: TMapCharacter);"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "ReadSign"
+offset = 0x5740
+size = 0xBF
+level = "L2"
+signature = "procedure ReadSign(X, Y: Byte);"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "Look"
+offset = 0x589A
+size = 0x207
+level = "L2"
+signature = "procedure Look;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "GetChest"
+offset = 0x5B2B
+size = 0x14B
+level = "L2"
+signature = "procedure GetChest;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "Camp"
+offset = 0x5D37
+size = 0x1CE
+level = "L2"
+signature = "procedure Camp;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "CheckPerception"
+offset = 0x5FE0
+size = 0x3B6
+level = "L2"
+signature = "procedure CheckPerception(var X, Y: Byte; var HearMonsters: Boolean);"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "ShowOrderInfo"
+offset = 0x63F4
+size = 0xA55
+level = "L2"
+signature = "procedure ShowOrderInfo;"
+
+[[symbol]]
+unit = "VAMPYR"
+name = "vampyr_entry"
+offset = 0x716B
+size = 0x11F4
+level = "L2"
+is_init = true

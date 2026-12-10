@@ -1,0 +1,15 @@
+name: Full Turbo Pascal rebuild (supplied toolchain)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    runs-on: [self-hosted, tp55]
+    # TP_HOME must be set by the runner and point outside the checkout.
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          submodules: recursive
+      - name: Compile, run the mutation gate, and create verified distributions
+        run: python3 tools/release.py dist

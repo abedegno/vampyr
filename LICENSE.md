@@ -1,0 +1,29 @@
+# Licensing and notices
+
+## Original game and reconstructed application
+
+Vampyr: The Talisman of Invocation was created by Brian Weston and Victor Shao,
+with additional contributors credited in `assets/original/VAMPYR.DOC`.
+The recovered Pascal application reconstructs that game. Original game content,
+artwork, text and the historical executable retain their original notices; they
+are not covered by the repository tooling's MIT license.
+
+The original distribution's licensing text is preserved unmodified in
+`assets/original/VAMPYR.DOC` and copied to `licenses/game-original-notice.txt`.
+That historical text contains both restrictions and public-domain terminology.
+This repository preserves it rather than replacing it with a newly asserted
+game license. No separate modern license grant has been bundled in this release.
+Public repository availability does not itself change those notices.
+
+## New repository tooling
+
+`tools/release.py`, `tests/`, the Makefile and workflow/build infrastructure added
+for this repository are licensed under the MIT license in
+`licenses/tooling-MIT.txt`. This grant does not apply to the recovered game,
+original assets, or third-party dependencies.
+
+## Third-party components
+
+Exhume has its own MIT license in `tools/Exhume/LICENSE`. Its source is pinned and
+retained unchanged. Borland compiler and graphics components remain separately
+supplied dependencies and are not included in the repository or source bundle.

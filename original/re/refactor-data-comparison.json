@@ -1,0 +1,1938 @@
+{
+  "data": [
+    {
+      "file": "AFTER.CON",
+      "bytes": 6480,
+      "sha256": "adf20d357cd1539d96d674f1d3f565befb9966f13fddae4c918d4098e1873e57",
+      "original": "assets/original/AFTER.CON",
+      "original_bytes": 6480,
+      "original_sha256": "adf20d357cd1539d96d674f1d3f565befb9966f13fddae4c918d4098e1873e57",
+      "identical": true
+    },
+    {
+      "file": "AFTER.MAP",
+      "bytes": 2500,
+      "sha256": "a9d54f1cfe8687e93760b04975883089f9b1681bf51fac7f36a83f7218623597",
+      "original": "assets/original/AFTER.MAP",
+      "original_bytes": 2500,
+      "original_sha256": "a9d54f1cfe8687e93760b04975883089f9b1681bf51fac7f36a83f7218623597",
+      "identical": true
+    },
+    {
+      "file": "BOAT.DAT",
+      "bytes": 500,
+      "sha256": "0de62d782f4ade689dbc8182f378de85bafa171101ab6cabab03b41cdc4bf260",
+      "original": "assets/original/BOAT.DAT",
+      "original_bytes": 500,
+      "original_sha256": "0de62d782f4ade689dbc8182f378de85bafa171101ab6cabab03b41cdc4bf260",
+      "identical": true
+    },
+    {
+      "file": "CASTLE.MAP",
+      "bytes": 7500,
+      "sha256": "4682615f92d5b8875afac30f11e9561e6801379d412dcf52f1f60adf9c82f4d3",
+      "original": "assets/original/CASTLE.MAP",
+      "original_bytes": 7500,
+      "original_sha256": "4682615f92d5b8875afac30f11e9561e6801379d412dcf52f1f60adf9c82f4d3",
+      "identical": true
+    },
+    {
+      "file": "DUNGEON.CON",
+      "bytes": 6480,
+      "sha256": "da8b5ea8d13df4176441d7b11092d6454cc6fe8c9b4b66cbb8cb9c0b810765e4",
+      "original": "assets/original/DUNGEON.CON",
+      "original_bytes": 6480,
+      "original_sha256": "da8b5ea8d13df4176441d7b11092d6454cc6fe8c9b4b66cbb8cb9c0b810765e4",
+      "identical": true
+    },
+    {
+      "file": "DUNGEON.MAP",
+      "bytes": 15000,
+      "sha256": "51a6e02aa75facacd37132a0da2de61cd84e7c42d795b0792429a8631e6e6192",
+      "original": "assets/original/DUNGEON.MAP",
+      "original_bytes": 15000,
+      "original_sha256": "51a6e02aa75facacd37132a0da2de61cd84e7c42d795b0792429a8631e6e6192",
+      "identical": true
+    },
+    {
+      "file": "DUNGMON.CON",
+      "bytes": 8424,
+      "sha256": "7310dd188b4d7c3241e350020e52c51d0cdcf29b6b9c87eea15db11508d0672e",
+      "original": "assets/original/DUNGMON.CON",
+      "original_bytes": 8424,
+      "original_sha256": "7310dd188b4d7c3241e350020e52c51d0cdcf29b6b9c87eea15db11508d0672e",
+      "identical": true
+    },
+    {
+      "file": "DUNGMON.DAT",
+      "bytes": 364,
+      "sha256": "c8b0bda642f6da71b9159072fa9a4c2b03f59cdc82a29d9b5b903468bdc4329c",
+      "original": "assets/original/DUNGMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "c8b0bda642f6da71b9159072fa9a4c2b03f59cdc82a29d9b5b903468bdc4329c",
+      "identical": true
+    },
+    {
+      "file": "ENCONTER.SET",
+      "bytes": 43806,
+      "sha256": "ca3491db0d602d5ef6918a59c070f0b3e53498daa08738f7b07cba1fc44a0649",
+      "original": "assets/original/ENCONTER.SET",
+      "original_bytes": 43806,
+      "original_sha256": "ca3491db0d602d5ef6918a59c070f0b3e53498daa08738f7b07cba1fc44a0649",
+      "identical": true
+    },
+    {
+      "file": "ENDMON.CON",
+      "bytes": 8424,
+      "sha256": "227d1c0a1c3610e2b47a7ba6e9338cd61ff30655f1b08d2900ace9f59471e6cf",
+      "original": "assets/original/ENDMON.CON",
+      "original_bytes": 8424,
+      "original_sha256": "227d1c0a1c3610e2b47a7ba6e9338cd61ff30655f1b08d2900ace9f59471e6cf",
+      "identical": true
+    },
+    {
+      "file": "ITEM.001",
+      "bytes": 625,
+      "sha256": "57578e4e6d339a1429525b7acfa0977ad5227600a331aff6e34759689636c376",
+      "original": "assets/original/ITEM.001",
+      "original_bytes": 625,
+      "original_sha256": "57578e4e6d339a1429525b7acfa0977ad5227600a331aff6e34759689636c376",
+      "identical": true
+    },
+    {
+      "file": "ITEM.002",
+      "bytes": 625,
+      "sha256": "68dde156b5372abe76d6d805e77347a563f0d536d274149fd04c0cbd217397d0",
+      "original": "assets/original/ITEM.002",
+      "original_bytes": 625,
+      "original_sha256": "68dde156b5372abe76d6d805e77347a563f0d536d274149fd04c0cbd217397d0",
+      "identical": true
+    },
+    {
+      "file": "ITEM.003",
+      "bytes": 625,
+      "sha256": "6fb9fcee5f0816b5715eb0e2f841da043f5182729f7ff2594b65c4748cce6206",
+      "original": "assets/original/ITEM.003",
+      "original_bytes": 625,
+      "original_sha256": "6fb9fcee5f0816b5715eb0e2f841da043f5182729f7ff2594b65c4748cce6206",
+      "identical": true
+    },
+    {
+      "file": "ITEM.004",
+      "bytes": 625,
+      "sha256": "55b1135f3e4027caa21989d2d8e6eb86e8a108e2d36b70e32fad6c3ad3848cc2",
+      "original": "assets/original/ITEM.004",
+      "original_bytes": 625,
+      "original_sha256": "55b1135f3e4027caa21989d2d8e6eb86e8a108e2d36b70e32fad6c3ad3848cc2",
+      "identical": true
+    },
+    {
+      "file": "ITEM.005",
+      "bytes": 625,
+      "sha256": "5ca563aeffe703f652630b77dc850f4adaaf050b10728e94257350d2e4c126fc",
+      "original": "assets/original/ITEM.005",
+      "original_bytes": 625,
+      "original_sha256": "5ca563aeffe703f652630b77dc850f4adaaf050b10728e94257350d2e4c126fc",
+      "identical": true
+    },
+    {
+      "file": "ITEM.006",
+      "bytes": 625,
+      "sha256": "c9c9718acdc4527e28f905ebc20bee34d4939523f55058aa71419fec661aa8aa",
+      "original": "assets/original/ITEM.006",
+      "original_bytes": 625,
+      "original_sha256": "c9c9718acdc4527e28f905ebc20bee34d4939523f55058aa71419fec661aa8aa",
+      "identical": true
+    },
+    {
+      "file": "ITEM.007",
+      "bytes": 625,
+      "sha256": "368b1103d2972240b38fef79b76f685485cbdc22bd1c8ba4cafe2e6e656faaa5",
+      "original": "assets/original/ITEM.007",
+      "original_bytes": 625,
+      "original_sha256": "368b1103d2972240b38fef79b76f685485cbdc22bd1c8ba4cafe2e6e656faaa5",
+      "identical": true
+    },
+    {
+      "file": "LAND.CON",
+      "bytes": 6480,
+      "sha256": "34511172ae8d3d4dcfccaa428796a206ce94e5cd8838df31e70a922a3ba54a12",
+      "original": "assets/original/LAND.CON",
+      "original_bytes": 6480,
+      "original_sha256": "34511172ae8d3d4dcfccaa428796a206ce94e5cd8838df31e70a922a3ba54a12",
+      "identical": true
+    },
+    {
+      "file": "LANDMON.CON",
+      "bytes": 8424,
+      "sha256": "0253bd301f095661337a74ef790d906ee1556b2756ef0706a1e65556fdbf2e19",
+      "original": "assets/original/LANDMON.CON",
+      "original_bytes": 8424,
+      "original_sha256": "0253bd301f095661337a74ef790d906ee1556b2756ef0706a1e65556fdbf2e19",
+      "identical": true
+    },
+    {
+      "file": "LANDMON.DAT",
+      "bytes": 364,
+      "sha256": "8e87a0d8365e857b9c559d9a588ec6d6065239cea6c365673bb0ec85def1d630",
+      "original": "assets/original/LANDMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "8e87a0d8365e857b9c559d9a588ec6d6065239cea6c365673bb0ec85def1d630",
+      "identical": true
+    },
+    {
+      "file": "LIFEMON.CON",
+      "bytes": 8424,
+      "sha256": "7fc886540ba697593948d7948ab002b1c06c7c7dac80667090a1d3fced369206",
+      "original": "assets/original/LIFEMON.CON",
+      "original_bytes": 8424,
+      "original_sha256": "7fc886540ba697593948d7948ab002b1c06c7c7dac80667090a1d3fced369206",
+      "identical": true
+    },
+    {
+      "file": "LIFEMON.DAT",
+      "bytes": 364,
+      "sha256": "1a552012ea8a25aaeeab3c35829a633aa57aeaa6095c525e08f455098935287c",
+      "original": "assets/original/LIFEMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "1a552012ea8a25aaeeab3c35829a633aa57aeaa6095c525e08f455098935287c",
+      "identical": true
+    },
+    {
+      "file": "MSCROLL.PIC",
+      "bytes": 2325,
+      "sha256": "1a7137100012ad224c3377f97550ed7f8800da93ea711003ef912bc680bca178",
+      "original": "assets/original/MSCROLL.PIC",
+      "original_bytes": 1925,
+      "original_sha256": "08d5cceb3736b93ea477a0d98ec893f9589bae3fd4d712373d89f9a1f1816e31",
+      "identical": false,
+      "differing_bytes_in_overlap": 578,
+      "first_differences": [
+        {
+          "offset": 62,
+          "original": 6,
+          "refactor": 15
+        },
+        {
+          "offset": 64,
+          "original": 6,
+          "refactor": 15
+        },
+        {
+          "offset": 66,
+          "original": 6,
+          "refactor": 15
+        },
+        {
+          "offset": 68,
+          "original": 6,
+          "refactor": 15
+        },
+        {
+          "offset": 70,
+          "original": 6,
+          "refactor": 15
+        },
+        {
+          "offset": 72,
+          "original": 6,
+          "refactor": 15
+        },
+        {
+          "offset": 74,
+          "original": 6,
+          "refactor": 15
+        },
+        {
+          "offset": 75,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 76,
+          "original": 0,
+          "refactor": 15
+        },
+        {
+          "offset": 78,
+          "original": 15,
+          "refactor": 6
+        },
+        {
+          "offset": 80,
+          "original": 15,
+          "refactor": 6
+        },
+        {
+          "offset": 83,
+          "original": 15,
+          "refactor": 6
+        },
+        {
+          "offset": 85,
+          "original": 15,
+          "refactor": 6
+        },
+        {
+          "offset": 87,
+          "original": 15,
+          "refactor": 6
+        },
+        {
+          "offset": 91,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 92,
+          "original": 6,
+          "refactor": 0
+        }
+      ]
+    },
+    {
+      "file": "PLAYER.CON",
+      "bytes": 4860,
+      "sha256": "6a7d7224f168d43d1c2ce487203733b6196d1eb246ca69764e10e9d2fb12cb3c",
+      "original": "assets/original/PLAYER.CON",
+      "original_bytes": 4860,
+      "original_sha256": "6a7d7224f168d43d1c2ce487203733b6196d1eb246ca69764e10e9d2fb12cb3c",
+      "identical": true
+    },
+    {
+      "file": "RUIN.MAP",
+      "bytes": 5000,
+      "sha256": "f6a4279f858c6d1ee381c6d730a5c82ac8be72077a29cf8abeeb30b7bae283aa",
+      "original": "assets/original/RUIN.MAP",
+      "original_bytes": 5000,
+      "original_sha256": "f6a4279f858c6d1ee381c6d730a5c82ac8be72077a29cf8abeeb30b7bae283aa",
+      "identical": true
+    },
+    {
+      "file": "RUINMON.CON",
+      "bytes": 8424,
+      "sha256": "5eed62d97f54e5bed64fcb544e63996e34cb0fe20cb4ee8cbca9953fa3ab6066",
+      "original": "assets/original/RUINMON.CON",
+      "original_bytes": 8424,
+      "original_sha256": "5eed62d97f54e5bed64fcb544e63996e34cb0fe20cb4ee8cbca9953fa3ab6066",
+      "identical": true
+    },
+    {
+      "file": "RUINMON.DAT",
+      "bytes": 364,
+      "sha256": "18ddb2c3fab994931e957d38280a2d5eddb7273962d31ebe9489deb3c31aa13e",
+      "original": "assets/original/RUINMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "18ddb2c3fab994931e957d38280a2d5eddb7273962d31ebe9489deb3c31aa13e",
+      "identical": true
+    },
+    {
+      "file": "SCROLL.PIC",
+      "bytes": 26970,
+      "sha256": "65ca9dd72581fb8e4adf471f911732fac07205e3734333be51fbe78e599ea7eb",
+      "original": "assets/original/SCROLL.PIC",
+      "original_bytes": 22330,
+      "original_sha256": "a7b35081a3bbe5bfd8874ed1fb960547fa911e06b3c02121444918b0b2748889",
+      "identical": false,
+      "differing_bytes_in_overlap": 6550,
+      "first_differences": [
+        {
+          "offset": 11,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 12,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 13,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 14,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 15,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 19,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 20,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 21,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 22,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 23,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 24,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 25,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 26,
+          "original": 0,
+          "refactor": 6
+        },
+        {
+          "offset": 35,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 36,
+          "original": 6,
+          "refactor": 0
+        },
+        {
+          "offset": 37,
+          "original": 6,
+          "refactor": 0
+        }
+      ]
+    },
+    {
+      "file": "SIGN.DAT",
+      "bytes": 6480,
+      "sha256": "a5c531ea271e16519b96b79cba9bd8c0d2577c9ff18cd66787f8e5735104db12",
+      "original": "assets/original/SIGN.DAT",
+      "original_bytes": 6480,
+      "original_sha256": "a5c531ea271e16519b96b79cba9bd8c0d2577c9ff18cd66787f8e5735104db12",
+      "identical": true
+    },
+    {
+      "file": "THEEND.CON",
+      "bytes": 6480,
+      "sha256": "2b569c08efae83568c9e3b3b773d91adf0eebff488c2d77d6c2a9c9956b5ac89",
+      "original": "assets/original/THEEND.CON",
+      "original_bytes": 6480,
+      "original_sha256": "2b569c08efae83568c9e3b3b773d91adf0eebff488c2d77d6c2a9c9956b5ac89",
+      "identical": true
+    },
+    {
+      "file": "THEEND.MAP",
+      "bytes": 2500,
+      "sha256": "e1eba107da1bc3875bdb0ae2a64b41e6b56ceba39e3a784363baf9f4205e395c",
+      "original": "assets/original/THEEND.MAP",
+      "original_bytes": 2500,
+      "original_sha256": "e1eba107da1bc3875bdb0ae2a64b41e6b56ceba39e3a784363baf9f4205e395c",
+      "identical": true
+    },
+    {
+      "file": "TITLE.001",
+      "bytes": 10494,
+      "sha256": "737256dd56b7199c5df236fb76d6ed131c3ecb0ce8b18119980b0de73f87a858",
+      "original": "assets/original/TITLE.001",
+      "original_bytes": 10494,
+      "original_sha256": "737256dd56b7199c5df236fb76d6ed131c3ecb0ce8b18119980b0de73f87a858",
+      "identical": true
+    },
+    {
+      "file": "TITLE.002",
+      "bytes": 10494,
+      "sha256": "d3f4b71c64c96438336e8eed9f34c05f3fe7a4bcc396a1206058f565c215b4d5",
+      "original": "assets/original/TITLE.002",
+      "original_bytes": 10494,
+      "original_sha256": "d3f4b71c64c96438336e8eed9f34c05f3fe7a4bcc396a1206058f565c215b4d5",
+      "identical": true
+    },
+    {
+      "file": "TITLE.003",
+      "bytes": 10494,
+      "sha256": "f87d26122d6dddaec5afee569e36255b262965800485eacdedf5f0a6a26efbef",
+      "original": "assets/original/TITLE.003",
+      "original_bytes": 10494,
+      "original_sha256": "f87d26122d6dddaec5afee569e36255b262965800485eacdedf5f0a6a26efbef",
+      "identical": true
+    },
+    {
+      "file": "TITLE.004",
+      "bytes": 10494,
+      "sha256": "8bf2b5a4394dfec965912f43178a043945c383ff8f7458c960618791780d7bc0",
+      "original": "assets/original/TITLE.004",
+      "original_bytes": 10494,
+      "original_sha256": "8bf2b5a4394dfec965912f43178a043945c383ff8f7458c960618791780d7bc0",
+      "identical": true
+    },
+    {
+      "file": "TITLE.005",
+      "bytes": 10494,
+      "sha256": "9ab246ac0198cec5dca5775c5672c5930be59ed798590e67c03b636d9b1f2fc2",
+      "original": "assets/original/TITLE.005",
+      "original_bytes": 10494,
+      "original_sha256": "9ab246ac0198cec5dca5775c5672c5930be59ed798590e67c03b636d9b1f2fc2",
+      "identical": true
+    },
+    {
+      "file": "TITLE.006",
+      "bytes": 10494,
+      "sha256": "b1d35ca5e867f6a2336cb7b3377d9c42af57495141c63636e2a47db7250d4ca6",
+      "original": "assets/original/TITLE.006",
+      "original_bytes": 10494,
+      "original_sha256": "b1d35ca5e867f6a2336cb7b3377d9c42af57495141c63636e2a47db7250d4ca6",
+      "identical": true
+    },
+    {
+      "file": "TOWN.CON",
+      "bytes": 6480,
+      "sha256": "975493ecd91ea21c5bd39580bb859bedda75a983c14492a4f4c07e468dcbc51c",
+      "original": "assets/original/TOWN.CON",
+      "original_bytes": 6480,
+      "original_sha256": "975493ecd91ea21c5bd39580bb859bedda75a983c14492a4f4c07e468dcbc51c",
+      "identical": true
+    },
+    {
+      "file": "TOWN.MAP",
+      "bytes": 15000,
+      "sha256": "5b04bea76136c3f2a418db80d2adbfe756f6cb03e156b81eed82fa1644d567fe",
+      "original": "assets/original/TOWN.MAP",
+      "original_bytes": 15000,
+      "original_sha256": "5b04bea76136c3f2a418db80d2adbfe756f6cb03e156b81eed82fa1644d567fe",
+      "identical": true
+    },
+    {
+      "file": "TOWNMON.CON",
+      "bytes": 8424,
+      "sha256": "795df830cb239f66cac381938504b87fb95e1c3b9c1be3d6b14d11424a5dd94c",
+      "original": "assets/original/TOWNMON.CON",
+      "original_bytes": 8424,
+      "original_sha256": "795df830cb239f66cac381938504b87fb95e1c3b9c1be3d6b14d11424a5dd94c",
+      "identical": true
+    },
+    {
+      "file": "TOWNMON.DAT",
+      "bytes": 364,
+      "sha256": "029e3845bbc78a9dade3b183fc2071d9de28d11ca39f9d643ac176aced6946fe",
+      "original": "assets/original/TOWNMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "029e3845bbc78a9dade3b183fc2071d9de28d11ca39f9d643ac176aced6946fe",
+      "identical": true
+    },
+    {
+      "file": "UNIV.CON",
+      "bytes": 4860,
+      "sha256": "454c4c9bbe7c84eb2098209747373b9168607ac1db870be282bc87360246c450",
+      "original": "assets/original/UNIV.CON",
+      "original_bytes": 4860,
+      "original_sha256": "454c4c9bbe7c84eb2098209747373b9168607ac1db870be282bc87360246c450",
+      "identical": true
+    },
+    {
+      "file": "VAMPYR.001",
+      "bytes": 3625,
+      "sha256": "271d5106b8a2b13559320d269bd0660b41c4515a85d0317f1ba1c7dd463cce47",
+      "original": "assets/original/VAMPYR.001",
+      "original_bytes": 3625,
+      "original_sha256": "271d5106b8a2b13559320d269bd0660b41c4515a85d0317f1ba1c7dd463cce47",
+      "identical": true
+    },
+    {
+      "file": "VCASTLE.MAP",
+      "bytes": 7500,
+      "sha256": "c8f8d155bc92db881d7ccb7d459ca5213ff1c23e89e818c8606d5022ad260023",
+      "original": "assets/original/VCASTLE.MAP",
+      "original_bytes": 7500,
+      "original_sha256": "c8f8d155bc92db881d7ccb7d459ca5213ff1c23e89e818c8606d5022ad260023",
+      "identical": true
+    },
+    {
+      "file": "WORLD.MAP",
+      "bytes": 11000,
+      "sha256": "3f07d96fd91e8204b44192f5336cb757e64d8a272bb19b19979b8afc1d89bd4d",
+      "original": "assets/original/WORLD.MAP",
+      "original_bytes": 11000,
+      "original_sha256": "3f07d96fd91e8204b44192f5336cb757e64d8a272bb19b19979b8afc1d89bd4d",
+      "identical": true
+    }
+  ],
+  "data_enhanced": [
+    {
+      "file": "BOAT.DAT",
+      "bytes": 500,
+      "sha256": "0de62d782f4ade689dbc8182f378de85bafa171101ab6cabab03b41cdc4bf260",
+      "original": "assets/original/BOAT.DAT",
+      "original_bytes": 500,
+      "original_sha256": "0de62d782f4ade689dbc8182f378de85bafa171101ab6cabab03b41cdc4bf260",
+      "identical": true
+    },
+    {
+      "file": "DUNGMON.DAT",
+      "bytes": 364,
+      "sha256": "c8b0bda642f6da71b9159072fa9a4c2b03f59cdc82a29d9b5b903468bdc4329c",
+      "original": "assets/original/DUNGMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "c8b0bda642f6da71b9159072fa9a4c2b03f59cdc82a29d9b5b903468bdc4329c",
+      "identical": true
+    },
+    {
+      "file": "ENCONTER.SET",
+      "bytes": 43806,
+      "sha256": "ca3491db0d602d5ef6918a59c070f0b3e53498daa08738f7b07cba1fc44a0649",
+      "original": "assets/original/ENCONTER.SET",
+      "original_bytes": 43806,
+      "original_sha256": "ca3491db0d602d5ef6918a59c070f0b3e53498daa08738f7b07cba1fc44a0649",
+      "identical": true
+    },
+    {
+      "file": "ITEM_001.BMP",
+      "bytes": 1778,
+      "sha256": "6d27a3db6858a6ccf951a8b4065f85288a6ea0701714ef6e6e2667dc11c0e4c4",
+      "original": null
+    },
+    {
+      "file": "ITEM_002.BMP",
+      "bytes": 1778,
+      "sha256": "11445b3c1d77038254c13afc130954bed374d4fe5ebc89cc8da279b3d02ff890",
+      "original": null
+    },
+    {
+      "file": "ITEM_003.BMP",
+      "bytes": 1778,
+      "sha256": "d8bbd056a8f87b9272a23fdd1fb2a8f5f5974dab52a19d913217b1ca5744814c",
+      "original": null
+    },
+    {
+      "file": "ITEM_004.BMP",
+      "bytes": 1778,
+      "sha256": "e8e130816731bee2034b1d87d607a83b5c60919aedfaaf4fdf652b498d58b9c9",
+      "original": null
+    },
+    {
+      "file": "ITEM_005.BMP",
+      "bytes": 1778,
+      "sha256": "048041aa202850b0eb8f718176ffe174ccbbf650fcaf0456e9389df711937b7e",
+      "original": null
+    },
+    {
+      "file": "ITEM_006.BMP",
+      "bytes": 1778,
+      "sha256": "9f3f11b2851c2f2cd3b12b88dfbcf583da6af10972b985ae81c6149d624ac2ff",
+      "original": null
+    },
+    {
+      "file": "ITEM_007.BMP",
+      "bytes": 1778,
+      "sha256": "71de0c528e72fee3bf3294b9e708d6b02852b11dee933a669d34b83b6abb1e2c",
+      "original": null
+    },
+    {
+      "file": "LANDMON.DAT",
+      "bytes": 364,
+      "sha256": "8e87a0d8365e857b9c559d9a588ec6d6065239cea6c365673bb0ec85def1d630",
+      "original": "assets/original/LANDMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "8e87a0d8365e857b9c559d9a588ec6d6065239cea6c365673bb0ec85def1d630",
+      "identical": true
+    },
+    {
+      "file": "LIFEMON.DAT",
+      "bytes": 364,
+      "sha256": "1a552012ea8a25aaeeab3c35829a633aa57aeaa6095c525e08f455098935287c",
+      "original": "assets/original/LIFEMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "1a552012ea8a25aaeeab3c35829a633aa57aeaa6095c525e08f455098935287c",
+      "identical": true
+    },
+    {
+      "file": "RUINMON.DAT",
+      "bytes": 364,
+      "sha256": "18ddb2c3fab994931e957d38280a2d5eddb7273962d31ebe9489deb3c31aa13e",
+      "original": "assets/original/RUINMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "18ddb2c3fab994931e957d38280a2d5eddb7273962d31ebe9489deb3c31aa13e",
+      "identical": true
+    },
+    {
+      "file": "SIGN.DAT",
+      "bytes": 6480,
+      "sha256": "a5c531ea271e16519b96b79cba9bd8c0d2577c9ff18cd66787f8e5735104db12",
+      "original": "assets/original/SIGN.DAT",
+      "original_bytes": 6480,
+      "original_sha256": "a5c531ea271e16519b96b79cba9bd8c0d2577c9ff18cd66787f8e5735104db12",
+      "identical": true
+    },
+    {
+      "file": "THEEND.MAP",
+      "bytes": 2500,
+      "sha256": "e1eba107da1bc3875bdb0ae2a64b41e6b56ceba39e3a784363baf9f4205e395c",
+      "original": "assets/original/THEEND.MAP",
+      "original_bytes": 2500,
+      "original_sha256": "e1eba107da1bc3875bdb0ae2a64b41e6b56ceba39e3a784363baf9f4205e395c",
+      "identical": true
+    },
+    {
+      "file": "TOWNMON.DAT",
+      "bytes": 364,
+      "sha256": "029e3845bbc78a9dade3b183fc2071d9de28d11ca39f9d643ac176aced6946fe",
+      "original": "assets/original/TOWNMON.DAT",
+      "original_bytes": 364,
+      "original_sha256": "029e3845bbc78a9dade3b183fc2071d9de28d11ca39f9d643ac176aced6946fe",
+      "identical": true
+    },
+    {
+      "file": "WORLD.MAP2",
+      "bytes": 11050,
+      "sha256": "aac213c8a70fe382ce9f2139c125a205619fae4942a76daf617638993cdbb33f",
+      "original": null
+    },
+    {
+      "file": "after.map2",
+      "bytes": 2550,
+      "sha256": "9784df74f2145a64417bd388f87c9a8e207327fba25f2f4360eb59e1b82bdf7f",
+      "original": null
+    },
+    {
+      "file": "castle.map2",
+      "bytes": 7550,
+      "sha256": "dcf2e6d044289809325dbb4dcddb5fe8266301f989ce8fb218b8409598a0f9ff",
+      "original": null
+    },
+    {
+      "file": "dungeon.map2",
+      "bytes": 15050,
+      "sha256": "1df45c30e5580865b56cd98bbc96c25ea65aa3230d529618c7c8c1ada9f3abe7",
+      "original": null
+    },
+    {
+      "file": "effects_tiles.dat",
+      "bytes": 4474,
+      "sha256": "8b53a39f7f9dffbdf9d5a6c2117ca4fd6ab3f2fc3bb73e3fd13c20fd71a1a723",
+      "original": null
+    },
+    {
+      "file": "entity_tiles.dat",
+      "bytes": 46747,
+      "sha256": "b33d80cebcfce6e4aaef4e15abd8c60901a7624529b96d2099f68c23a4790213",
+      "original": null
+    },
+    {
+      "file": "map_tiles.dat",
+      "bytes": 47981,
+      "sha256": "6198643b8906ba5a710533146870e5a70b8553515d94904c87c3a1248f26a4af",
+      "original": null
+    },
+    {
+      "file": "mscroll.bmp",
+      "bytes": 3682,
+      "sha256": "e4895ede8af2476716a825587b63922d2d18bd8ab354a68abb42eb8aa7f0104a",
+      "original": null
+    },
+    {
+      "file": "ruin.map2",
+      "bytes": 5050,
+      "sha256": "4f20bc6ec2b50637be883812044b2d9ad1fa6274d40c723f6889df51446b5520",
+      "original": null
+    },
+    {
+      "file": "scroll.bmp",
+      "bytes": 28234,
+      "sha256": "dbd703c2124f2278a6fe7ae21ff02d2268bb3e4a5f3128479f9a74b9341f4fba",
+      "original": null
+    },
+    {
+      "file": "title.bmp",
+      "bytes": 65078,
+      "sha256": "4c11142181be2c3a04adbdb78887d598c92f68ebfc05a636a256ae2e5e2b12d2",
+      "original": null
+    },
+    {
+      "file": "town.map2",
+      "bytes": 15050,
+      "sha256": "d29fe8031fcb882088af99b5336325d814f801991ffb01dfa144279a62c2290c",
+      "original": null
+    },
+    {
+      "file": "vampyr.bmp",
+      "bytes": 4778,
+      "sha256": "deb590c8b74b119a0cae20f25b3fd165d3fd0add8cf4d07b8d5c54fbb670a431",
+      "original": null
+    },
+    {
+      "file": "vcastle.map2",
+      "bytes": 7550,
+      "sha256": "52a12b556af4b899c1a1b6c065851502d5b08df96f2d0e834bcdb6011f4fd4b8",
+      "original": null
+    }
+  ],
+  "enhanced_map_payloads": [
+    {
+      "file": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/data_enhanced/WORLD.MAP2",
+      "original": "assets/original/WORLD.MAP",
+      "header_bytes": 50,
+      "payload_identical": false,
+      "payload_differing_bytes": 9954,
+      "first_differences": [
+        {
+          "offset": 0,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 1,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 2,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 3,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 4,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 5,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 6,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 7,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 8,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 9,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 10,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 11,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 12,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 13,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 14,
+          "original": 12,
+          "enhanced": 11
+        },
+        {
+          "offset": 15,
+          "original": 12,
+          "enhanced": 11
+        }
+      ]
+    },
+    {
+      "file": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/data_enhanced/after.map2",
+      "original": "assets/original/AFTER.MAP",
+      "header_bytes": 50,
+      "payload_identical": false,
+      "payload_differing_bytes": 1963,
+      "first_differences": [
+        {
+          "offset": 0,
+          "original": 23,
+          "enhanced": 66
+        },
+        {
+          "offset": 1,
+          "original": 23,
+          "enhanced": 66
+        },
+        {
+          "offset": 2,
+          "original": 18,
+          "enhanced": 66
+        },
+        {
+          "offset": 3,
+          "original": 23,
+          "enhanced": 66
+        },
+        {
+          "offset": 4,
+          "original": 23,
+          "enhanced": 66
+        },
+        {
+          "offset": 5,
+          "original": 23,
+          "enhanced": 65
+        },
+        {
+          "offset": 6,
+          "original": 18,
+          "enhanced": 65
+        },
+        {
+          "offset": 7,
+          "original": 18,
+          "enhanced": 66
+        },
+        {
+          "offset": 8,
+          "original": 18,
+          "enhanced": 66
+        },
+        {
+          "offset": 9,
+          "original": 23,
+          "enhanced": 66
+        },
+        {
+          "offset": 10,
+          "original": 23,
+          "enhanced": 65
+        },
+        {
+          "offset": 11,
+          "original": 23,
+          "enhanced": 66
+        },
+        {
+          "offset": 12,
+          "original": 23,
+          "enhanced": 66
+        },
+        {
+          "offset": 13,
+          "original": 18,
+          "enhanced": 65
+        },
+        {
+          "offset": 14,
+          "original": 18,
+          "enhanced": 65
+        },
+        {
+          "offset": 15,
+          "original": 18,
+          "enhanced": 66
+        }
+      ]
+    },
+    {
+      "file": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/data_enhanced/castle.map2",
+      "original": "assets/original/CASTLE.MAP",
+      "header_bytes": 50,
+      "payload_identical": false,
+      "payload_differing_bytes": 4713,
+      "first_differences": [
+        {
+          "offset": 153,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 154,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 155,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 156,
+          "original": 12,
+          "enhanced": 42
+        },
+        {
+          "offset": 157,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 158,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 159,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 190,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 191,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 192,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 193,
+          "original": 12,
+          "enhanced": 42
+        },
+        {
+          "offset": 194,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 195,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 196,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 203,
+          "original": 13,
+          "enhanced": 44
+        },
+        {
+          "offset": 204,
+          "original": 9,
+          "enhanced": 37
+        }
+      ]
+    },
+    {
+      "file": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/data_enhanced/dungeon.map2",
+      "original": "assets/original/DUNGEON.MAP",
+      "header_bytes": 50,
+      "payload_identical": false,
+      "payload_differing_bytes": 14993,
+      "first_differences": [
+        {
+          "offset": 0,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 1,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 2,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 3,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 4,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 5,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 6,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 7,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 8,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 9,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 10,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 11,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 12,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 13,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 14,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 15,
+          "original": 24,
+          "enhanced": 36
+        }
+      ]
+    },
+    {
+      "file": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/data_enhanced/ruin.map2",
+      "original": "assets/original/RUIN.MAP",
+      "header_bytes": 50,
+      "payload_identical": false,
+      "payload_differing_bytes": 4426,
+      "first_differences": [
+        {
+          "offset": 0,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 1,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 2,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 3,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 4,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 5,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 6,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 7,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 8,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 9,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 10,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 11,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 12,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 13,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 14,
+          "original": 24,
+          "enhanced": 36
+        },
+        {
+          "offset": 15,
+          "original": 24,
+          "enhanced": 36
+        }
+      ]
+    },
+    {
+      "file": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/data_enhanced/town.map2",
+      "original": "assets/original/TOWN.MAP",
+      "header_bytes": 50,
+      "payload_identical": false,
+      "payload_differing_bytes": 11501,
+      "first_differences": [
+        {
+          "offset": 153,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 154,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 155,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 156,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 157,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 158,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 159,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 160,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 161,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 162,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 163,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 164,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 165,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 166,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 167,
+          "original": 10,
+          "enhanced": 33
+        },
+        {
+          "offset": 168,
+          "original": 10,
+          "enhanced": 33
+        }
+      ]
+    },
+    {
+      "file": "Vampyr_Classic+Enhanced_Refactor_v1.0.0_win32_portable/data_enhanced/vcastle.map2",
+      "original": "assets/original/VCASTLE.MAP",
+      "header_bytes": 50,
+      "payload_identical": false,
+      "payload_differing_bytes": 7214,
+      "first_differences": [
+        {
+          "offset": 0,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 1,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 2,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 3,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 4,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 5,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 6,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 7,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 8,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 9,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 10,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 11,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 12,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 13,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 14,
+          "original": 15,
+          "enhanced": 9
+        },
+        {
+          "offset": 15,
+          "original": 15,
+          "enhanced": 9
+        }
+      ]
+    }
+  ],
+  "enhanced_map_layout_analysis": [
+    {
+      "file": "WORLD.MAP2",
+      "width": 110,
+      "height": 100,
+      "maps": 1,
+      "transpose": true,
+      "cells_not_explained_by_most_common_tile_remap": 0,
+      "tile_mapping": {
+        "12": {
+          "11": 1674
+        },
+        "1": {
+          "1": 841
+        },
+        "0": {
+          "0": 1754
+        },
+        "20": {
+          "10": 1515
+        },
+        "6": {
+          "6": 2269
+        },
+        "4": {
+          "4": 706
+        },
+        "21": {
+          "7": 183
+        },
+        "8": {
+          "13": 6
+        },
+        "9": {
+          "14": 6
+        },
+        "3": {
+          "3": 1524
+        },
+        "11": {
+          "17": 2
+        },
+        "18": {
+          "18": 2
+        },
+        "2": {
+          "2": 4
+        },
+        "10": {
+          "15": 1
+        },
+        "5": {
+          "5": 3
+        },
+        "17": {
+          "16": 1
+        },
+        "13": {
+          "12": 2
+        },
+        "14": {
+          "9": 263
+        },
+        "15": {
+          "8": 242
+        },
+        "7": {
+          "19": 1
+        },
+        "19": {
+          "20": 1
+        }
+      },
+      "one_to_one_tile_remap": true
+    },
+    {
+      "file": "after.map2",
+      "width": 50,
+      "height": 50,
+      "maps": 1,
+      "transpose": true,
+      "cells_not_explained_by_most_common_tile_remap": 0,
+      "tile_mapping": {
+        "23": {
+          "66": 222
+        },
+        "18": {
+          "65": 461
+        },
+        "6": {
+          "6": 1011
+        },
+        "10": {
+          "33": 75
+        },
+        "9": {
+          "37": 249
+        },
+        "19": {
+          "42": 10
+        },
+        "22": {
+          "45": 23
+        },
+        "3": {
+          "3": 55
+        },
+        "4": {
+          "4": 51
+        },
+        "8": {
+          "61": 6
+        },
+        "24": {
+          "50": 2
+        },
+        "21": {
+          "35": 90
+        },
+        "7": {
+          "67": 24
+        },
+        "12": {
+          "38": 177
+        },
+        "17": {
+          "47": 2
+        },
+        "15": {
+          "39": 8
+        },
+        "25": {
+          "54": 4
+        },
+        "26": {
+          "55": 4
+        },
+        "1": {
+          "1": 12
+        },
+        "5": {
+          "5": 3
+        },
+        "14": {
+          "64": 2
+        },
+        "11": {
+          "49": 2
+        },
+        "16": {
+          "46": 1
+        },
+        "13": {
+          "59": 6
+        }
+      },
+      "one_to_one_tile_remap": true
+    },
+    {
+      "file": "castle.map2",
+      "width": 50,
+      "height": 50,
+      "maps": 3,
+      "transpose": true,
+      "cells_not_explained_by_most_common_tile_remap": 0,
+      "tile_mapping": {
+        "6": {
+          "6": 3261
+        },
+        "13": {
+          "44": 816
+        },
+        "12": {
+          "42": 53
+        },
+        "9": {
+          "37": 2122
+        },
+        "23": {
+          "56": 14
+        },
+        "10": {
+          "33": 499
+        },
+        "14": {
+          "46": 16
+        },
+        "21": {
+          "45": 145
+        },
+        "3": {
+          "3": 93
+        },
+        "4": {
+          "4": 165
+        },
+        "15": {
+          "48": 2
+        },
+        "8": {
+          "34": 9
+        },
+        "7": {
+          "67": 23
+        },
+        "25": {
+          "47": 17
+        },
+        "1": {
+          "1": 44
+        },
+        "5": {
+          "5": 9
+        },
+        "11": {
+          "38": 176
+        },
+        "19": {
+          "52": 2
+        },
+        "22": {
+          "39": 16
+        },
+        "24": {
+          "57": 14
+        },
+        "17": {
+          "50": 2
+        },
+        "16": {
+          "49": 2
+        }
+      },
+      "one_to_one_tile_remap": true
+    },
+    {
+      "file": "dungeon.map2",
+      "width": 50,
+      "height": 50,
+      "maps": 6,
+      "transpose": true,
+      "cells_not_explained_by_most_common_tile_remap": 0,
+      "tile_mapping": {
+        "24": {
+          "36": 3081
+        },
+        "17": {
+          "33": 5153
+        },
+        "16": {
+          "37": 5414
+        },
+        "7": {
+          "67": 93
+        },
+        "14": {
+          "56": 146
+        },
+        "6": {
+          "6": 90
+        },
+        "18": {
+          "34": 570
+        },
+        "1": {
+          "1": 16
+        },
+        "15": {
+          "9": 17
+        },
+        "23": {
+          "35": 45
+        },
+        "19": {
+          "38": 199
+        },
+        "13": {
+          "57": 146
+        },
+        "20": {
+          "39": 4
+        },
+        "8": {
+          "61": 6
+        },
+        "9": {
+          "62": 12
+        },
+        "5": {
+          "5": 3
+        },
+        "12": {
+          "60": 4
+        },
+        "2": {
+          "2": 1
+        }
+      },
+      "one_to_one_tile_remap": true
+    },
+    {
+      "file": "ruin.map2",
+      "width": 50,
+      "height": 50,
+      "maps": 2,
+      "transpose": true,
+      "cells_not_explained_by_most_common_tile_remap": 0,
+      "tile_mapping": {
+        "24": {
+          "36": 525
+        },
+        "25": {
+          "44": 499
+        },
+        "6": {
+          "6": 191
+        },
+        "15": {
+          "9": 214
+        },
+        "17": {
+          "33": 380
+        },
+        "23": {
+          "35": 204
+        },
+        "16": {
+          "37": 2141
+        },
+        "3": {
+          "3": 593
+        },
+        "4": {
+          "4": 37
+        },
+        "21": {
+          "46": 21
+        },
+        "22": {
+          "43": 23
+        },
+        "19": {
+          "38": 114
+        },
+        "12": {
+          "60": 38
+        },
+        "18": {
+          "34": 5
+        },
+        "20": {
+          "39": 11
+        },
+        "7": {
+          "67": 2
+        },
+        "8": {
+          "61": 2
+        }
+      },
+      "one_to_one_tile_remap": true
+    },
+    {
+      "file": "town.map2",
+      "width": 50,
+      "height": 50,
+      "maps": 6,
+      "transpose": true,
+      "cells_not_explained_by_most_common_tile_remap": 0,
+      "tile_mapping": {
+        "6": {
+          "6": 4788
+        },
+        "10": {
+          "33": 2817
+        },
+        "3": {
+          "3": 507
+        },
+        "4": {
+          "4": 569
+        },
+        "9": {
+          "37": 4085
+        },
+        "7": {
+          "67": 95
+        },
+        "14": {
+          "46": 27
+        },
+        "21": {
+          "45": 604
+        },
+        "27": {
+          "59": 142
+        },
+        "12": {
+          "42": 107
+        },
+        "5": {
+          "5": 18
+        },
+        "25": {
+          "47": 83
+        },
+        "11": {
+          "38": 264
+        },
+        "20": {
+          "53": 12
+        },
+        "16": {
+          "49": 12
+        },
+        "1": {
+          "1": 504
+        },
+        "17": {
+          "50": 12
+        },
+        "15": {
+          "48": 10
+        },
+        "8": {
+          "34": 16
+        },
+        "19": {
+          "52": 12
+        },
+        "18": {
+          "51": 10
+        },
+        "26": {
+          "58": 16
+        },
+        "0": {
+          "0": 200
+        },
+        "2": {
+          "2": 13
+        },
+        "22": {
+          "39": 16
+        },
+        "13": {
+          "44": 61
+        }
+      },
+      "one_to_one_tile_remap": true
+    },
+    {
+      "file": "vcastle.map2",
+      "width": 50,
+      "height": 50,
+      "maps": 3,
+      "transpose": true,
+      "cells_not_explained_by_most_common_tile_remap": 0,
+      "tile_mapping": {
+        "15": {
+          "9": 2116
+        },
+        "25": {
+          "44": 879
+        },
+        "22": {
+          "43": 40
+        },
+        "16": {
+          "37": 1372
+        },
+        "14": {
+          "56": 12
+        },
+        "23": {
+          "35": 81
+        },
+        "6": {
+          "6": 665
+        },
+        "17": {
+          "33": 244
+        },
+        "21": {
+          "46": 38
+        },
+        "3": {
+          "3": 12
+        },
+        "19": {
+          "38": 144
+        },
+        "18": {
+          "34": 5
+        },
+        "20": {
+          "39": 11
+        },
+        "10": {
+          "63": 18
+        },
+        "1": {
+          "1": 24
+        },
+        "12": {
+          "60": 97
+        },
+        "13": {
+          "57": 13
+        },
+        "5": {
+          "5": 3
+        },
+        "24": {
+          "36": 1562
+        },
+        "9": {
+          "62": 155
+        },
+        "8": {
+          "61": 8
+        },
+        "11": {
+          "41": 1
+        }
+      },
+      "one_to_one_tile_remap": true
+    }
+  ]
+}

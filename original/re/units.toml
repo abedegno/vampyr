@@ -1,0 +1,100 @@
+# Turbo Pascal unit registry (generated/maintained by Exhume turbo-pascal profile)
+
+[[unit]]
+id = "VAMPYR"
+kind = "program"
+segment = 0x0000
+size = 0x8360
+source = "VAMPYR.PAS"
+init_offset = 0x716B
+
+[[unit]]
+id = "SHOPS"
+kind = "resident"
+segment = 0x0836
+size = 0x3CD0
+source = "SHOPS.PAS"
+
+[[unit]]
+id = "GAMEIO"
+kind = "resident"
+segment = 0x0C03
+size = 0x2490
+source = "GAMEIO.PAS"
+
+[[unit]]
+id = "MONSTERS"
+kind = "resident"
+segment = 0x0E4C
+size = 0x3DD0
+source = "MONSTERS.PAS"
+
+[[unit]]
+id = "COMBAT"
+kind = "resident"
+segment = 0x1229
+size = 0x78C0
+source = "COMBAT.PAS"
+
+[[unit]]
+id = "WORLD"
+kind = "resident"
+segment = 0x19B5
+size = 0x2910
+source = "WORLD.PAS"
+
+[[unit]]
+id = "TITLE"
+kind = "resident"
+segment = 0x1C46
+size = 0x3810
+source = "TITLE.PAS"
+
+[[unit]]
+id = "BGIDRVR"
+kind = "rtl"
+segment = 0x1FC7
+size = 0x1500
+source = "BGIDRVR.PAS"
+
+[[unit]]
+id = "TEXTIO"
+kind = "resident"
+segment = 0x2117
+size = 0x810
+source = "TEXTIO.PAS"
+
+[[unit]]
+id = "GRAPH"
+kind = "rtl"
+segment = 0x2198
+size = 0x3470
+init_offset = 0x1231
+
+[[unit]]
+id = "MUSIC"
+kind = "resident"
+segment = 0x24DF
+size = 0xFB0
+source = "MUSIC.PAS"
+
+[[unit]]
+id = "CRT"
+kind = "rtl"
+segment = 0x25DA
+size = 0x620
+init_offset = 0x0000
+
+[[unit]]
+id = "SYSTEM"
+kind = "rtl"
+segment = 0x263C
+size = 0x1C10
+init_offset = 0x0000
+
+[[unit]]
+id = "GLOBALS"
+kind = "rtl"
+segment = 0xFFFF
+size = 0x0
+source = "GLOBALS.PAS"

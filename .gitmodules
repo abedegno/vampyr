@@ -1,0 +1,3 @@
+[submodule "tools/Exhume"]
+	path = tools/Exhume
+	url = https://github.com/abedegno/Exhume.git

@@ -1,0 +1,30 @@
+[project]
+name = "vampyr"
+root = "."
+src = "original/src"
+matched = "original/matched.txt"
+build = "build"
+
+[binary]
+exe = "assets/original/VAMPYR.EXE"
+dgroup_para = 0x27fd
+
+[toolchain]
+profile = "turbo-pascal"
+home = "${TP_HOME:-toolchain/tp55}"
+dos = "auto"
+opts = "/B /GS /GP"
+
+[pascal]
+program = "VAMPYR"
+globals_unit = "GLOBALS"
+units_file = "original/re/units.toml"
+symbols_file = "original/re/symbols.toml"
+dseg_file = "original/re/dseg.toml"
+rtl_units = ["SYSTEM", "CRT", "DOS", "GRAPH", "PRINTER", "OVERLAY"]
+data_pad = 64
+code_pad_procs = 1
+
+[pascal.gate]
+exact_rebuild = true
+known_diffs = []

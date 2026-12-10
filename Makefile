@@ -1,0 +1,23 @@
+PYTHON ?= python3
+
+.PHONY: verify doctor build check source dist test
+verify:
+	$(PYTHON) tools/release.py verify
+
+doctor:
+	$(PYTHON) tools/release.py doctor
+
+build:
+	$(PYTHON) tools/release.py build
+
+check:
+	$(PYTHON) tools/release.py check
+
+source:
+	$(PYTHON) tools/release.py source
+
+dist:
+	$(PYTHON) tools/release.py dist
+
+test:
+	$(PYTHON) -m unittest discover -s tests -v

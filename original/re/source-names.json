@@ -1,0 +1,3856 @@
+{
+  "note": "Descriptive reconstructed names, not recovered original debug symbols. Exact executable identity is verified separately.",
+  "unit_names": {
+    "RES00": "Shops",
+    "RES01": "GameIO",
+    "RES02": "Monsters",
+    "RES03": "Combat",
+    "RES04": "World",
+    "RES05": "Title",
+    "RES07": "TextIO",
+    "RES09": "Music",
+    "STATE": "Globals"
+  },
+  "routine_type_and_local_names": [
+    {
+      "unit": "VAMPYR",
+      "old": "Main027D",
+      "new": "PickLock",
+      "kind": "routine",
+      "evidence": "U dispatch; prompts Pick lock and unlocks town/dungeon doors using lock-picking skill. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main058A",
+      "new": "CastMiscSpell",
+      "kind": "routine",
+      "evidence": "M dispatch; explicit miscellaneous spell menu, magic cost and effects. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main0988",
+      "new": "AttemptClimb",
+      "kind": "routine",
+      "evidence": "Only called by wall/fence climbing; tests climbing skill and physical strength and inflicts fall damage. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main0C46",
+      "new": "ClimbWall",
+      "kind": "routine",
+      "evidence": "C dispatch; wall and fence tile checks, escape to world or move over fence. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main1021",
+      "new": "UseStairs",
+      "kind": "routine",
+      "evidence": "K dispatch; staircase tile changes current floor and reloads map. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main138A",
+      "new": "ShowSkillsAndPack",
+      "kind": "routine",
+      "evidence": "Z dispatch; skill values and backpack list, with swap/drop prompts. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main1839",
+      "new": "EnterStructure",
+      "kind": "routine",
+      "evidence": "E dispatch; world tile selects town/castle or dungeon/ruin. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main1A95",
+      "new": "RejectResurrection",
+      "kind": "routine",
+      "evidence": "Heaven judgement failure prints unworthy, kills player, animates Janitor Smith and exits game. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main234B",
+      "new": "GrantResurrection",
+      "kind": "routine",
+      "evidence": "Judgement success offers another chance and returns player to world. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main24D5",
+      "new": "ResurrectionScore",
+      "kind": "routine",
+      "evidence": "Returns level*8 plus constitution, charisma, luck and quest bonuses for judgement odds. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main27BA",
+      "new": "JudgePlayer",
+      "kind": "routine",
+      "evidence": "Special dialogue 51; calculates completed-mission penalty and rolls for resurrection outcome. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main3883",
+      "new": "SpecialDialogue",
+      "kind": "routine",
+      "evidence": "Dispatches SPL topic codes to scripted wizard, king, judgement, rose, transport and quest conversations. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main41C8",
+      "new": "Talk",
+      "kind": "routine",
+      "evidence": "T dispatch; asks direction and prints encounter dialogue or invokes merchant/scripted dialogue. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main4625",
+      "new": "CollectTreasure",
+      "kind": "routine",
+      "evidence": "Treasure level selects random gold/item; Mode=1 steals reduced gold, Mode=0 loots chest and optionally adds weapon. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main4B09",
+      "new": "Attack",
+      "kind": "routine",
+      "evidence": "A dispatch; selects adjacent creature and resolves combat, removing dead groups and handling scripted bosses. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main5155",
+      "new": "AttemptPickPocket",
+      "kind": "routine",
+      "evidence": "Stealing skill, dexterity, charisma and luck determine pocket-picking success; detection alerts guards. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main5386",
+      "new": "PickPockets",
+      "kind": "routine",
+      "evidence": "P dispatch; adjacent encounter lookup followed by stealing check and treasure collection. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main54F1",
+      "new": "DescribeMonsterGroup",
+      "kind": "routine",
+      "evidence": "Look command helper for six-byte wandering group; prints name, group count, weapons and armor. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main561F",
+      "new": "DescribeEncounterGroup",
+      "kind": "routine",
+      "evidence": "Look command helper for dialogue-bearing encounter; prints name, group count, weapons and armor. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main5740",
+      "new": "ReadSign",
+      "kind": "routine",
+      "evidence": "Reads three Sign.Dat records for current sign set, matching target coordinates. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main589A",
+      "new": "Look",
+      "kind": "routine",
+      "evidence": "L dispatch; asks direction and describes adjacent group or reads sign. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main5B2B",
+      "new": "GetChest",
+      "kind": "routine",
+      "evidence": "G dispatch; opens adjacent chest, awards treasure and replaces tile with floor. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main5D37",
+      "new": "Camp",
+      "kind": "routine",
+      "evidence": "R dispatch; outdoor rest advances encounters and can be interrupted, then restores life and magic. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main5FE0",
+      "new": "CheckPerception",
+      "kind": "routine",
+      "evidence": "Movement invokes perception check; reports nearest wandering group direction or adjacent secret doors. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Main63F4",
+      "new": "ShowOrderInfo",
+      "kind": "routine",
+      "evidence": "Ctrl-I/tab dispatch; prints author order/contribution addresses and documentation reference. Commands agree with game/VAMPYR.DOC:59-83.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "RollExceedsThreshold",
+      "new": "AvoidDetection",
+      "kind": "routine",
+      "evidence": "Random percentile must exceed detection value; both callers enter successful unseen action branch when true.",
+      "confidence": "medium"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "AttemptStealth",
+      "new": "AttemptLockPicking",
+      "kind": "routine",
+      "evidence": "Only called for unlocking doors; uses lock-picking skill (ds03be).",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "XorStatusArea",
+      "new": "ClearStatusArea",
+      "kind": "routine",
+      "evidence": "Captures same rectangle then XORs image over itself, clearing it to black before skills display; called again before restoring panel.",
+      "confidence": "medium"
+    },
+    {
+      "unit": "RES01",
+      "old": "LoadImages",
+      "new": "LoadTerrainImages",
+      "kind": "routine",
+      "evidence": "Reads 20 .con images into terrain image pointers; callers open land/town/dungeon/after/TheEnd.con.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES01",
+      "old": "LoadMoreImages",
+      "new": "LoadMonsterImages",
+      "kind": "routine",
+      "evidence": "Reads 26 images into creature image pointers; callers open landmon/townmon/ruinmon/dungmon/lifemon/Endmon.con.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES01",
+      "old": "LoadItemNames",
+      "new": "LoadMonsterTypes",
+      "kind": "routine",
+      "evidence": "Loads 13 records of 28 bytes from *mon.dat; records are used as creature name/weapon/armor and further attributes, not item names.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES01",
+      "old": "DisposeShortRecords",
+      "new": "FreeWanderingGroups",
+      "kind": "routine",
+      "evidence": "Frees three six-byte dynamically spawned group records.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES01",
+      "old": "DisposeEncounterRecords",
+      "new": "FreeEncounters",
+      "kind": "routine",
+      "evidence": "Frees 25 dialogue-bearing encounter record pointers.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES01",
+      "old": "LoadLocalMap",
+      "new": "LoadFloor",
+      "kind": "routine",
+      "evidence": "Called by stairs after floor changes; selects corresponding castle/dungeon map and encounters.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES01",
+      "old": "StartWorld",
+      "new": "InitWorld",
+      "kind": "routine",
+      "evidence": "Allocates images and maps, loads world assets and draws frame/player/stats before command loop.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES00",
+      "old": "FinalInteraction",
+      "new": "ShowEnding",
+      "kind": "routine",
+      "evidence": "Entire scripted victory ending, castle collapse, royal award and authors vacation; final save and key wait.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES00",
+      "old": "Rest",
+      "new": "RestAtInn",
+      "kind": "routine",
+      "evidence": "Private routine only called after inn payment and move into room; restores health and magic.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES00",
+      "old": "AssignSkills",
+      "new": "DistributeTraining",
+      "kind": "routine",
+      "evidence": "Interactive +/- allocation of purchased training points among allowed skills.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES00",
+      "old": "RaiseAttribute",
+      "new": "RaiseRandomAttribute",
+      "kind": "routine",
+      "evidence": "Selects random nonmaximum attribute and raises by one.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES00",
+      "old": "Interact",
+      "new": "VisitMerchant",
+      "kind": "routine",
+      "evidence": "Called when encounter template name is Merchant; handles pub/inn/weapon/armor/transport/trainer data codes.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES05",
+      "old": "DrawItemSlots",
+      "new": "ClearScrollText",
+      "kind": "routine",
+      "evidence": "Draws saved scroll image slices over central scroll text region; used before name input, credits, menu and stats.",
+      "confidence": "medium"
+    },
+    {
+      "unit": "RES05",
+      "old": "RollStats",
+      "new": "RollAttributes",
+      "kind": "routine",
+      "evidence": "Randomizes six physical/mental/dexterity/constitution/charisma/luck attributes, applies race adjustments and bounds.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES05",
+      "old": "MoveStatCursor",
+      "new": "PositionSkill",
+      "kind": "routine",
+      "evidence": "Nine positions correspond to skill point display, not six attributes.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES05",
+      "old": "LoadItems",
+      "new": "LoadPortraits",
+      "kind": "routine",
+      "evidence": "Loads Item.001..007 images displayed as portraits in credits/menu, not inventory icons.",
+      "confidence": "medium"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "SkillModifier",
+      "new": "DexterityModifier",
+      "kind": "local",
+      "evidence": "Uses ds03b1, labeled Dexterity by CreatePlayer.",
+      "confidence": "high",
+      "scope": "AttemptStealth"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Modifier",
+      "new": "MentalModifier",
+      "kind": "local",
+      "evidence": "Uses ds03b0, labeled Mental Strength by CreatePlayer.",
+      "confidence": "high",
+      "scope": "Main058A"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Cost",
+      "new": "MagicCost",
+      "kind": "local",
+      "evidence": "Selected spell magic cost, later reused as 7x7 visibility loop index.",
+      "confidence": "high",
+      "scope": "Main058A"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Mode",
+      "new": "ClimbKind",
+      "kind": "parameter",
+      "evidence": "1 adds 40 to climbing odds; caller uses 1 for fences and 0 for outer walls.",
+      "confidence": "high",
+      "scope": "Main0988"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Modifier",
+      "new": "StrengthModifier",
+      "kind": "local",
+      "evidence": "Uses ds03af, Physical Strength label in CreatePlayer.",
+      "confidence": "high",
+      "scope": "Main0988"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Name",
+      "new": "ItemText",
+      "kind": "local",
+      "evidence": "Receives both formatted skill values and backpack weapon names.",
+      "confidence": "high",
+      "scope": "Main138A"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Temp",
+      "new": "SavedCondition",
+      "kind": "local",
+      "evidence": "Temporarily holds equipped weapon condition while swapping with backpack condition.",
+      "confidence": "high",
+      "scope": "Main138A"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Luck",
+      "new": "LuckBonus",
+      "kind": "local",
+      "evidence": "Adds only amount above threshold to judgement score.",
+      "confidence": "high",
+      "scope": "Main24D5"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Constitution",
+      "new": "ConstitutionBonus",
+      "kind": "local",
+      "evidence": "Adds only amount above threshold to judgement score.",
+      "confidence": "high",
+      "scope": "Main24D5"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Wisdom",
+      "new": "CharismaBonus",
+      "kind": "local",
+      "evidence": "ds03b3 is Charisma as proved by CreatePlayer; charming dialogue confirms.",
+      "confidence": "high",
+      "scope": "Main24D5"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Total",
+      "new": "Score",
+      "kind": "local",
+      "evidence": "Returned resurrection score.",
+      "confidence": "high",
+      "scope": "Main24D5"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Penalty",
+      "new": "MissionPenalty",
+      "kind": "local",
+      "evidence": "Penalty chosen by incomplete mission flags.",
+      "confidence": "high",
+      "scope": "Main27BA"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "First",
+      "new": "ShowFirst",
+      "kind": "local",
+      "evidence": "Boolean controlling printing first dialogue string.",
+      "confidence": "high",
+      "scope": "Main41C8"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Second",
+      "new": "ShowSecond",
+      "kind": "local",
+      "evidence": "Boolean controlling printing second dialogue string.",
+      "confidence": "high",
+      "scope": "Main41C8"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Treasure",
+      "new": "TreasureClass",
+      "kind": "parameter",
+      "evidence": "1..3 controls random gold and item tier; var parameter must remain var.",
+      "confidence": "high",
+      "scope": "Main4625"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Mode",
+      "new": "Stealing",
+      "kind": "parameter",
+      "evidence": "Byte 1 selects reduced stolen gold and suppresses item reward; preserve Byte type.",
+      "confidence": "high",
+      "scope": "Main4625"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Result",
+      "new": "CombatResult",
+      "kind": "local",
+      "evidence": "Return from ResolveCombat; 0 removes dead target, 255 means no target.",
+      "confidence": "high",
+      "scope": "Main4B09"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "SkillModifier",
+      "new": "DexterityModifier",
+      "kind": "local",
+      "evidence": "Uses ds03b1, Dexterity label in CreatePlayer.",
+      "confidence": "high",
+      "scope": "Main5155"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "IntModifier",
+      "new": "CharismaModifier",
+      "kind": "local",
+      "evidence": "Uses ds03b3, Charisma label in CreatePlayer.",
+      "confidence": "high",
+      "scope": "Main5155"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "CopyEntity",
+      "new": "Group",
+      "kind": "local",
+      "evidence": "Local value copy of described group, not mutation.",
+      "confidence": "high",
+      "scope": "Main54F1"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "CopyEntity",
+      "new": "Group",
+      "kind": "local",
+      "evidence": "Local value copy of described encounter group.",
+      "confidence": "high",
+      "scope": "Main561F"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "F",
+      "new": "SignFile",
+      "kind": "local",
+      "evidence": "Assigned Sign.Dat.",
+      "confidence": "high",
+      "scope": "Main5740"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Message",
+      "new": "Sign",
+      "kind": "local",
+      "evidence": "Record with coordinates and two sign text lines.",
+      "confidence": "high",
+      "scope": "Main5740"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Duration",
+      "new": "RestTurns",
+      "kind": "local",
+      "evidence": "Random number of rest iterations.",
+      "confidence": "high",
+      "scope": "Main5D37"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Count",
+      "new": "HearMonsters",
+      "kind": "parameter",
+      "evidence": "Ctrl-P toggles this Boolean; gates outdoor group noise only.",
+      "confidence": "high",
+      "scope": "Main5FE0"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Best",
+      "new": "NearestDistance",
+      "kind": "local",
+      "evidence": "Minimum Euclidean distance among three wandering groups.",
+      "confidence": "high",
+      "scope": "Main5FE0"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Vertical",
+      "new": "NorthSouth",
+      "kind": "local",
+      "evidence": "Assigned north/south/empty according to delta Y.",
+      "confidence": "high",
+      "scope": "Main5FE0"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Horizontal",
+      "new": "EastWest",
+      "kind": "local",
+      "evidence": "Assigned east/west/empty according to delta X.",
+      "confidence": "high",
+      "scope": "Main5FE0"
+    },
+    {
+      "unit": "RES01",
+      "old": "index",
+      "new": "ImageIndex",
+      "kind": "parameter",
+      "evidence": "Seek index in Player.Con.",
+      "confidence": "high",
+      "scope": "LoadPlayerImage"
+    },
+    {
+      "unit": "RES01",
+      "old": "first",
+      "new": "FirstRecord",
+      "kind": "parameter",
+      "evidence": "First disk record of inclusive range.",
+      "confidence": "high",
+      "scope": "LoadEncounters"
+    },
+    {
+      "unit": "RES01",
+      "old": "last",
+      "new": "LastRecord",
+      "kind": "parameter",
+      "evidence": "Last disk record of inclusive range.",
+      "confidence": "high",
+      "scope": "LoadEncounters"
+    },
+    {
+      "unit": "RES01",
+      "old": "found",
+      "new": "GuardsAlerted",
+      "kind": "local",
+      "evidence": "True if a current encounter has kind 2 and state 1; reapplies AlertMonsters after floor load.",
+      "confidence": "high",
+      "scope": "LoadLocalMap"
+    },
+    {
+      "unit": "RES00",
+      "old": "route",
+      "new": "RouteRecord",
+      "kind": "parameter",
+      "evidence": "Starting Boat.Dat record; increments for continuation chunks.",
+      "confidence": "high",
+      "scope": "Sail"
+    },
+    {
+      "unit": "RES00",
+      "old": "path",
+      "new": "Course",
+      "kind": "local",
+      "evidence": "25 direction codes loaded from Boat.Dat.",
+      "confidence": "high",
+      "scope": "Sail"
+    },
+    {
+      "unit": "RES00",
+      "old": "required",
+      "new": "RequiredExperience",
+      "kind": "local",
+      "evidence": "Level-specific experience threshold.",
+      "confidence": "high",
+      "scope": "TrainSkills"
+    },
+    {
+      "unit": "RES00",
+      "old": "allowed",
+      "new": "Trainable",
+      "kind": "local",
+      "evidence": "Nine flags decoded from trainer data.",
+      "confidence": "high",
+      "scope": "TrainSkills"
+    },
+    {
+      "unit": "RES00",
+      "old": "allowed",
+      "new": "Trainable",
+      "kind": "parameter",
+      "evidence": "Nine flags select accessible skills.",
+      "confidence": "high",
+      "scope": "AssignSkills"
+    },
+    {
+      "unit": "RES00",
+      "old": "original",
+      "new": "OldSkills",
+      "kind": "local",
+      "evidence": "Lower bound for undoing newly allocated points.",
+      "confidence": "high",
+      "scope": "AssignSkills"
+    },
+    {
+      "unit": "RES00",
+      "old": "which",
+      "new": "Attribute",
+      "kind": "local",
+      "evidence": "Index of random attribute.",
+      "confidence": "high",
+      "scope": "RaiseAttribute"
+    },
+    {
+      "unit": "RES00",
+      "old": "handled",
+      "new": "ServiceFound",
+      "kind": "local",
+      "evidence": "True when one of PU/IN/WP/AR/TN/TR service codes matches.",
+      "confidence": "high",
+      "scope": "Interact"
+    },
+    {
+      "unit": "RES00",
+      "old": "found",
+      "new": "RoomInPack",
+      "kind": "local",
+      "evidence": "Used only during search for empty weapon backpack slot.",
+      "confidence": "high",
+      "scope": "Interact"
+    },
+    {
+      "unit": "RES05",
+      "old": "I",
+      "new": "NamePos",
+      "kind": "local",
+      "evidence": "1..10 cursor position in fixed-width name.",
+      "confidence": "high",
+      "scope": "InputName"
+    },
+    {
+      "unit": "RES05",
+      "old": "Secret",
+      "new": "SecretPrefix",
+      "kind": "local",
+      "evidence": "First character of special author name codes.",
+      "confidence": "high",
+      "scope": "InputName"
+    },
+    {
+      "unit": "RES05",
+      "old": "S",
+      "new": "Number",
+      "kind": "local",
+      "evidence": "Converted skill points and skill values for drawing.",
+      "confidence": "high",
+      "scope": "DistributeSkills"
+    },
+    {
+      "unit": "RES05",
+      "old": "Index",
+      "new": "Skill",
+      "kind": "local",
+      "evidence": "Indexes the nine skill slots.",
+      "confidence": "high",
+      "scope": "DistributeSkills"
+    },
+    {
+      "unit": "RES05",
+      "old": "Index",
+      "new": "Skill",
+      "kind": "parameter",
+      "evidence": "Indexes the nine skill positions.",
+      "confidence": "high",
+      "scope": "MoveStatCursor"
+    },
+    {
+      "unit": "RES05",
+      "old": "Count",
+      "new": "ArgCount",
+      "kind": "parameter",
+      "evidence": "Argument count becomes 0 for quick-start Q option.",
+      "confidence": "high",
+      "scope": "ParseParams"
+    },
+    {
+      "unit": "RES05",
+      "old": "Flag",
+      "new": "Option",
+      "kind": "local",
+      "evidence": "S disables sound; Q skips title.",
+      "confidence": "high",
+      "scope": "ParseParams"
+    },
+    {
+      "unit": "RES05",
+      "old": "K",
+      "new": "Kilobytes",
+      "kind": "local",
+      "evidence": "Available memory divided by 1000 for check and printed value.",
+      "confidence": "high",
+      "scope": "CheckMemory"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "TMessage",
+      "new": "TSign",
+      "kind": "type",
+      "evidence": "Only used to read Sign.Dat coordinate/two-line records.",
+      "confidence": "high"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "TTemplate",
+      "new": "TMonsterType",
+      "kind": "type",
+      "evidence": "Name, weapon, armor and four extra bytes describe creature type, populated from *mon.dat.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES00",
+      "old": "TSkills",
+      "new": "TSkillFlags",
+      "kind": "type",
+      "evidence": "Used as 0/1 mask of trainable skills, not actual proficiency scores.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn1DCA",
+      "new": "MoveCombatImage",
+      "kind": "routine",
+      "evidence": "Restores terrain at old coordinates and draws monster/player sprite at new coordinates.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn1F13",
+      "new": "DrawMonsterFrame",
+      "kind": "routine",
+      "evidence": "Draws a living combatant using Kind+13 animation image.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn1F69",
+      "new": "DrawMonster",
+      "kind": "routine",
+      "evidence": "Draws a living combatant using base Kind image.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn21B4",
+      "new": "CollectTreasure",
+      "kind": "routine",
+      "evidence": "Awards gold, offers recovered armor and weapons, and handles Vampyr/talisman rewards.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn26E2",
+      "new": "VampyrBite",
+      "kind": "routine",
+      "evidence": "Prints bite result and applies 80% instant death.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn282A",
+      "new": "MonsterAttack",
+      "kind": "routine",
+      "evidence": "Resolves monster weapon hit, player armor wear, rust and damage.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn2B6F",
+      "new": "PlayerAttack",
+      "kind": "routine",
+      "evidence": "Resolves player weapon attack on a selected combatant.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn2E4C",
+      "new": "ConfirmRetreat",
+      "kind": "routine",
+      "evidence": "Asks whether to run and sets caller result to 2 on confirmation.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn2EC7",
+      "new": "FireMissile",
+      "kind": "routine",
+      "evidence": "Moves directional projectile until player, monster or arena boundary; returns hit code.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "res03_fn31D3",
+      "new": "ApplySpellDamage",
+      "kind": "routine",
+      "evidence": "Rolls and applies damage for magic missiles, fireball, lightning or burning hands.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "AdjacentEncounter",
+      "new": "AdjacentCharacter",
+      "kind": "routine",
+      "evidence": "Compares resident character coordinates with player local-map coordinates.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "AdjacentThief",
+      "new": "CheckOutdoorContact",
+      "kind": "routine",
+      "evidence": "Checks outdoor proximity and resolves pickpocket behavior for thief Kind=3.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "AdjacentShort",
+      "new": "AdjacentMonster",
+      "kind": "routine",
+      "evidence": "Compares wandering-monster coordinates with player local-map coordinates.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound01D6",
+      "new": "TitleSong",
+      "kind": "routine",
+      "evidence": "Main-menu tune. Modern TitleSong.wav has matching first pitches 128,128,128,100 and duration16.63s.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound0802",
+      "new": "RipSound",
+      "kind": "routine",
+      "evidence": "Player death tune; modern RipSound.wav6.40s matches note/delay sequence and starts100Hz.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound08BF",
+      "new": "ReallyDeadSound",
+      "kind": "routine",
+      "evidence": "Divine execution tune; modern ReallyDeadSound.wav19.74s matches first257Hz notes.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound0A2E",
+      "new": "ScarySound",
+      "kind": "routine",
+      "evidence": "Title/load transition tune; modern ScarySound.wav and ScrollSound.wav are identical9.32s recordings with matching first187,169,187Hz sequence.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound0C00",
+      "new": "TwZoneSound",
+      "kind": "routine",
+      "evidence": "Played twice entering Vampyr castle; modern TwZoneSound.wav .85s matches112,120,112,89Hz sting.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound0C54",
+      "new": "CongratsSound",
+      "kind": "routine",
+      "evidence": "Success/victory fanfare. Modern CongratsSound.wav1.23s matches512,656,774,1040Hz note order.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "DescendingTone",
+      "new": "MagicSound",
+      "kind": "routine",
+      "evidence": "First magic sweep:12*5+20 down to25Hz,23ms steps; modern MagicSound.wav .28s matches.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Tone0CF3",
+      "new": "MagicSound2",
+      "kind": "routine",
+      "evidence": "Second magic sweep:95..35Hz in13 steps of33ms; modern MagicSound2.wav .43s matches.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Tone0D31",
+      "new": "MagicSound3",
+      "kind": "routine",
+      "evidence": "Third magic sweep:125..30Hz in20 steps of33ms; modern MagicSound3.wav .66s matches.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "AlternatingTone",
+      "new": "CrunchSound",
+      "kind": "routine",
+      "evidence": "Crushing building/trap damage effect; modern CrunchSound.wav .60s matches9 cycles of25+17+25ms.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Tone0DCE",
+      "new": "PunchSound",
+      "kind": "routine",
+      "evidence": "Hit/collision sound:4 steps20ms each; modern PunchSound.wav .08s matches.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Tone0E0C",
+      "new": "MissSound",
+      "kind": "routine",
+      "evidence": "Miss/failure rising sweep:5 steps15ms each; modern MissSound.wav .07s matches.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound0E4A",
+      "new": "BattleCrySound",
+      "kind": "routine",
+      "evidence": "Random combat opening cry; modern BattleCrySound.wav .98s matches343Hz repeated3 then458Hz.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound0E95",
+      "new": "BattleCrySound2",
+      "kind": "routine",
+      "evidence": "Other random combat opening cry; modern BattleCrySound2.wav1.20s matches257,343,438Hz repeated3.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES09",
+      "old": "Sound0F23",
+      "new": "SirenSound",
+      "kind": "routine",
+      "evidence": "Guard alarm. Modern SirenSound.wav3.92s matches2 cycles of500..750Hz sweep.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "TDrawEntity",
+      "new": "TCombatant",
+      "kind": "type",
+      "evidence": "Four-byte arena position, health and monster kind.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES03",
+      "old": "TDrawEntities",
+      "new": "TCombatants",
+      "kind": "type",
+      "evidence": "Eight combatant slots in arena.",
+      "confidence": "high"
+    },
+    {
+      "unit": "RES02",
+      "old": "P",
+      "new": "NewMonster",
+      "kind": "local",
+      "evidence": "Allocation target and modifier to level-based probability that a spawned group retreats. Direction and Roll deliberately retain general names because reused.",
+      "confidence": "high",
+      "scope": "SpawnEncounters"
+    },
+    {
+      "unit": "RES02",
+      "old": "Modifier",
+      "new": "StrengthModifier",
+      "kind": "local",
+      "evidence": "Allocation target and modifier to level-based probability that a spawned group retreats. Direction and Roll deliberately retain general names because reused.",
+      "confidence": "high",
+      "scope": "SpawnEncounters"
+    },
+    {
+      "unit": "RES02",
+      "old": "Odds",
+      "new": "RetreatChance",
+      "kind": "local",
+      "evidence": "Allocation target and modifier to level-based probability that a spawned group retreats. Direction and Roll deliberately retain general names because reused.",
+      "confidence": "high",
+      "scope": "SpawnEncounters"
+    },
+    {
+      "unit": "RES02",
+      "old": "I",
+      "new": "Slot",
+      "kind": "local",
+      "evidence": "Index into map-character or wandering-monster pointer arrays.",
+      "confidence": "high",
+      "scope": "MoveEncounters"
+    },
+    {
+      "unit": "RES02",
+      "old": "I",
+      "new": "Slot",
+      "kind": "local",
+      "evidence": "Index of resident character to alert.",
+      "confidence": "high",
+      "scope": "AlertMonsters"
+    },
+    {
+      "unit": "RES03",
+      "old": "Value",
+      "new": "Mode",
+      "kind": "local",
+      "evidence": "Mode selects partial/full stats erase; temporary image is XORed to clear old text.",
+      "confidence": "high",
+      "scope": "UpdateStats"
+    },
+    {
+      "unit": "RES03",
+      "old": "Buffer",
+      "new": "EraseImage",
+      "kind": "local",
+      "evidence": "Mode selects partial/full stats erase; temporary image is XORed to clear old text.",
+      "confidence": "high",
+      "scope": "UpdateStats"
+    },
+    {
+      "unit": "RES03",
+      "old": "S",
+      "new": "BonusText",
+      "kind": "local",
+      "evidence": "Single-character text of magical item bonus appended to item name.",
+      "confidence": "high",
+      "scope": "DescribeWeapon"
+    },
+    {
+      "unit": "RES03",
+      "old": "S",
+      "new": "BonusText",
+      "kind": "local",
+      "evidence": "Single-character text of magical item bonus appended to item name.",
+      "confidence": "high",
+      "scope": "DescribeArmor"
+    },
+    {
+      "unit": "RES03",
+      "old": "Amount",
+      "new": "AdjustedPrice",
+      "kind": "local",
+      "evidence": "Real intermediate for intelligence-based item price before Round.",
+      "confidence": "high",
+      "scope": "WeaponValue"
+    },
+    {
+      "unit": "RES03",
+      "old": "Amount",
+      "new": "AdjustedPrice",
+      "kind": "local",
+      "evidence": "Real intermediate for intelligence-based item price before Round.",
+      "confidence": "high",
+      "scope": "ArmorValue"
+    },
+    {
+      "unit": "RES03",
+      "old": "C",
+      "new": "Key",
+      "kind": "local",
+      "evidence": "Keyboard selection, overloaded Val error/inventory index, and recovered item condition.",
+      "confidence": "high",
+      "scope": "res03_fn21B4"
+    },
+    {
+      "unit": "RES03",
+      "old": "I",
+      "new": "IndexOrError",
+      "kind": "local",
+      "evidence": "Keyboard selection, overloaded Val error/inventory index, and recovered item condition.",
+      "confidence": "high",
+      "scope": "res03_fn21B4"
+    },
+    {
+      "unit": "RES03",
+      "old": "Rating",
+      "new": "Condition",
+      "kind": "local",
+      "evidence": "Keyboard selection, overloaded Val error/inventory index, and recovered item condition.",
+      "confidence": "high",
+      "scope": "res03_fn21B4"
+    },
+    {
+      "unit": "RES03",
+      "old": "Adjust",
+      "new": "DexterityModifier",
+      "kind": "local",
+      "evidence": "Player dexterity modifier subtracts from enemy hit chance; armor and bonus scratch bytes are reused and retain names.",
+      "confidence": "high",
+      "scope": "res03_fn282A"
+    },
+    {
+      "unit": "RES03",
+      "old": "Chance",
+      "new": "HitChance",
+      "kind": "local",
+      "evidence": "Player dexterity modifier subtracts from enemy hit chance; armor and bonus scratch bytes are reused and retain names.",
+      "confidence": "high",
+      "scope": "res03_fn282A"
+    },
+    {
+      "unit": "RES03",
+      "old": "Strength",
+      "new": "StrengthModifier",
+      "kind": "local",
+      "evidence": "Attribute-derived attack modifiers and calculated hit chance.",
+      "confidence": "high",
+      "scope": "res03_fn2B6F"
+    },
+    {
+      "unit": "RES03",
+      "old": "Dexterity",
+      "new": "DexterityModifier",
+      "kind": "local",
+      "evidence": "Attribute-derived attack modifiers and calculated hit chance.",
+      "confidence": "high",
+      "scope": "res03_fn2B6F"
+    },
+    {
+      "unit": "RES03",
+      "old": "Chance",
+      "new": "HitChance",
+      "kind": "local",
+      "evidence": "Attribute-derived attack modifiers and calculated hit chance.",
+      "confidence": "high",
+      "scope": "res03_fn2B6F"
+    },
+    {
+      "unit": "RES03",
+      "old": "C",
+      "new": "Key",
+      "kind": "local",
+      "evidence": "Reads Y/N; var argument is Outcome at every call and value2 indicates retreat.",
+      "confidence": "high",
+      "scope": "res03_fn2E4C"
+    },
+    {
+      "unit": "RES03",
+      "old": "State",
+      "new": "ResultCode",
+      "kind": "local",
+      "evidence": "Reads Y/N; var argument is Outcome at every call and value2 indicates retreat.",
+      "confidence": "high",
+      "scope": "res03_fn2E4C"
+    },
+    {
+      "unit": "RES03",
+      "old": "I",
+      "new": "EntityIndex",
+      "kind": "local",
+      "evidence": "EntityIndex scans slots; return0 hits player,1..8 monster,9 boundary,10 continues; Kind selects missile image.",
+      "confidence": "high",
+      "scope": "res03_fn2EC7"
+    },
+    {
+      "unit": "RES03",
+      "old": "Hit",
+      "new": "HitCode",
+      "kind": "local",
+      "evidence": "EntityIndex scans slots; return0 hits player,1..8 monster,9 boundary,10 continues; Kind selects missile image.",
+      "confidence": "high",
+      "scope": "res03_fn2EC7"
+    },
+    {
+      "unit": "RES03",
+      "old": "Kind",
+      "new": "MissileKind",
+      "kind": "local",
+      "evidence": "EntityIndex scans slots; return0 hits player,1..8 monster,9 boundary,10 continues; Kind selects missile image.",
+      "confidence": "high",
+      "scope": "res03_fn2EC7"
+    },
+    {
+      "unit": "RES03",
+      "old": "TargetX",
+      "new": "PlayerX",
+      "kind": "local",
+      "evidence": "EntityIndex scans slots; return0 hits player,1..8 monster,9 boundary,10 continues; Kind selects missile image.",
+      "confidence": "high",
+      "scope": "res03_fn2EC7"
+    },
+    {
+      "unit": "RES03",
+      "old": "TargetY",
+      "new": "PlayerY",
+      "kind": "local",
+      "evidence": "EntityIndex scans slots; return0 hits player,1..8 monster,9 boundary,10 continues; Kind selects missile image.",
+      "confidence": "high",
+      "scope": "res03_fn2EC7"
+    },
+    {
+      "unit": "RES03",
+      "old": "Kind",
+      "new": "SpellKind",
+      "kind": "local",
+      "evidence": "Spell index0..3 and resistance damage divisor used by all call sites.",
+      "confidence": "high",
+      "scope": "res03_fn31D3"
+    },
+    {
+      "unit": "RES03",
+      "old": "Divisor",
+      "new": "DamageDivisor",
+      "kind": "local",
+      "evidence": "Spell index0..3 and resistance damage divisor used by all call sites.",
+      "confidence": "high",
+      "scope": "res03_fn31D3"
+    },
+    {
+      "unit": "RES03",
+      "old": "S",
+      "new": "DamageText",
+      "kind": "local",
+      "evidence": "Spell index0..3 and resistance damage divisor used by all call sites.",
+      "confidence": "high",
+      "scope": "res03_fn31D3"
+    },
+    {
+      "unit": "RES03",
+      "old": "C",
+      "new": "Key",
+      "kind": "local",
+      "evidence": "Spell selection key, integer temporary for target health, and pre-cast success probability. B/N/D are deliberately reused across magic cost, positions, indices and counters.",
+      "confidence": "high",
+      "scope": "CastCombatSpell"
+    },
+    {
+      "unit": "RES03",
+      "old": "H",
+      "new": "TargetHealth",
+      "kind": "local",
+      "evidence": "Spell selection key, integer temporary for target health, and pre-cast success probability. B/N/D are deliberately reused across magic cost, positions, indices and counters.",
+      "confidence": "high",
+      "scope": "CastCombatSpell"
+    },
+    {
+      "unit": "RES03",
+      "old": "R",
+      "new": "CastChance",
+      "kind": "local",
+      "evidence": "Spell selection key, integer temporary for target health, and pre-cast success probability. B/N/D are deliberately reused across magic cost, positions, indices and counters.",
+      "confidence": "high",
+      "scope": "CastCombatSpell"
+    },
+    {
+      "unit": "RES03",
+      "old": "C",
+      "new": "Key",
+      "kind": "local",
+      "evidence": "Key selects backpack slot; I is slot index then swap temporary for item and condition.",
+      "confidence": "high",
+      "scope": "SwapWeapon"
+    },
+    {
+      "unit": "RES03",
+      "old": "I",
+      "new": "SlotOrTemp",
+      "kind": "local",
+      "evidence": "Key selects backpack slot; I is slot index then swap temporary for item and condition.",
+      "confidence": "high",
+      "scope": "SwapWeapon"
+    },
+    {
+      "unit": "RES03",
+      "old": "Number",
+      "new": "SlotText",
+      "kind": "local",
+      "evidence": "Key selects backpack slot; I is slot index then swap temporary for item and condition.",
+      "confidence": "high",
+      "scope": "SwapWeapon"
+    },
+    {
+      "unit": "RES03",
+      "old": "C",
+      "new": "Key",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES03",
+      "old": "Health",
+      "new": "MonsterCount",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES03",
+      "old": "Armor",
+      "new": "MonsterArmor",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES03",
+      "old": "InitialCount",
+      "new": "InitialMonsterCount",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES03",
+      "old": "X",
+      "new": "PlayerX",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES03",
+      "old": "Y",
+      "new": "PlayerY",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES03",
+      "old": "Free",
+      "new": "SquareFree",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES03",
+      "old": "Acted",
+      "new": "MonsterActed",
+      "kind": "local",
+      "evidence": "Health is group count, not individual health; arena player coordinates, shared enemy armor item, collision test and enemy action flag. I/J/K intentionally remain reused scratch counters.",
+      "confidence": "high",
+      "scope": "ResolveCombat"
+    },
+    {
+      "unit": "RES04",
+      "old": "T",
+      "new": "NearbyVisibility",
+      "kind": "local",
+      "evidence": "Saves center3x3 visibility while propagating occlusion across7x7 view.",
+      "confidence": "high",
+      "scope": "BuildVisibility"
+    },
+    {
+      "unit": "RES04",
+      "old": "I",
+      "new": "TileRow",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "J",
+      "new": "TileCol",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "R",
+      "new": "FirstRow",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "C",
+      "new": "FirstCol",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "I",
+      "new": "TileRow",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawOutdoorTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "J",
+      "new": "TileCol",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawOutdoorTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "R",
+      "new": "FirstRow",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawOutdoorTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "C",
+      "new": "FirstCol",
+      "kind": "local",
+      "evidence": "Traverses7x7 map area and converts map coordinates to view-relative image coordinates.",
+      "confidence": "high",
+      "scope": "DrawOutdoorTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "I",
+      "new": "TileCol",
+      "kind": "local",
+      "evidence": "Traverses animated terrain tiles, comparing map row/column against player position.",
+      "confidence": "high",
+      "scope": "AnimateTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "J",
+      "new": "TileRow",
+      "kind": "local",
+      "evidence": "Traverses animated terrain tiles, comparing map row/column against player position.",
+      "confidence": "high",
+      "scope": "AnimateTerrain"
+    },
+    {
+      "unit": "RES04",
+      "old": "I",
+      "new": "TileRow",
+      "kind": "local",
+      "evidence": "Copies tile obstruction flags into7x7 visibility grid.",
+      "confidence": "high",
+      "scope": "UpdateVisibility"
+    },
+    {
+      "unit": "RES04",
+      "old": "J",
+      "new": "TileCol",
+      "kind": "local",
+      "evidence": "Copies tile obstruction flags into7x7 visibility grid.",
+      "confidence": "high",
+      "scope": "UpdateVisibility"
+    },
+    {
+      "unit": "RES04",
+      "old": "I",
+      "new": "Slot",
+      "kind": "local",
+      "evidence": "Pointer array index for either map characters or wandering monsters.",
+      "confidence": "high",
+      "scope": "DrawEntities"
+    },
+    {
+      "unit": "RES04",
+      "old": "I",
+      "new": "Slot",
+      "kind": "local",
+      "evidence": "Pointer array index for either map characters or wandering monsters.",
+      "confidence": "high",
+      "scope": "RedrawAfterMovement"
+    },
+    {
+      "unit": "RES07",
+      "old": "I",
+      "new": "BaseItem",
+      "kind": "local",
+      "evidence": "Last decimal digit selects base item durability before magical bonus additions.",
+      "confidence": "high",
+      "scope": "WeaponRating"
+    },
+    {
+      "unit": "RES07",
+      "old": "I",
+      "new": "BaseItem",
+      "kind": "local",
+      "evidence": "Last decimal digit selects base item durability before magical bonus additions.",
+      "confidence": "high",
+      "scope": "ArmorRating"
+    },
+    {
+      "unit": "RES07",
+      "old": "S",
+      "new": "Description",
+      "kind": "local",
+      "evidence": "Compares present condition against base maximum, then prints description to selected message pane.",
+      "confidence": "high",
+      "scope": "PrintRating"
+    },
+    {
+      "unit": "RES07",
+      "old": "R",
+      "new": "FullCondition",
+      "kind": "local",
+      "evidence": "Compares present condition against base maximum, then prints description to selected message pane.",
+      "confidence": "high",
+      "scope": "PrintRating"
+    },
+    {
+      "unit": "RES07",
+      "old": "Kind",
+      "new": "ItemKind",
+      "kind": "local",
+      "evidence": "Compares present condition against base maximum, then prints description to selected message pane.",
+      "confidence": "high",
+      "scope": "PrintRating"
+    },
+    {
+      "unit": "RES07",
+      "old": "Score",
+      "new": "Condition",
+      "kind": "local",
+      "evidence": "Compares present condition against base maximum, then prints description to selected message pane.",
+      "confidence": "high",
+      "scope": "PrintRating"
+    },
+    {
+      "unit": "RES07",
+      "old": "Side",
+      "new": "MessageSide",
+      "kind": "local",
+      "evidence": "Compares present condition against base maximum, then prints description to selected message pane.",
+      "confidence": "high",
+      "scope": "PrintRating"
+    },
+    {
+      "unit": "RES07",
+      "old": "C",
+      "new": "Key",
+      "kind": "local",
+      "evidence": "Reads key before halting after I/O error.",
+      "confidence": "high",
+      "scope": "CheckIO"
+    },
+    {
+      "unit": "RES07",
+      "old": "C",
+      "new": "Key",
+      "kind": "local",
+      "evidence": "Consumes pending keyboard characters.",
+      "confidence": "high",
+      "scope": "FlushKeyboard"
+    },
+    {
+      "unit": "RES07",
+      "old": "S",
+      "new": "Text",
+      "kind": "local",
+      "evidence": "Text rendered in left message pane.",
+      "confidence": "high",
+      "scope": "PrintLeft"
+    },
+    {
+      "unit": "RES07",
+      "old": "S",
+      "new": "Text",
+      "kind": "local",
+      "evidence": "Text and message category mapped to graphics colors.",
+      "confidence": "high",
+      "scope": "PrintRight"
+    },
+    {
+      "unit": "RES07",
+      "old": "Color",
+      "new": "MessageColor",
+      "kind": "local",
+      "evidence": "Text and message category mapped to graphics colors.",
+      "confidence": "high",
+      "scope": "PrintRight"
+    },
+    {
+      "unit": "RES09",
+      "old": "Note",
+      "new": "NoteNumber",
+      "kind": "local",
+      "evidence": "Note-number lookup selects speaker frequency; PauseTime is trailing silence length.",
+      "confidence": "high",
+      "scope": "PlayNote"
+    },
+    {
+      "unit": "RES09",
+      "old": "Pause",
+      "new": "PauseTime",
+      "kind": "local",
+      "evidence": "Note-number lookup selects speaker frequency; PauseTime is trailing silence length.",
+      "confidence": "high",
+      "scope": "PlayNote"
+    }
+  ],
+  "late_semantic_corrections": {
+    "Agility": "Dexterity",
+    "PlayerImage": "BlankTileImage",
+    "SavedScreen": "PlayerImage",
+    "TerrainMovement": "BlocksSight",
+    "TerrainFlags": "BlocksMovement",
+    "group record Health": "MemberCount"
+  },
+  "global_field_evidence": [
+    {
+      "unit": "RES01",
+      "old": "ds0804",
+      "offset": 2052,
+      "type": "Byte",
+      "new": "InRegion"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0628",
+      "offset": 1576,
+      "type": "Byte",
+      "new": "LocalX"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0629",
+      "offset": 1577,
+      "type": "Byte",
+      "new": "LocalY"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0803",
+      "offset": 2051,
+      "type": "ShortInt",
+      "new": "Suspicion"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds028F",
+      "offset": 655,
+      "type": "Byte",
+      "new": "Screen.Keys.AreaMode"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds02CA",
+      "offset": 714,
+      "type": "array[0..29] of Byte",
+      "new": "TerrainFlags"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds02E8",
+      "offset": 744,
+      "type": "array[0..29] of Byte",
+      "new": "TerrainMovement"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds02C6",
+      "offset": 710,
+      "type": "Pointer",
+      "new": "WorldMap"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0356",
+      "offset": 854,
+      "type": "array[0..14] of Pointer",
+      "new": "ActorImages"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0392",
+      "offset": 914,
+      "type": "Pointer",
+      "new": "PlayerImage"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds07F0",
+      "offset": 2032,
+      "type": "Pointer",
+      "new": "BlankMessage"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds07F4",
+      "offset": 2036,
+      "type": "Pointer",
+      "new": "MessageScroll"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds06AA",
+      "offset": 1706,
+      "type": "Word",
+      "new": "ImageSizeBytes"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0800",
+      "offset": 2048,
+      "type": "Byte",
+      "new": "DungeonLevel"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0805",
+      "offset": 2053,
+      "type": "Byte",
+      "new": "EncounterMode"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds02C2",
+      "offset": 706,
+      "type": "^TMap",
+      "new": "LocalMap"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0396",
+      "offset": 918,
+      "type": "TPlayerState",
+      "new": "Player"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0306",
+      "offset": 774,
+      "type": "array[0..19] of Pointer",
+      "new": "TileImages"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds03E4",
+      "offset": 996,
+      "type": "array[0..12] of array[0..27] of Byte",
+      "new": "EnemyTemplates"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds0550",
+      "offset": 1360,
+      "type": "array[0..25] of Pointer",
+      "new": "ItemImages"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds062A",
+      "offset": 1578,
+      "type": "file",
+      "new": "GameFile"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds06AC",
+      "offset": 1708,
+      "type": "array[1..18,1..18] of Byte",
+      "new": "ImagePixels"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds07FA",
+      "offset": 2042,
+      "type": "Byte",
+      "new": "ImageIndex"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds07FC",
+      "offset": 2044,
+      "type": "Pointer",
+      "new": "SavedScreen"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds05B4",
+      "offset": 1460,
+      "type": "array[0..3] of ^TShortRecord",
+      "new": "ShortEntities"
+    },
+    {
+      "unit": "RES01",
+      "old": "ds05C4",
+      "offset": 1476,
+      "type": "array[0..24] of ^TEncounterRecord",
+      "new": "Encounters"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds0803",
+      "offset": 2051,
+      "type": "ShortInt",
+      "new": "Suspicion"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds028f",
+      "offset": 655,
+      "type": "Byte",
+      "new": "Screen.Keys.AreaMode"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds02c2",
+      "offset": 706,
+      "type": "^TMap50",
+      "new": "LocalMap"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds02c6",
+      "offset": 710,
+      "type": "^TMap100",
+      "new": "WorldMap"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds02ca",
+      "offset": 714,
+      "type": "array[0..29] of Byte",
+      "new": "TerrainFlags"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds03a2",
+      "offset": 930,
+      "type": "Byte",
+      "new": "Player.Level"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds03af",
+      "offset": 943,
+      "type": "Byte",
+      "new": "Player.Abilities.Strength"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds03d3",
+      "offset": 979,
+      "type": "Byte",
+      "new": "Player.WorldX"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds03d4",
+      "offset": 980,
+      "type": "Byte",
+      "new": "Player.WorldY"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds0628",
+      "offset": 1576,
+      "type": "Byte",
+      "new": "LocalX"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds0629",
+      "offset": 1577,
+      "type": "Byte",
+      "new": "LocalY"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds03a5",
+      "offset": 933,
+      "type": "Integer",
+      "new": "Player.Health"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds03a7",
+      "offset": 935,
+      "type": "Integer",
+      "new": "Player.Gold"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds03e4",
+      "offset": 996,
+      "type": "array[0..12,0..27] of Byte",
+      "new": "EnemyTemplates"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds05b4",
+      "offset": 1460,
+      "type": "array[0..3] of PShortEntity",
+      "new": "ShortEntities"
+    },
+    {
+      "unit": "RES02",
+      "old": "ds05c4",
+      "offset": 1476,
+      "type": "array[0..24] of PEncounterEntity",
+      "new": "Encounters"
+    },
+    {
+      "unit": "RES03",
+      "old": "WeaponCondition",
+      "offset": 989,
+      "type": "array[1..5] of Byte",
+      "new": "Player.Condition.Pack"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds028e",
+      "offset": 654,
+      "type": "Byte",
+      "new": "Screen.Keys.SoundOn"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03c7",
+      "offset": 967,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Missions[3]"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03c9",
+      "offset": 969,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Claims.Values[0]"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03d2",
+      "offset": 978,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Special.RustArmor"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds038e",
+      "offset": 910,
+      "type": "Pointer",
+      "new": "ActorImages[14]"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds07fc",
+      "offset": 2044,
+      "type": "Pointer",
+      "new": "SavedScreen"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds0550",
+      "offset": 1360,
+      "type": "array[0..100] of Pointer",
+      "new": "ItemImages"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds0356",
+      "offset": 854,
+      "type": "array[0..20] of Pointer",
+      "new": "ActorImages"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03d6",
+      "offset": 982,
+      "type": "array[0..5] of Byte",
+      "new": "Player.Inventory.Items"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03dcs",
+      "offset": 988,
+      "type": "array[0..5] of ShortInt",
+      "new": "Player.Condition.SignedValues"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03b5",
+      "offset": 949,
+      "type": "Byte",
+      "new": "Player.Abilities.BaseSkills.Attack"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03b6",
+      "offset": 950,
+      "type": "Byte",
+      "new": "Player.Abilities.BaseSkills.Defense"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03b7",
+      "offset": 951,
+      "type": "Byte",
+      "new": "Player.Abilities.BaseSkills.OffensiveMagic"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03b8",
+      "offset": 952,
+      "type": "Byte",
+      "new": "Player.Abilities.BaseSkills.DefensiveMagic"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03b9",
+      "offset": 953,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.Attack"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03ba",
+      "offset": 954,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.Defense"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03bb",
+      "offset": 955,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.OffensiveMagic"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03bc",
+      "offset": 956,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.DefensiveMagic"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03e4",
+      "offset": 996,
+      "type": "array[0..12] of TEnemyDef",
+      "new": "EnemyTemplates"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds030a",
+      "offset": 778,
+      "type": "Pointer",
+      "new": "TileImages[1]"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds0326",
+      "offset": 806,
+      "type": "Pointer",
+      "new": "TileImages[8]"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds036e",
+      "offset": 878,
+      "type": "Pointer",
+      "new": "ActorImages[6]"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds028f",
+      "offset": 655,
+      "type": "Byte",
+      "new": "Screen.Keys.AreaMode"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds0396",
+      "offset": 918,
+      "type": "String[10]",
+      "new": "Player.Name"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03d3",
+      "offset": 979,
+      "type": "Byte",
+      "new": "Player.WorldX"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03d4",
+      "offset": 980,
+      "type": "Byte",
+      "new": "Player.WorldY"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03b1",
+      "offset": 945,
+      "type": "Byte",
+      "new": "Player.Abilities.Agility"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03a1",
+      "offset": 929,
+      "type": "Byte",
+      "new": "Player.Race"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03a2",
+      "offset": 930,
+      "type": "Byte",
+      "new": "Player.Level"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03ad",
+      "offset": 941,
+      "type": "Byte",
+      "new": "Player.MaximumMana"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03ae",
+      "offset": 942,
+      "type": "Byte",
+      "new": "Player.Mana"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03cf",
+      "offset": 975,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Special.BlueRose"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03d5",
+      "offset": 981,
+      "type": "Byte",
+      "new": "Player.Effect"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03a3",
+      "offset": 931,
+      "type": "Integer",
+      "new": "Player.MaximumHealth"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03a5",
+      "offset": 933,
+      "type": "Integer",
+      "new": "Player.Health"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03a7",
+      "offset": 935,
+      "type": "Integer",
+      "new": "Player.Gold"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03a9",
+      "offset": 937,
+      "type": "LongInt",
+      "new": "Player.Experience"
+    },
+    {
+      "unit": "RES03",
+      "old": "Attributes",
+      "offset": 943,
+      "type": "array[1..6] of Byte",
+      "new": "Player.Abilities.Attributes"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds06aa",
+      "offset": 1706,
+      "type": "Word",
+      "new": "ImageSizeBytes"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds0628",
+      "offset": 1576,
+      "type": "Byte",
+      "new": "LocalX"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds0629",
+      "offset": 1577,
+      "type": "Byte",
+      "new": "LocalY"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03af",
+      "offset": 943,
+      "type": "Byte",
+      "new": "Player.Abilities.Strength"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03b3",
+      "offset": 947,
+      "type": "Byte",
+      "new": "Player.Abilities.Charisma"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03c2",
+      "offset": 962,
+      "type": "Byte",
+      "new": "Player.Abilities.Weapon"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03c3",
+      "offset": 963,
+      "type": "Byte",
+      "new": "Player.Equipment.Armor"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03dc",
+      "offset": 988,
+      "type": "ShortInt",
+      "new": "Player.Condition.Equipped"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds03e2",
+      "offset": 994,
+      "type": "ShortInt",
+      "new": "Player.ArmorCondition"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds07f4",
+      "offset": 2036,
+      "type": "Pointer",
+      "new": "MessageScroll"
+    },
+    {
+      "unit": "RES03",
+      "old": "ds07f8",
+      "offset": 2040,
+      "type": "Byte",
+      "new": "RightMessageLine"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds02e8",
+      "offset": 744,
+      "type": "array[0..29] of Byte",
+      "new": "TerrainMovement"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds02c2",
+      "offset": 706,
+      "type": "^TMap50",
+      "new": "LocalMap"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds02c6",
+      "offset": 710,
+      "type": "^TMap100",
+      "new": "WorldMap"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0306",
+      "offset": 774,
+      "type": "array[0..19] of Pointer",
+      "new": "TileImages"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0356",
+      "offset": 854,
+      "type": "array[0..14] of Pointer",
+      "new": "ActorImages"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0392",
+      "offset": 914,
+      "type": "Pointer",
+      "new": "PlayerImage"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0550",
+      "offset": 1360,
+      "type": "array[0..24] of Pointer",
+      "new": "ItemImages"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds05b4",
+      "offset": 1460,
+      "type": "array[0..3] of ^TEntity",
+      "new": "ShortEntities"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds05c4",
+      "offset": 1476,
+      "type": "array[0..24] of ^TMonster",
+      "new": "Encounters"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds028f",
+      "offset": 655,
+      "type": "Byte",
+      "new": "Screen.Keys.AreaMode"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds03d3",
+      "offset": 979,
+      "type": "Byte",
+      "new": "Player.WorldX"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds03d4",
+      "offset": 980,
+      "type": "Byte",
+      "new": "Player.WorldY"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0628",
+      "offset": 1576,
+      "type": "Byte",
+      "new": "LocalX"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0629",
+      "offset": 1577,
+      "type": "Byte",
+      "new": "LocalY"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0801",
+      "offset": 2049,
+      "type": "Byte",
+      "new": "ViewY"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0802",
+      "offset": 2050,
+      "type": "Byte",
+      "new": "ViewX"
+    },
+    {
+      "unit": "RES04",
+      "old": "ds0290",
+      "offset": 656,
+      "type": "array[1..7,1..7] of Byte",
+      "new": "Screen.Visibility"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds07f0",
+      "offset": 2032,
+      "type": "Pointer",
+      "new": "BlankMessage"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds07f4",
+      "offset": 2036,
+      "type": "Pointer",
+      "new": "MessageScroll"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds07f8",
+      "offset": 2040,
+      "type": "Byte",
+      "new": "RightMessageLine"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds07f9",
+      "offset": 2041,
+      "type": "Byte",
+      "new": "LeftMessageLine"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds03c2",
+      "offset": 962,
+      "type": "Byte",
+      "new": "Player.Abilities.Weapon"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds03c3",
+      "offset": 963,
+      "type": "Byte",
+      "new": "Player.Equipment.Armor"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds03dc",
+      "offset": 988,
+      "type": "ShortInt",
+      "new": "Player.Condition.Equipped"
+    },
+    {
+      "unit": "RES07",
+      "old": "ds03e2",
+      "offset": 994,
+      "type": "ShortInt",
+      "new": "Player.ArmorCondition"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03D3",
+      "offset": 979,
+      "type": "Byte",
+      "new": "Player.WorldX"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03D4",
+      "offset": 980,
+      "type": "Byte",
+      "new": "Player.WorldY"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds028F",
+      "offset": 655,
+      "type": "Byte",
+      "new": "Screen.Keys.AreaMode"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03D1",
+      "offset": 977,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Special.BoughtDrinks"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03C3",
+      "offset": 963,
+      "type": "Byte",
+      "new": "Player.Equipment.Armor"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03CC",
+      "offset": 972,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Claims.Values[3]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0803",
+      "offset": 2051,
+      "type": "ShortInt",
+      "new": "Suspicion"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03D6",
+      "offset": 982,
+      "type": "array[0..5] of Byte",
+      "new": "Player.Inventory.Items"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03DC",
+      "offset": 988,
+      "type": "array[0..5] of ShortInt",
+      "new": "Player.Condition.SignedValues"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03E2",
+      "offset": 994,
+      "type": "ShortInt",
+      "new": "Player.ArmorCondition"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds028E",
+      "offset": 654,
+      "type": "Byte",
+      "new": "Screen.Keys.SoundOn"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03C9",
+      "offset": 969,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Claims.Values[0]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0289",
+      "offset": 649,
+      "type": "array[0..7,1..7] of Byte",
+      "new": "Screen.VisibilityWithMargin"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds02C2",
+      "offset": 706,
+      "type": "^TLocalMap",
+      "new": "LocalMap"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds02E8",
+      "offset": 744,
+      "type": "array[0..29] of Byte",
+      "new": "TerrainMovement"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0396",
+      "offset": 918,
+      "type": "String[10]",
+      "new": "Player.Name"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0326",
+      "offset": 806,
+      "type": "Pointer",
+      "new": "TileImages[8]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0336",
+      "offset": 822,
+      "type": "Pointer",
+      "new": "TileImages[12]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds033A",
+      "offset": 826,
+      "type": "Pointer",
+      "new": "TileImages[13]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds033E",
+      "offset": 830,
+      "type": "Pointer",
+      "new": "TileImages[14]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0342",
+      "offset": 834,
+      "type": "Pointer",
+      "new": "TileImages[15]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0346",
+      "offset": 838,
+      "type": "Pointer",
+      "new": "TileImages[16]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds034A",
+      "offset": 842,
+      "type": "Pointer",
+      "new": "TileImages[17]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds034E",
+      "offset": 846,
+      "type": "Pointer",
+      "new": "TileImages[18]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0352",
+      "offset": 850,
+      "type": "Pointer",
+      "new": "TileImages[19]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds037E",
+      "offset": 894,
+      "type": "Pointer",
+      "new": "ActorImages[10]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0392",
+      "offset": 914,
+      "type": "Pointer",
+      "new": "PlayerImage"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0550",
+      "offset": 1360,
+      "type": "Pointer",
+      "new": "ItemImages[0]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0554",
+      "offset": 1364,
+      "type": "Pointer",
+      "new": "ItemImages[1]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0560",
+      "offset": 1376,
+      "type": "Pointer",
+      "new": "ItemImages[4]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0564",
+      "offset": 1380,
+      "type": "Pointer",
+      "new": "ItemImages[5]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0568",
+      "offset": 1384,
+      "type": "Pointer",
+      "new": "ItemImages[6]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds056C",
+      "offset": 1388,
+      "type": "Pointer",
+      "new": "ItemImages[7]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0570",
+      "offset": 1392,
+      "type": "Pointer",
+      "new": "ItemImages[8]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0574",
+      "offset": 1396,
+      "type": "Pointer",
+      "new": "ItemImages[9]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0578",
+      "offset": 1400,
+      "type": "Pointer",
+      "new": "ItemImages[10]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds057C",
+      "offset": 1404,
+      "type": "Pointer",
+      "new": "ItemImages[11]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0580",
+      "offset": 1408,
+      "type": "Pointer",
+      "new": "ItemImages[12]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds059C",
+      "offset": 1436,
+      "type": "Pointer",
+      "new": "ItemImages[19]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds05A0",
+      "offset": 1440,
+      "type": "Pointer",
+      "new": "ItemImages[20]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds05A4",
+      "offset": 1444,
+      "type": "Pointer",
+      "new": "ItemImages[21]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03A2",
+      "offset": 930,
+      "type": "Byte",
+      "new": "Player.Level"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03A7",
+      "offset": 935,
+      "type": "Integer",
+      "new": "Player.Gold"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03A9",
+      "offset": 937,
+      "type": "LongInt",
+      "new": "Player.Experience"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03C4",
+      "offset": 964,
+      "type": "array[0..4] of Byte",
+      "new": "Player.Equipment.Progress.Missions"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03A1",
+      "offset": 929,
+      "type": "Byte",
+      "new": "Player.Race"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03AD",
+      "offset": 941,
+      "type": "Byte",
+      "new": "Player.MaximumMana"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03AE",
+      "offset": 942,
+      "type": "Byte",
+      "new": "Player.Mana"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03D5",
+      "offset": 981,
+      "type": "Byte",
+      "new": "Player.Effect"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03AF",
+      "offset": 943,
+      "type": "array[1..6] of Byte",
+      "new": "Player.Abilities.Attributes"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03B8",
+      "offset": 952,
+      "type": "array[0..9] of Byte",
+      "new": "Player.Abilities.SkillScores"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03B4",
+      "offset": 948,
+      "type": "array[0..9] of Byte",
+      "new": "Player.Abilities.AttributeSkillScores"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03A3",
+      "offset": 931,
+      "type": "Integer",
+      "new": "Player.MaximumHealth"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds03A5",
+      "offset": 933,
+      "type": "Integer",
+      "new": "Player.Health"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0628",
+      "offset": 1576,
+      "type": "Byte",
+      "new": "LocalX"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0629",
+      "offset": 1577,
+      "type": "Byte",
+      "new": "LocalY"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0801",
+      "offset": 2049,
+      "type": "Byte",
+      "new": "ViewY"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds0802",
+      "offset": 2050,
+      "type": "Byte",
+      "new": "ViewX"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds032A",
+      "offset": 810,
+      "type": "Pointer",
+      "new": "TileImages[9]"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds07FC",
+      "offset": 2044,
+      "type": "Pointer",
+      "new": "SavedScreen"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds02C6",
+      "offset": 710,
+      "type": "^TWorldMap",
+      "new": "WorldMap"
+    },
+    {
+      "unit": "RES00",
+      "old": "ds062A",
+      "offset": 1578,
+      "type": "file",
+      "new": "GameFile"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds0396",
+      "offset": 918,
+      "type": "String[10]",
+      "new": "Player.Name"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03b9",
+      "offset": 953,
+      "type": "array[1..9] of Byte",
+      "new": "Player.Abilities.Skills.Values"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds028e",
+      "offset": 654,
+      "type": "Byte",
+      "new": "Screen.Keys.SoundOn"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds062a",
+      "offset": 1578,
+      "type": "File",
+      "new": "GameFile"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds06aa",
+      "offset": 1706,
+      "type": "Word",
+      "new": "ImageSizeBytes"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds0306",
+      "offset": 774,
+      "type": "array[0..15] of Pointer",
+      "new": "TileImages"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds0356",
+      "offset": 854,
+      "type": "array[0..7] of Pointer",
+      "new": "ActorImages"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds0550",
+      "offset": 1360,
+      "type": "array[0..24] of Pointer",
+      "new": "ItemImages"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03a1",
+      "offset": 929,
+      "type": "Byte",
+      "new": "Player.Race"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03a2",
+      "offset": 930,
+      "type": "Byte",
+      "new": "Player.Level"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03ad",
+      "offset": 941,
+      "type": "Byte",
+      "new": "Player.MaximumMana"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03ae",
+      "offset": 942,
+      "type": "Byte",
+      "new": "Player.Mana"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03d3",
+      "offset": 979,
+      "type": "Byte",
+      "new": "Player.WorldX"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03d4",
+      "offset": 980,
+      "type": "Byte",
+      "new": "Player.WorldY"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03d5",
+      "offset": 981,
+      "type": "Byte",
+      "new": "Player.Effect"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03d6",
+      "offset": 982,
+      "type": "Byte",
+      "new": "Player.Inventory.First"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03d7",
+      "offset": 983,
+      "type": "Byte",
+      "new": "Player.Inventory.Second"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03a3",
+      "offset": 931,
+      "type": "Integer",
+      "new": "Player.MaximumHealth"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03a5",
+      "offset": 933,
+      "type": "Integer",
+      "new": "Player.Health"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03a7",
+      "offset": 935,
+      "type": "Integer",
+      "new": "Player.Gold"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03a9",
+      "offset": 937,
+      "type": "LongInt",
+      "new": "Player.Experience"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03af",
+      "offset": 943,
+      "type": "array[1..6] of Byte",
+      "new": "Player.Abilities.Attributes"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03c4",
+      "offset": 964,
+      "type": "array[1..6] of Byte",
+      "new": "Player.Equipment.Progress.Completed"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03ca",
+      "offset": 970,
+      "type": "array[1..5] of Byte",
+      "new": "Player.Equipment.Progress.Claims.Remaining"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03dd",
+      "offset": 989,
+      "type": "array[1..5] of Byte",
+      "new": "Player.Condition.Pack"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03b5",
+      "offset": 949,
+      "type": "array[1..4] of Byte",
+      "new": "Player.Abilities.BaseSkills.Values"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03cf",
+      "offset": 975,
+      "type": "array[1..4] of Byte",
+      "new": "Player.Equipment.Progress.Special.Values"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03d8",
+      "offset": 984,
+      "type": "array[2..5] of Byte",
+      "new": "Player.Inventory.Pack"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03c2",
+      "offset": 962,
+      "type": "Byte",
+      "new": "Player.Abilities.Weapon"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03c3",
+      "offset": 963,
+      "type": "Byte",
+      "new": "Player.Equipment.Armor"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03dc",
+      "offset": 988,
+      "type": "ShortInt",
+      "new": "Player.Condition.Equipped"
+    },
+    {
+      "unit": "RES05",
+      "old": "ds03e2",
+      "offset": 994,
+      "type": "ShortInt",
+      "new": "Player.ArmorCondition"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds09ea",
+      "offset": 2538,
+      "type": "Byte",
+      "new": "BreakCheck"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds09eb",
+      "offset": 2539,
+      "type": "Byte",
+      "new": "EOFCheck"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds09ec",
+      "offset": 2540,
+      "type": "Byte",
+      "new": "VideoDirect"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds09ed",
+      "offset": 2541,
+      "type": "Byte",
+      "new": "SnowCheck"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03e2",
+      "offset": 994,
+      "type": "ShortInt",
+      "new": "Player.ArmorCondition"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "TerrainFlags",
+      "offset": 714,
+      "type": "array[0..29] of Byte",
+      "new": "TerrainFlags"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "GameFile",
+      "offset": 1578,
+      "type": "File",
+      "new": "GameFile"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "QuestItems",
+      "offset": 963,
+      "type": "array[0..5] of Byte",
+      "new": "Player.Equipment.QuestItems"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "QuestClaimed",
+      "offset": 969,
+      "type": "array[0..5] of Byte",
+      "new": "Player.Equipment.Progress.Claims.Values"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03ce",
+      "offset": 974,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Claims.Values[5]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03a9",
+      "offset": 937,
+      "type": "LongInt",
+      "new": "Player.Experience"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0316",
+      "offset": 790,
+      "type": "Pointer",
+      "new": "TileImages[4]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0336",
+      "offset": 822,
+      "type": "Pointer",
+      "new": "TileImages[12]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0376",
+      "offset": 886,
+      "type": "Pointer",
+      "new": "ActorImages[8]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds056c",
+      "offset": 1388,
+      "type": "Pointer",
+      "new": "ItemImages[7]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds05a0",
+      "offset": 1440,
+      "type": "Pointer",
+      "new": "ItemImages[20]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03d1",
+      "offset": 977,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Special.BoughtDrinks"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03ba",
+      "offset": 954,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.Defense"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03bc",
+      "offset": 956,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.DefensiveMagic"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c1",
+      "offset": 961,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.Perception"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c2",
+      "offset": 962,
+      "type": "Byte",
+      "new": "Player.Abilities.Weapon"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ItemFlags",
+      "offset": 988,
+      "type": "array[0..5] of Byte",
+      "new": "Player.Condition.Values"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03a7",
+      "offset": 935,
+      "type": "Integer",
+      "new": "Player.Gold"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Inventory",
+      "offset": 982,
+      "type": "array[0..5] of Byte",
+      "new": "Player.Inventory.Items"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03ad",
+      "offset": 941,
+      "type": "Byte",
+      "new": "Player.MaximumMana"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c0",
+      "offset": 960,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.Stealing"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03ae",
+      "offset": 942,
+      "type": "Byte",
+      "new": "Player.Mana"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03b0",
+      "offset": 944,
+      "type": "Byte",
+      "new": "Player.Abilities.Intelligence"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03bd",
+      "offset": 957,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.MiscMagic"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03bb",
+      "offset": 955,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.OffensiveMagic"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03b9",
+      "offset": 953,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.Attack"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03a3",
+      "offset": 931,
+      "type": "Integer",
+      "new": "Player.MaximumHealth"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0288",
+      "offset": 648,
+      "type": "TMainKeys",
+      "new": "Screen.Keys"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0290",
+      "offset": 656,
+      "type": "array[1..7,1..7] of Byte",
+      "new": "Screen.Visibility"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03b2",
+      "offset": 946,
+      "type": "Byte",
+      "new": "Player.Abilities.Constitution"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03b3",
+      "offset": 947,
+      "type": "Byte",
+      "new": "Player.Abilities.Charisma"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03cf",
+      "offset": 975,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Special.BlueRose"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03d2",
+      "offset": 978,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Special.RustArmor"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03d0",
+      "offset": 976,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Special.MetDalagash"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03a2",
+      "offset": 930,
+      "type": "Byte",
+      "new": "Player.Level"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0396",
+      "offset": 918,
+      "type": "String[10]",
+      "new": "Player.Name"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c4",
+      "offset": 964,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Missions[0]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c5",
+      "offset": 965,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Missions[1]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c6",
+      "offset": 966,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Missions[2]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c7",
+      "offset": 967,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Missions[3]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03c8",
+      "offset": 968,
+      "type": "Byte",
+      "new": "Player.Equipment.Progress.Missions[4]"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0804",
+      "offset": 2052,
+      "type": "Byte",
+      "new": "InRegion"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "Templates",
+      "offset": 996,
+      "type": "array[0..12] of TTemplate",
+      "new": "EnemyTemplates"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds05b4",
+      "offset": 1460,
+      "type": "array[0..3] of ^TShortEntity",
+      "new": "ShortEntities"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds05c4",
+      "offset": 1476,
+      "type": "array[0..24] of ^TEncounterEntity",
+      "new": "Encounters"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds02c6",
+      "offset": 710,
+      "type": "^TWorldMap",
+      "new": "WorldMap"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds07fc",
+      "offset": 2044,
+      "type": "Pointer",
+      "new": "SavedScreen"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03d3",
+      "offset": 979,
+      "type": "Byte",
+      "new": "Player.WorldX"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03d4",
+      "offset": 980,
+      "type": "Byte",
+      "new": "Player.WorldY"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03d5",
+      "offset": 981,
+      "type": "Byte",
+      "new": "Player.Effect"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03a1",
+      "offset": 929,
+      "type": "Byte",
+      "new": "Player.Race"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0800",
+      "offset": 2048,
+      "type": "Byte",
+      "new": "DungeonLevel"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0801",
+      "offset": 2049,
+      "type": "Byte",
+      "new": "ViewY"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0802",
+      "offset": 2050,
+      "type": "Byte",
+      "new": "ViewX"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0805",
+      "offset": 2053,
+      "type": "Byte",
+      "new": "EncounterMode"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds028f",
+      "offset": 655,
+      "type": "Byte",
+      "new": "Screen.Keys.AreaMode"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0628",
+      "offset": 1576,
+      "type": "Byte",
+      "new": "LocalX"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0629",
+      "offset": 1577,
+      "type": "Byte",
+      "new": "LocalY"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03af",
+      "offset": 943,
+      "type": "Byte",
+      "new": "Player.Abilities.Strength"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03bf",
+      "offset": 959,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.Climbing"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03a5",
+      "offset": 933,
+      "type": "Integer",
+      "new": "Player.Health"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds02c2",
+      "offset": 706,
+      "type": "^TLocalMap",
+      "new": "LocalMap"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0803",
+      "offset": 2051,
+      "type": "ShortInt",
+      "new": "Suspicion"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds028e",
+      "offset": 654,
+      "type": "Byte",
+      "new": "Screen.Keys.SoundOn"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03b1",
+      "offset": 945,
+      "type": "Byte",
+      "new": "Player.Abilities.Agility"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03b4",
+      "offset": 948,
+      "type": "Byte",
+      "new": "Player.Abilities.Luck"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds03be",
+      "offset": 958,
+      "type": "Byte",
+      "new": "Player.Abilities.Skills.LockPicking"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0306",
+      "offset": 774,
+      "type": "array[0..19] of Pointer",
+      "new": "TileImages"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0356",
+      "offset": 854,
+      "type": "array[0..14] of Pointer",
+      "new": "ActorImages"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds0392",
+      "offset": 914,
+      "type": "Pointer",
+      "new": "PlayerImage"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds06aa",
+      "offset": 1706,
+      "type": "Word",
+      "new": "ImageSizeBytes"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds07f0",
+      "offset": 2032,
+      "type": "Pointer",
+      "new": "BlankMessage"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds07f4",
+      "offset": 2036,
+      "type": "Pointer",
+      "new": "MessageScroll"
+    },
+    {
+      "unit": "VAMPYR",
+      "old": "ds07f9",
+      "offset": 2041,
+      "type": "Byte",
+      "new": "LeftMessageLine"
+    }
+  ],
+  "source_polish": {
+    "coordinate_names": {
+      "Row": "X",
+      "Col": "Y",
+      "TileRow": "TileX",
+      "TileCol": "TileY",
+      "FirstRow": "FirstX",
+      "FirstCol": "FirstY"
+    },
+    "type_correction": {
+      "Globals.TSkillFlags": "Globals.TSkills"
+    },
+    "constants": {
+      "note": "Ordinary compile-time constants, replacing values only in verified semantic contexts. Boat direction codes differ from projectile direction codes.",
+      "declarations": {
+        "WorldRegion": "1",
+        "TownRegion": "2",
+        "DungeonRegion": "3",
+        "HeavenRegion": "4",
+        "RaceHuman": "0",
+        "RaceDwarf": "1",
+        "RaceElf": "2",
+        "RaceCorantir": "3",
+        "RaceVictor": "4",
+        "RaceBrian": "5",
+        "NoEffect": "0",
+        "WizardEye": "1",
+        "MysticalBoost": "2",
+        "Heroism": "3",
+        "SpellProtection": "4",
+        "Shield": "5",
+        "IronSkin": "6",
+        "Confusion": "7",
+        "TimeDelay": "8",
+        "FadeOut": "1",
+        "FadeIn": "2",
+        "BoatNorth": "1",
+        "BoatEast": "2",
+        "BoatWest": "3",
+        "BoatSouth": "4",
+        "PlayerRecordBytes": "77",
+        "EncounterRecordBytes": "147",
+        "SignRecordBytes": "144",
+        "MapCharacterBytes": "148",
+        "MonsterRecordBytes": "28",
+        "TileRecordBytes": "324",
+        "WorldMapBytes": "11000",
+        "LocalMapBytes": "2500",
+        "BoatCourseBytes": "25",
+        "KeyRight": "#77",
+        "KeyLeft": "#75",
+        "KeyDown": "#80",
+        "KeyUp": "#72",
+        "CombatWon": "0",
+        "CombatLost": "1",
+        "PlayerRetreated": "2",
+        "EnemyRetreated": "3",
+        "CombatContinues": "10",
+        "NoTarget": "255",
+        "TKeys": "record\n    Key, Reply: Char",
+        "TScreenState": "record\n    case Byte of\n    0: (Keys: TKeys",
+        "TBaseSkills": "record\n    case Byte of\n    0: (Attack, Defense, OffensiveMagic, DefensiveMagic: Byte)",
+        "TSkills": "record\n    case Byte of\n    0: (Attack, Defense, OffensiveMagic, DefensiveMagic, MiscMagic, LockPicking, Climbing, Stealing,\n      Perception: Byte)",
+        "TAbilities": "record\n    case Byte of\n    0: (Strength, Intelligence, Dexterity, Constitution, Charisma,\n      Luck: Byte",
+        "TQuestClaims": "record\n    case Byte of\n    0: (Values: array[0..5] of Byte)",
+        "TSpecialItems": "record\n    case Byte of\n    0: (BlueRose, MetDalagash, BoughtDrinks, RustArmor: Byte)",
+        "TQuestProgress": "record\n    case Byte of\n    0: (Missions: array[0..4] of Byte",
+        "TEquipment": "record\n    case Byte of\n    0: (Armor: Byte",
+        "TInventory": "record\n    case Byte of\n    0: (Items: array[0..5] of Byte)",
+        "TItemCondition": "record\n    case Byte of\n    0: (SignedValues: array[0..5] of ShortInt)",
+        "TPlayer": "record\n    Name: string[10]",
+        "TMap": "array[1..50, 1..50] of Byte",
+        "TWorldMap": "array[1..110, 1..100] of Byte",
+        "TMonsterHealth": "record\n    case Byte of\n    0: (Value: Integer)",
+        "TEnemyTemplate": "record\n    Name: string[15]",
+        "TWanderingMonster": "record\n    Kind, State, MemberCount, X, Y, OldTile: Byte\n  end",
+        "PWanderingMonster": "^TWanderingMonster",
+        "TMapCharacter": "record\n    Kind, State, MemberCount, X, Y: Byte",
+        "PMapCharacter": "^TMapCharacter"
+      }
+    },
+    "data_formats": "docs/data-formats.md",
+    "existing_string_literals_unchanged": true
+  },
+  "state_semantics": {
+    "evidence": "original/re/state-semantics.json",
+    "documentation": "docs/state-semantics.md",
+    "source_changes": [
+      "Named five quest completion events, five reward claims, and the victory flag.",
+      "Replaced six-byte mixed inventory views with EffectTurns and Backpack[1..5].",
+      "Named the monster ability and treasure class fields and codes.",
+      "Named AreaTreasureClass, SignAreaIndex and HearMonsters from their observed uses."
+    ],
+    "preexisting_string_literals_unchanged": true
+  }
+}
