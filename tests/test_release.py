@@ -44,6 +44,12 @@ class ReleaseTests(unittest.TestCase):
                     self.assertEqual(hashlib.sha256(tar.extractfile(name).read()).hexdigest(),entry['sha256'])
                 for path in ['original/src/VAMPYR.PAS','ports/freepascal/README.md','tools/Exhume/LICENSE',release.VIRTUAL_REVISION]:
                     self.assertIn(prefix+path,names)
+                if (release.ROOT/'ports/freepascal/src/VAMPYR.PAS').exists():
+                    for path in ['ports/freepascal/src/VAMPYR.PAS','ports/freepascal/src/BGICompat.pas',
+                                 'ports/freepascal/native/platform.c','ports/freepascal/vendor/sdl-bgi/SDL2_bgi.c',
+                                 'ports/freepascal/build.py','ports/freepascal/test.py']:
+                        self.assertIn(prefix+path,names)
+
                 for m in members:
                     self.assertTrue(m.isfile())
                     self.assertEqual(m.mtime,0)

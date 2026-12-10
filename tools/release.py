@@ -176,6 +176,14 @@ def release_entries():
     names=(ROOT/'release-files.txt').read_text().splitlines()
     if len(names)!=len(set(names)):
         raise ReleaseError('Duplicate release file entries.')
+    if (ROOT/'.git').exists() and (EXHUME/'.git').exists():
+        root_files=subprocess.check_output(['git','-C',str(ROOT),'ls-files','-z'],text=True).split('\0')
+        dependency_files=subprocess.check_output(['git','-C',str(EXHUME),'ls-files','-z'],text=True).split('\0')
+        expected={p for p in root_files if p and p!='tools/Exhume'}
+        expected.update('tools/Exhume/'+p for p in dependency_files if p)
+        if set(names)!=expected:
+            raise ReleaseError('Release inventory differs from tracked files; review release-files.txt: '+str(sorted(set(names)^expected)))
+
     for name in sorted(names):
         path=safe_path(name)
         parts=PurePosixPath(name).parts

@@ -5,3 +5,4 @@ original/src/*.PAS -text
 *.png -text
 *.webp -text
 licenses/game-original-notice.txt -text -diff
+ports/freepascal/vendor/** binary

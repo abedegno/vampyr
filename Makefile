@@ -21,3 +21,10 @@ dist:
 
 test:
 	$(PYTHON) -m unittest discover -s tests -v
+
+.PHONY: native native-test
+native:
+	$(PYTHON) ports/freepascal/build.py
+
+native-test:
+	$(PYTHON) ports/freepascal/test.py

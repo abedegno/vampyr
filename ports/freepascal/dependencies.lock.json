@@ -1,0 +1,23 @@
+{
+  "library": "SDL_bgi",
+  "version": "3.0.4",
+  "backend": "SDL2",
+  "source_url": "https://downloads.sourceforge.net/project/sdl-bgi/SDL2_bgi-3.0.4.tar.gz",
+  "archive_sha256": "272ddbc0ffc1a9f1311cd669b75a8e301a29a848c89522b9552fa7f4a92a3474",
+  "files": {
+    "LICENSE": "e16495a87fa67f8950adf6cec713dadbbe15c53aab9ebbcd80453b19ac8ee2ed",
+    "SDL2_bgi.c": "2c3f5c1504441027c721b749a382906c68ece7ae8822957e012101347841594b",
+    "SDL2_bgi.h": "c9e80e42e8610884496221c7832835ed4061ca4b71ba9a7d490734ddc4e75999",
+    "bold.h": "b4fbfd2378dba9feafd32c97538bfe60135ef8a3099b8d913edcd12ada2c17bf",
+    "euro.h": "ff9d4bd59d83b2aba2026d56fa8f2a7bb4ec2b846c9ff1b504f5a184430317ec",
+    "goth.h": "5fe8f2cc346f0a00f98c91900046bdccf735ff4558191bf76ba151843d59cb39",
+    "graphics.h": "00f6abcafa2310b4c91d6176795afbbbd23e2d2ddf6c0f567551762919a665bc",
+    "lcom.h": "e6ed9d26440bc2c457cbd5e4f55d42922dfc975e2631dd1255b77126716246c4",
+    "litt.h": "501686a6cc09638e777a0d2b02497e2f83d7f0440a5424413df013b8e123e4c2",
+    "sans.h": "ff4ae3948708ca32fc4c12c42101c58e9872e25a905628dbc4cc4a6d57e39429",
+    "scri.h": "e8ad8690dfc1e94338f194007009a5035c0be51a6bf35e717ae2fdcaf3b38a33",
+    "simp.h": "9c695b638d361ee331b94f8735fb1dd742d39b04f0fc385d30e56b1b883d1662",
+    "trip.h": "6c3f6cd18534088df58643f992d354ec14469366de16478514e65cefc37493ab",
+    "tscr.h": "b193139a2c96a66d5b0c17c8737a8382ad3534079731a8d7beeff825999d03ff"
+  }
+}

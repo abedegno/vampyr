@@ -22,6 +22,15 @@ for this repository are licensed under the MIT license in
 `licenses/tooling-MIT.txt`. This grant does not apply to the recovered game,
 original assets, or third-party dependencies.
 
+## Native port compatibility code
+
+The newly written `BGICompat`, `DosCompat`, `GameFiles`,
+`ports/freepascal/native/platform.c` and native build/test tools use the MIT
+license in `licenses/tooling-MIT.txt`. The gameplay files in
+`ports/freepascal/src/` derive from the game and retain the game notice scope.
+Vendored SDL_bgi source retains its zlib license in
+`ports/freepascal/vendor/sdl-bgi/LICENSE`. Its source is included unchanged.
+
 ## Third-party components
 
 Exhume has its own MIT license in `tools/Exhume/LICENSE`. Its source is pinned and

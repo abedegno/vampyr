@@ -17,13 +17,14 @@ TPC produces that executable directly. No executable patching is used.
 | `original/toolchain.lock.json` | Exact compiler, library, driver, and Exhume hashes/revision |
 | `original/manifest.json` | SHA-256 and size of every original game file and Pascal source |
 | `assets/original/` | Complete supplied DOS distribution, preserved unchanged |
-| `ports/freepascal/` | Reserved for the future Free Pascal implementation |
+| `ports/freepascal/` | Native Free Pascal game, SDL_bgi adapter, and headless tests |
 | `docs/` | Build, data format, state semantics, and release documentation |
 | `tools/Exhume/` | Pinned upstream build/recovery dependency, as a submodule |
 
-There is **no Free Pascal port in this release**. The Turbo Pascal recovery is
-the reference for the future port; both implementations will share the original
-assets. The separately released Windows Classic/Enhanced refactor is not bundled.
+The native Free Pascal implementation is playable and keeps its source and
+build outputs separate from the byte-matching Turbo Pascal reference. Both use
+the original assets. The separately released Windows Classic/Enhanced refactor
+is not bundled.
 
 ## Quick start
 
@@ -50,6 +51,21 @@ byte of the complete rebuilt executable. Output is `build/tp/rebuild/VAMPYR.EXE`
 
 For just the whole-program rebuild, use `python3 tools/release.py build`.
 Equivalent `make verify`, `make build`, and `make check` targets are available.
+
+## Native Free Pascal version
+
+Install Free Pascal, a C compiler, and SDL2 development files, then run:
+
+```sh
+python3 ports/freepascal/build.py
+build/freepascal/bin/vampyr --assets assets/original
+```
+
+This runs natively, without DOSBox or Borland tools. Saves use a separate writable
+user directory. [Native build/run instructions](ports/freepascal/README.md) cover
+options, tests, and current platform validation. `make native-test` exercises
+character creation, world/castle loading, saving and combat with SDL dummy devices.
+The main branch contains the native port; `v0.1.0` remains the preservation baseline.
 
 ## Releases
 

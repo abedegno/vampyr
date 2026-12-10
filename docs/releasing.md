@@ -1,7 +1,9 @@
 # Releasing
 
-Version 0.1.0 is the recovered Turbo Pascal baseline. The future Free Pascal port
-will have its own source and build instructions under `ports/freepascal/`.
+Version 0.1.0 is the published recovered Turbo Pascal baseline. The main branch
+now also contains the native port under `ports/freepascal/`. Filenames below
+describe the published baseline; current development archives use the value in
+`VERSION`. Native binaries are built separately using the port build script.
 
 ## Build and package
 

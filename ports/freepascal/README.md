@@ -1,9 +1,127 @@
-# Free Pascal port
+# Native Free Pascal port
 
-Reserved for the future portable implementation. No Free Pascal port is included
-in this release. The recovered Turbo Pascal implementation in `original/` is the
-byte-matching reference. Shared original files live in `assets/original/`.
+A playable native port of the complete recovered game, using Free Pascal's Turbo
+Pascal mode and the existing SDL_bgi 3.0.4 implementation of BGI drawing and fonts.
+No DOS emulator, Borland compiler, BGI driver, or converted game assets are needed.
 
-The port should keep its source and build outputs separate, use the documented
-file layouts, and explicitly document gameplay changes from the reference. It is
-not required to produce the DOS executable byte for byte.
+The port runs on macOS/Apple Silicon and has a Linux build/test workflow. SDL2
+and SDL_bgi also target Windows, but this repository's Windows toolchain and
+packaging have not yet been validated. The recovered DOS reference in
+`original/` and its byte-matching release remain separate.
+
+## Build
+
+Install Free Pascal 3.2.2+, Python 3.11+, a C compiler, `ar`, and SDL2 development
+files providing `sdl2-config`. All tools must target the same CPU architecture.
+
+On macOS with Homebrew:
+
+```sh
+brew install fpc sdl2
+python3 ports/freepascal/build.py
+```
+
+On Debian/Ubuntu:
+
+```sh
+sudo apt-get install fp-compiler libsdl2-dev build-essential python3
+python3 ports/freepascal/build.py
+```
+
+SDL_bgi's unmodified source and license are vendored and hash-checked against
+`dependencies.lock.json`; no downloads happen during compilation. Free Pascal
+and SDL2 are supplied separately. The executable is
+`build/freepascal/bin/vampyr` (`vampyr.exe` on Windows toolchains).
+
+## Play
+
+From the repository root:
+
+```sh
+build/freepascal/bin/vampyr --assets assets/original
+```
+
+The window displays the original 640 by 200 game at a default 1280 by 800 size.
+It is resizable and renders through the original 16 EGA color indices. Arrow and
+control keys are translated to the original DOS codes. Speaker music and effects
+are synthesized as square-wave audio using the recovered note frequencies.
+
+Choose **C** to create a character, allocate the skill points using **+**, **-**,
+and **Enter**, then choose **J** to journey onward. **S** saves on the overworld.
+**Q**, then **Y**, quits. The original command documentation is in
+`assets/original/VAMPYR.DOC`. The game retains its original difficulty and quirks.
+
+`PLAYER.SAV` is written to the user's application configuration directory, not
+the preserved assets. To select a directory or import an existing DOS save:
+
+```sh
+build/freepascal/bin/vampyr --assets assets/original --saves /path/to/saves --mute
+```
+
+The save must be the original 77-byte format. Copy it as `PLAYER.SAV` into the
+selected save directory. A wrong-sized save is rejected without overwriting it.
+Closing the window quits without automatically saving; use the game's save
+command first. `--help` lists the native options.
+
+The environment variables `VAMPYR_ASSETS` and `VAMPYR_SAVES` provide directory
+defaults. `VAMPYR_FAST=1` skips delays and `VAMPYR_SEED=123` makes calls to
+`Randomize` deterministic, for diagnostics and tests. Neither is enabled during
+normal play. `VAMPYR_TRACE=1` logs resolved file paths and replay keystrokes.
+
+## Tests
+
+```sh
+python3 ports/freepascal/test.py
+```
+
+The tests compile the entire game and test programs, then use SDL's dummy video
+and audio backends. They check:
+
+- Exact packed save/monster/entity layouts and explicit DOS save bytes.
+- All thirteen original overworld monster records and save/load round trips.
+- EGA fade-to-black/restoration, active/visual pages, and XOR image operations.
+- Bitmap capacity where the DOS code relies on eight-pixel BGI row rounding.
+- Extended arrow keys, control keys, shifted characters, and speaker audio.
+- The real title, character creation, skill allocation, exploration, save, and quit flow.
+- Loading a save and entering the castle with its map and encounter records.
+- A real ranged combat, victory, experience, and loot prompts.
+- Truncated save rejection and preservation of all original asset hashes.
+
+Screenshots and `verification.json` are written under `build/freepascal/`.
+Compile logs are retained there. Add `--window` to also open and test a real
+native window (audio stays on the dummy test device). This exercises the Cocoa
+backend on macOS, including the C-compatible floating-point exception settings.
+These checks are not a complete story playthrough.
+
+The diagnostic `VAMPYR_REPLAY` format uses `R` plus hex bytes for blocking input,
+`P` for input visible to polling, `W` plus milliseconds to delay the next poll,
+and `S` plus a BMP filename to capture the current frame. Poll input has a brief
+cooldown so the game's keyboard flushes do not swallow subsequent commands.
+The public test runner generates its own replay files.
+
+## Porting decisions
+
+See [design.md](design.md) for the existing implementations considered and the
+selected adapter. The gameplay source remains in TP mode with packed records and
+16-bit integers. Native pointers and image lengths use host sizes. The image
+array allocates its actual 26 entries rather than overlapping another global.
+The graphics adapter preserves logical palette indices through SDL_bgi's ARGB
+image operations and applies the EGA palette only when presenting the frame.
+
+DOS driver registration, real-mode memory availability checks, and floppy-drive
+prompts are removed. Asset lookup is case-insensitive even on Linux; saves use a
+separate writable directory. The original game files remain unchanged. The port
+requires a little-endian target and rejects big-endian compilation explicitly.
+
+A native runtime uses Free Pascal arithmetic and random-number facilities; it
+is not claimed to reproduce the DOS executable's instruction or random stream.
+Gameplay branches and data are retained, with the native scenarios above tested.
+A complete story/ending playthrough and Windows build validation remain future
+validation work.
+
+## Licensing
+
+The gameplay files derive from the recovered game and retain its original
+notices as described in the repository's `LICENSE.md`. New `BGICompat`,
+`DosCompat`, `GameFiles`, native adapter, and build/test tooling are MIT-licensed.
+Vendored SDL_bgi retains its own zlib license in `vendor/sdl-bgi/LICENSE`.
