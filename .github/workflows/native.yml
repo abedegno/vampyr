@@ -35,6 +35,7 @@ jobs:
         with:
           lazarus-version: '3.8'
       - uses: msys2/setup-msys2@3c51bf698df1e37b2261f53cb67797b97761185c # v2
+        id: msys2
         with:
           msystem: MINGW64
           install: mingw-w64-x86_64-gcc mingw-w64-x86_64-make
@@ -42,8 +43,9 @@ jobs:
       - name: Select native 64-bit C and Pascal toolchains
         shell: pwsh
         run: |
-          "C:\msys64\mingw64\bin" >> $env:GITHUB_PATH
-          "CC=gcc" >> $env:GITHUB_ENV
+          $mingw = '${{ steps.msys2.outputs.msys2-location }}\mingw64\bin'
+          $mingw >> $env:GITHUB_PATH
+          "CC=$mingw\gcc.exe" >> $env:GITHUB_ENV
           "SDL2_PREFIX=$env:GITHUB_WORKSPACE\build\sdl2" >> $env:GITHUB_ENV
           if ((fpc -iTP) -ne 'x86_64') { throw 'A 64-bit Free Pascal compiler is required' }
       - name: Build pinned SDL2 runtime

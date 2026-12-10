@@ -96,6 +96,7 @@ ports/freepascal/build.py
 ports/freepascal/dependencies.lock.json
 ports/freepascal/design.md
 ports/freepascal/native/platform.c
+ports/freepascal/package.py
 ports/freepascal/runtime.py
 ports/freepascal/src/BGICompat.pas
 ports/freepascal/src/COMBAT.PAS
@@ -113,6 +114,7 @@ ports/freepascal/src/WORLD.PAS
 ports/freepascal/test.py
 ports/freepascal/tests/combat_smoke.pas
 ports/freepascal/tests/contracts.pas
+ports/freepascal/tests/story.inc
 ports/freepascal/vendor/sdl-bgi/LICENSE
 ports/freepascal/vendor/sdl-bgi/SDL2_bgi.c
 ports/freepascal/vendor/sdl-bgi/SDL2_bgi.h

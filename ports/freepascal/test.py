@@ -58,6 +58,13 @@ def main():
     before={p.name:hashlib.sha256(p.read_bytes()).hexdigest()for p in (ROOT/'assets/original').iterdir()if not p.name.startswith('.')}
     contracts=compile_program(PORT/'tests/contracts.pas')
     combat=compile_program(PORT/'tests/combat_smoke.pas')
+    # Keep private main-program routines intact, replacing only its entry point.
+    source=(PORT/'src/VAMPYR.PAS').read_text()
+    marker='\nbegin\n  BreakCheck := 0;'
+    assert source.count(marker)==1,'Main entry point changed; review the story harness'
+    story_source=OUT/'story_scenarios.pas'
+    story_source.write_text(source.split(marker)[0]+'\n'+(PORT/'tests/story.inc').read_text())
+    story=compile_program(story_source)
     game=compile_program()
     checks=[]
     with tempfile.TemporaryDirectory(prefix='native tests ',dir=OUT)as temporary:
@@ -95,6 +102,13 @@ def main():
         assert'exactly 77 bytes'in result.stderr
         assert(bad/'PLAYER.SAV').read_bytes()==b'truncated'
         print('PASS: truncated save rejected without overwrite');checks.append('truncated save rejection')
+        story_saves=folder/'story saves';story_saves.mkdir()
+        (story_saves/'PLAYER.SAV').write_bytes(player)
+        result=replay(story,folder,'story',['R 4A','P 20'],story_saves)
+        assert 'PASS: complete ending animation'in result.stdout
+        ended=(story_saves/'PLAYER.SAV').read_bytes()
+        assert len(ended)==77 and ended[61:63]==bytes([43,42])and ended[60]==0
+        print(result.stdout.strip());checks.append('five quest rewards, resurrection and complete ending scenario')
         if '--window' in sys.argv:
             picture=folder/'native-window.bmp'
             replay(game,folder,'native-window',['R 4A','S '+str(picture),'P 51','R 59'],saves,window=True)

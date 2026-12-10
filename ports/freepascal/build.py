@@ -35,6 +35,8 @@ def build(program=None):
     source=Path(program).resolve()if program else PORT/'src/VAMPYR.PAS'
     exe=OUT/'bin'/(source.stem.lower()+('.exe'if os.name=='nt'else''))
     opts=['fpc','-B','-Mtp','-Sh-','-O1','-gl','-Fu'+str(PORT/'src'),'-FU'+str(OUT/'units'),'-Fl'+str(OUT/'obj'),'-o'+str(exe)]
+    if sys.platform=='darwin'and os.environ.get('SDL2_PREFIX'):
+        opts+=['-k-rpath','-k'+str(prefix/'lib')]
     for flag in libs:
         if flag.startswith('-L'):opts+=['-Fl'+flag[2:]]
         elif flag=='-lSDL2main':continue
