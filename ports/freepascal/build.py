@@ -21,7 +21,10 @@ def build(program=None):
         prefix=Path(os.environ['SDL2_PREFIX']).resolve()
         cflags=['-I'+str(prefix/'include/SDL2')]
         libs=['-L'+str(prefix/'lib'),'-lSDL2']
-        if os.name=='nt':libs+=['-lmsvcrt']
+        if os.name=='nt':
+            # FPC 3.2.2 looks for libSDL2.a rather than MinGW's .dll.a suffix.
+            shutil.copy2(prefix/'lib/libSDL2.dll.a',OUT/'obj/libSDL2.a')
+            cflags+=['-D__USE_MINGW_ANSI_STDIO=0']
     else:
         cflags=shlex.split(subprocess.check_output(['sdl2-config','--cflags'],text=True))
         libs=shlex.split(subprocess.check_output(['sdl2-config','--libs'],text=True))

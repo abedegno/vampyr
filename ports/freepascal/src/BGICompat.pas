@@ -27,6 +27,7 @@ implementation
 uses Math;
 {$linklib vampyr_native}
 {$linklib SDL2}
+{$ifdef windows}{$linklib msvcrt}{$endif}
 {$ifdef unix}{$linklib c}{$linklib m}{$endif}
 procedure NativeInit; cdecl; external name 'vp_init';
 procedure NativeClose; cdecl; external name 'vp_close';
