@@ -25,6 +25,7 @@ async function start(options={}){
   if(worker)return;
   try{
     if(!options.mute){
+      if(navigator.audioSession)navigator.audioSession.type='playback';
       audio??=new AudioContext();await audio.resume();
       if(!oscillator){oscillator=audio.createOscillator();oscillator.type='square';gain=audio.createGain();gain.gain.value=0;oscillator.connect(gain).connect(audio.destination);oscillator.start();}
     }
@@ -65,7 +66,15 @@ function bytesForKey(event){
 }
 canvas.addEventListener('keydown',event=>{const bytes=bytesForKey(event);if(worker&&bytes.length){event.preventDefault();worker.postMessage({type:'keys',bytes});}});
 $('#start').onclick=()=>start();
-$('#sound').onchange=()=>frequency(currentHz);
+$('#sound').onchange=async()=>{
+  try{
+    if(audio&&$('#sound').checked){
+      if(navigator.audioSession)navigator.audioSession.type='playback';
+      if(audio.state!=='running')await audio.resume();
+    }
+    frequency(currentHz);
+  }catch{status('Audio is paused. Turn Sound off and on to retry.');}
+};
 $('#export').onclick=()=>{
   if(!lastSave)return;const url=URL.createObjectURL(new Blob([lastSave],{type:'application/octet-stream'}));
   const link=document.createElement('a');link.href=url;link.download='PLAYER.SAV';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);

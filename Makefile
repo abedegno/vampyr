@@ -37,4 +37,4 @@ web:
 	$(PYTHON) ports/webassembly/build.py
 
 web-test:
-	node ports/webassembly/test.mjs
+	npm --prefix ports/webassembly test

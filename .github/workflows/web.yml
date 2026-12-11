@@ -42,9 +42,11 @@ jobs:
       - name: Test the real game in Chromium without isolation headers
         env:
           BROWSER_EXECUTABLE: /usr/bin/google-chrome
-        run: node ports/webassembly/test.mjs
+        run: npm --prefix ports/webassembly test
       - name: Include verification results in the preview
-        run: cp build/webassembly/verification.json build/webassembly/site/verification.json
+        run: |
+          cp build/webassembly/verification.json build/webassembly/site/verification.json
+          cp build/webassembly/audio-chromium.json build/webassembly/site/audio-chromium.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: web-preview
@@ -53,9 +55,32 @@ jobs:
         if: github.event_name != 'pull_request'
         with:
           path: build/webassembly/site
+  webkit-audio:
+    needs: build
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Install locked test tools
+        run: npm ci --prefix ports/webassembly --ignore-scripts
+      - name: Install WebKit
+        run: node ports/webassembly/node_modules/playwright-core/cli.js install webkit
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: web-preview
+          path: build/webassembly/site
+      - name: Verify playback session, real PCM and touch recovery in WebKit
+        run: npm --prefix ports/webassembly run test:webkit
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: webkit-audio-verification
+          path: build/webassembly/audio-webkit.json
   deploy:
     if: github.event_name != 'pull_request'
-    needs: build
+    needs: [build, webkit-audio]
     runs-on: ubuntu-24.04
     permissions:
       pages: write

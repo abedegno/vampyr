@@ -135,6 +135,7 @@ ports/freepascal/vendor/sdl-bgi/simp.h
 ports/freepascal/vendor/sdl-bgi/trip.h
 ports/freepascal/vendor/sdl-bgi/tscr.h
 ports/webassembly/README.md
+ports/webassembly/audio.test.mjs
 ports/webassembly/bootstrap.py
 ports/webassembly/build.py
 ports/webassembly/package-lock.json

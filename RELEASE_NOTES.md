@@ -12,6 +12,8 @@ worker, using original assets and a small indexed BGI browser adapter.
 - A tested static preview published by the browser workflow.
 - Correct EGALo 200-line colours in browser/native adapters, checked against all
   64 palette inputs read back from the original Turbo Pascal driver.
+- Safari playback audio-session selection and Sound-toggle recovery after audio
+  suspension, with real PCM checks in Chromium and touch-profile WebKit.
 
 The byte-matching Turbo Pascal reference and published native `v0.2.0` preview
 remain unchanged. Other browsers, touch controls and a complete browser story

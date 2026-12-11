@@ -66,6 +66,10 @@ same format used by the DOS and native versions. Wrong-sized imports are rejecte
 without changing the existing save. Storage failures leave export available.
 
 The sound checkbox controls browser output; audio starts after a user gesture.
+Where supported, the page requests a media-playback audio session, so Safari on
+iOS does not treat the soundtrack as silent-switch-sensitive ambient effects.
+If Safari pauses audio after an interruption, turn Sound off and on to resume
+the existing audio context without restarting the game.
 Browser shortcuts involving Command/Alt are left available. The game display
 captures arrows, DOS control letters, Enter, Escape, Backspace and Tab while
 focused. A physical keyboard is currently required; touch controls are pending.
@@ -75,7 +79,10 @@ focused. A physical keyboard is currently required; touch controls are pending.
 ```sh
 python3 ports/webassembly/build.py
 # Auto-detects local Chrome/Chromium, or set BROWSER_EXECUTABLE explicitly:
-node ports/webassembly/test.mjs
+npm --prefix ports/webassembly test
+# Optional WebKit audio checks (requires its browser download):
+node ports/webassembly/node_modules/playwright-core/cli.js install webkit
+npm --prefix ports/webassembly run test:webkit
 ```
 
 The browser checks exercise the actual compiled game with real keyboard events:
@@ -87,6 +94,13 @@ The browser checks exercise the actual compiled game with real keyboard events:
 - Rejection of a truncated import without replacing the valid save.
 - Audio startup from a user gesture and live mute/unmute.
 
+The additional audio regression suite observes real PCM samples after the
+game's output gain, rather than only checking oscillator settings. WebKit tests
+use a touch-device profile and the actual Audio Session API, then suspend the
+audio context and verify that tapping Sound resumes it. The deployment workflow
+requires both Chromium and macOS WebKit audio tests to pass. These tests do not
+replace checking the physical speaker and Silent switch on an iPhone/iPad.
+
 Adapter contracts check EGA fade/restoration, XOR and DOS-aligned image capacity.
 Tests deliberately use a server without cross-origin isolation headers. They
 write screenshots and `verification.json` under `build/webassembly/`. Diagnostic
@@ -94,7 +108,8 @@ automation starts the same worker with fast delays and a fixed random seed;
 normal play uses the game's original delays. The audio scenario uses normal
 timing and browser user activation.
 
-Current validation uses Chromium. Firefox/Safari, a complete browser story
+Gameplay validation uses Chromium, with additional WebKit audio validation.
+Full Firefox/Safari gameplay, a complete browser story
 playthrough, touch controls and broader browser compatibility remain additional
 work. Native and browser versions use Free Pascal arithmetic/random facilities;
 neither claims the DOS executable's instruction or random-stream identity.
