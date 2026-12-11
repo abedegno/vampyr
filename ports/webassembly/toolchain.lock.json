@@ -1,0 +1,9 @@
+{
+  "compiler": "Free Pascal 3.3.1 development",
+  "revision": "b3851abdac1dc94b755f2b8a165dae56033bf9b3",
+  "source_url": "https://codeload.github.com/fpc/FPCSource/tar.gz/b3851abdac1dc94b755f2b8a165dae56033bf9b3",
+  "source_sha256": "eefa2d8af7957dd8e19b9677dad8143e932653c31bf663881ad1aaa749283d13",
+  "target": "wasm32-wasip1",
+  "bootstrap_compiler": "Free Pascal 3.2.2",
+  "javascript_dependencies": "package-lock.json"
+}

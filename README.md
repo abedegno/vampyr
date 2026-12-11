@@ -18,6 +18,7 @@ TPC produces that executable directly. No executable patching is used.
 | `original/manifest.json` | SHA-256 and size of every original game file and Pascal source |
 | `assets/original/` | Complete supplied DOS distribution, preserved unchanged |
 | `ports/freepascal/` | Native Free Pascal game, SDL_bgi adapter, and headless tests |
+| `ports/webassembly/` | Browser WebAssembly build of the shared Pascal game |
 | `docs/` | Build, data format, state semantics, and release documentation |
 | `tools/Exhume/` | Pinned upstream build/recovery dependency, as a submodule |
 
@@ -74,6 +75,16 @@ character creation, world/castle loading, saving, combat, quest rewards,
 resurrection and ending scenarios with SDL dummy devices. A full story
 playthrough remains pending; the native release is a preview.
 The main branch contains the native port; `v0.1.0` remains the preservation baseline.
+
+## Browser WebAssembly preview
+
+[Play the browser preview](https://abedegno.github.io/vampyr/).
+
+The shared Pascal gameplay also compiles to WebAssembly, with original assets,
+browser graphics/audio and persistent DOS-compatible saves. See the
+[browser build and test guide](ports/webassembly/README.md). The proof of concept
+is tested through character creation, movement, saving and reloading in Chromium;
+a complete browser story playthrough and other browsers remain unverified.
 
 ## Releases
 

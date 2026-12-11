@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vampyr — The Talisman of Invocation</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><p class="eyebrow">Brian Weston &amp; Victor Shao · 1989–1990</p>
+<h1>Vampyr</h1><p class="subtitle">The Talisman of Invocation</p></header>
+<section class="game" aria-label="Vampyr game">
+<canvas id="screen" width="640" height="200" tabindex="0" aria-label="Game display. Use the keyboard to play."></canvas>
+<div class="toolbar"><button id="start">Start game</button><label><input id="sound" type="checkbox" checked> Sound</label>
+<button id="export" disabled>Export save</button><label class="import">Import save<input id="import" type="file" accept=".sav,.SAV"></label></div>
+<p id="status" role="status">Ready to begin.</p></section>
+<p class="controls"><b>C</b> create · <b>J</b> journey · <b>Arrows</b> move · <b>+</b>/<b>−</b>/<b>Enter</b> allocate skills · <b>S</b> save · <b>Q</b>, then <b>Y</b> quit</p>
+<p class="note">Progress is stored in this browser when you save in the game. Export a copy to keep it elsewhere. Original DOS saves are supported.</p>
+<details><summary>Game text</summary><pre id="transcript" aria-live="off"></pre></details>
+<footer>WebAssembly preview · <a href="https://github.com/abedegno/vampyr">Recovered Pascal source</a> · <a href="licenses/game-and-tooling.md">Credits and notices</a></footer>
+</main><script type="module" src="main.js"></script></body></html>

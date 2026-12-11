@@ -1,3 +1,20 @@
+# Unreleased 0.3.0: browser WebAssembly preview
+
+The shared Free Pascal gameplay now builds to WebAssembly and runs in a browser
+worker, using original assets and a small indexed BGI browser adapter.
+
+- Pinned FPC compiler source, npm lockfile and a reproducible local bootstrap.
+- Original bitmap font, EGA palette/page/image semantics and speaker audio.
+- Existing blocking input/delay flow suspended without cross-origin isolation.
+- Original 77-byte saves, browser persistence, file export and file import.
+- Real Chromium tests for creation, movement, save/refresh/resume, import/export,
+  invalid-save rejection and user-gesture audio/mute controls.
+- A tested static preview published by the browser workflow.
+
+The byte-matching Turbo Pascal reference and published native `v0.2.0` preview
+remain unchanged. Other browsers, touch controls and a complete browser story
+playthrough remain additional validation work.
+
 # 0.2.0: native Free Pascal preview
 
 The complete recovered gameplay now compiles natively using Free Pascal TP mode

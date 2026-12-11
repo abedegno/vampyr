@@ -2,6 +2,7 @@
 .github/workflows/native.yml
 .github/workflows/rebuild.yml
 .github/workflows/verify.yml
+.github/workflows/web.yml
 .gitignore
 .gitmodules
 LICENSE.md
@@ -130,6 +131,18 @@ ports/freepascal/vendor/sdl-bgi/scri.h
 ports/freepascal/vendor/sdl-bgi/simp.h
 ports/freepascal/vendor/sdl-bgi/trip.h
 ports/freepascal/vendor/sdl-bgi/tscr.h
+ports/webassembly/README.md
+ports/webassembly/bootstrap.py
+ports/webassembly/build.py
+ports/webassembly/package-lock.json
+ports/webassembly/package.json
+ports/webassembly/test.mjs
+ports/webassembly/toolchain.lock.json
+ports/webassembly/web/graphics.js
+ports/webassembly/web/index.html
+ports/webassembly/web/main.js
+ports/webassembly/web/style.css
+ports/webassembly/web/worker.js
 release-files.txt
 tests/test_release.py
 tools/Exhume/.github/dependabot.yml

@@ -28,3 +28,13 @@ native:
 
 native-test:
 	$(PYTHON) ports/freepascal/test.py
+
+.PHONY: web-bootstrap web web-test
+web-bootstrap:
+	$(PYTHON) ports/webassembly/bootstrap.py
+
+web:
+	$(PYTHON) ports/webassembly/build.py
+
+web-test:
+	node ports/webassembly/test.mjs

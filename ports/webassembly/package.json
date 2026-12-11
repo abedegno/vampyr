@@ -1,0 +1,11 @@
+{
+  "name": "vampyr-webassembly",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "node test.mjs"},
+  "dependencies": {
+    "@bjorn3/browser_wasi_shim": "0.4.2",
+    "asyncify-wasm": "1.2.1"
+  },
+  "devDependencies": {"binaryen": "132.0.0", "puppeteer-core": "26.1.0"}
+}

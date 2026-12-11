@@ -1,0 +1,67 @@
+name: Browser WebAssembly preview
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ports/webassembly/**'
+      - 'ports/freepascal/src/**'
+      - 'ports/freepascal/vendor/**'
+      - 'assets/original/**'
+      - 'original/manifest.json'
+      - '.github/workflows/web.yml'
+  pull_request:
+    paths:
+      - 'ports/webassembly/**'
+      - 'ports/freepascal/src/**'
+      - '.github/workflows/web.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: web-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Install the bootstrap Pascal compiler
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fp-compiler make
+      - name: Build the pinned Wasm cross-compiler and install locked tools
+        run: python3 ports/webassembly/bootstrap.py
+      - name: Compile the complete shared Pascal game to browser Wasm
+        run: python3 ports/webassembly/build.py
+      - name: Test the real game in Chromium without isolation headers
+        env:
+          BROWSER_EXECUTABLE: /usr/bin/google-chrome
+        run: node ports/webassembly/test.mjs
+      - name: Include verification results in the preview
+        run: cp build/webassembly/verification.json build/webassembly/site/verification.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: web-preview
+          path: build/webassembly/site
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: build/webassembly/site
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the tested browser preview
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
