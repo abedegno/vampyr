@@ -155,3 +155,16 @@ The gameplay files derive from the recovered game and retain its original
 notices as described in the repository's `LICENSE.md`. New `BGICompat`,
 `DosCompat`, `GameFiles`, native adapter, and build/test tooling are MIT-licensed.
 Vendored SDL_bgi retains its own zlib license in `vendor/sdl-bgi/LICENSE`.
+
+## Release platforms
+
+Tagged previews build Windows x64, Linux x64/ARM64 and macOS Apple Silicon/Intel
+on the corresponding GitHub runners. Each ZIP includes original assets, pinned
+SDL2, notices, a test report and checksums, and is tested after relocation. Linux
+SDL2 is built with X11/Wayland and ALSA/PulseAudio support; the desktop system
+provides those display/audio services. Linux binaries target Ubuntu 24.04 or a
+compatible newer glibc environment. macOS binaries are ad-hoc signed, not notarized.
+
+See [release automation](../../docs/releasing.md) for source, original DOS and web
+bundles and for the distinction between hosted integrity checks and the private
+Turbo Pascal byte-exact compilation gate.

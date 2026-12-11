@@ -29,7 +29,9 @@ jobs:
       - name: Install Free Pascal and SDL2 development files
         run: |
           sudo apt-get update
-          sudo apt-get install -y fp-compiler build-essential cmake
+          sudo apt-get install -y fp-compiler build-essential cmake \
+            libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxi-dev \
+            libxss-dev libasound2-dev libpulse-dev libwayland-dev libxkbcommon-dev
       - name: Build pinned SDL2 runtime
         run: python ports/freepascal/runtime.py
       - name: Compile and test the complete native game headlessly
