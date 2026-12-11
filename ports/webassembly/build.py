@@ -81,6 +81,16 @@ exports WebAsyncData name 'web_async_data';
         (PORT/'node_modules/@bjorn3/browser_wasi_shim/LICENSE-APACHE','browser-wasi-apache.txt'),
         (FPC/'rtl/COPYING.FPC','Free-Pascal-runtime.txt'),
         (FPC/'rtl/COPYING.txt','Free-Pascal-LGPL.txt')]:shutil.copy2(source,licenses/name)
+    # A newly deployed page must not load an older cached palette adapter.
+    tagged=[site/name for name in ['index.html','main.js','worker.js','graphics.js','style.css','vampyr.wasm','font.bin','assets.json']]
+    tagged+=sorted(runtime.rglob('*.js'))+sorted(runtime.rglob('*.mjs'))
+    tag=hashlib.sha256(b''.join(path.read_bytes()for path in tagged)).hexdigest()[:16]
+    for path in [site/'main.js',site/'worker.js',*runtime.rglob('*.js'),*runtime.rglob('*.mjs')]:
+        text=path.read_text()
+        text=re.sub(r"(['\"])(\./[^'\"]+\.(?:js|mjs|wasm|json|bin))\1",lambda match:match[1]+match[2]+'?v='+tag+match[1],text)
+        path.write_text(text)
+    html=(site/'index.html').read_text().replace('href="style.css"',f'href="style.css?v={tag}"').replace('src="main.js"',f'src="main.js?v={tag}"')
+    (site/'index.html').write_text(html)
     print('Browser build:',site)
 
 if __name__=='__main__':main()

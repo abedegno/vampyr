@@ -6,6 +6,7 @@ on:
       - 'ports/webassembly/**'
       - 'ports/freepascal/src/**'
       - 'ports/freepascal/vendor/**'
+      - 'ports/freepascal/tests/ega200-palette.csv'
       - 'assets/original/**'
       - 'original/manifest.json'
       - '.github/workflows/web.yml'
@@ -13,6 +14,7 @@ on:
     paths:
       - 'ports/webassembly/**'
       - 'ports/freepascal/src/**'
+      - 'ports/freepascal/tests/ega200-palette.csv'
       - '.github/workflows/web.yml'
   workflow_dispatch:
 permissions:

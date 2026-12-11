@@ -24,6 +24,11 @@ Its internal pixels retain unique logical color markers; presentation translates
 those markers through the current EGA palette. This retains color identity across
 fade-to-black, unlike repeatedly replacing already-rendered ARGB colors.
 
+The palette decoder follows EGALo's 200-line RGBI wiring: register bit 4 is
+shared intensity, bits 3/5 are ignored, and dark yellow becomes brown. All 64
+register values are checked against the original Turbo Pascal driver's readback.
+See [the palette evidence](../../docs/palette.md).
+
 The BGI image allocation wrapper retains eight-pixel row alignment: the original
 title allocates for 22 pixels but captures 23, which fits the DOS allocation.
 Native pixel storage must reserve that aligned capacity explicitly. Native GUI

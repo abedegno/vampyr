@@ -18,6 +18,11 @@ var
   F: File;
   RawMonsters: array[0..363]of Byte;
   Saved: TPlayer;
+  Oracle: Text;
+  OracleLine,Field: AnsiString;
+  Values: array[1..5]of LongInt;
+  N,J,Comma,Code: LongInt;
+  ExpectedColor: LongWord;
 begin
   Require(SizeOf(TPlayer)=77,'77-byte player record');
   Require(SizeOf(TEnemyTemplate)=28,'28-byte monster template');
@@ -49,6 +54,25 @@ begin
   Driver:=3;Mode:=0;InitGraph(Driver,Mode,'');
   SetActivePage(0);SetColor(3);PutPixel(1,1,3);
   Require(DisplayPixel(1,1)=$FF00AAAA,'EGA cyan mapping');
+  PutPixel(2,1,6);Require(DisplayPixel(2,1)=$FFAA5500,'EGALo default brown');
+  { Captured using the original Turbo Pascal 5.5 driver in BIOS mode 0Eh. }
+  System.Assign(Oracle,'ports/freepascal/tests/ega200-palette.csv');Reset(Oracle);
+  Readln(Oracle,OracleLine);Readln(Oracle,OracleLine);
+  for N:=0 to 63 do begin
+    Readln(Oracle,OracleLine);
+    for J:=1 to 5 do begin
+      Comma:=Pos(',',OracleLine);
+      if Comma=0 then Field:=OracleLine
+      else begin Field:=Copy(OracleLine,1,Comma-1);Delete(OracleLine,1,Comma) end;
+      Val(Field,Values[J],Code);Require(Code=0,'palette oracle field');
+    end;
+    Require((Values[1]=N)and(Values[2]=N),'palette oracle input order');
+    ExpectedColor:=$FF000000 or(LongWord(Values[3]*255 div 63)shl 16)
+      or(LongWord(Values[4]*255 div 63)shl 8)or LongWord(Values[5]*255 div 63);
+    SetPalette(3,N);
+    Require(DisplayPixel(1,1)=ExpectedColor,'Turbo Pascal EGALo palette input '+IntToStr(N));
+  end;
+  Close(Oracle);SetPalette(3,3);
   for I:=0 to 15 do SetPalette(I,0);
   Require(DisplayPixel(1,1)=$FF000000,'fade to black');
   SetPalette(3,3);

@@ -5,7 +5,7 @@ export class Graphics {
     this.font=font;this.memory=memory;this.send=send;
     this.pages=Array.from({length:4},()=>new Uint8Array(640*200));
     this.active=0;this.visual=0;this.color=15;this.fill=0;this.x=0;this.y=0;
-    this.palette=[0,1,2,3,4,5,20,7,56,57,58,59,60,61,62,63];
+    this.palette=[0,1,2,3,4,5,6,7,16,17,18,19,20,21,22,23];
     this.dirty=true;this.last=0;this.scale=1;
   }
   pixel(x,y,color) {
@@ -59,9 +59,12 @@ export class Graphics {
     const pixels=new Uint8ClampedArray(640*200*4),page=this.pages[this.visual];
     for(let i=0;i<page.length;i++){
       const n=this.palette[page[i]],at=i*4;
-      pixels[at]=((n>>2)&1)*170+((n>>5)&1)*85;
-      pixels[at+1]=((n>>1)&1)*170+((n>>4)&1)*85;
-      pixels[at+2]=(n&1)*170+((n>>3)&1)*85;pixels[at+3]=255;}
+      // EGALo's 200-line RGBI monitor wiring: bit 4 brightens all channels.
+      // Bits 3 and 5 only provide separate intensities in 350-line modes.
+      const intensity=((n>>4)&1)*85;
+      pixels[at]=((n>>2)&1)*170+intensity;
+      pixels[at+1]=(n&0x17)===6?85:((n>>1)&1)*170+intensity;
+      pixels[at+2]=(n&1)*170+intensity;pixels[at+3]=255;}
     this.send({type:'frame',pixels},[pixels.buffer]);this.dirty=false;this.last=now;
   }
   imports() {

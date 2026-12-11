@@ -23,9 +23,13 @@ static Replay replay[2048];
 static int replay_count, replay_pos;
 
 static Uint32 ega_color(int n) {
-  unsigned r=((n>>2)&1)*170+((n>>5)&1)*85;
-  unsigned g=((n>>1)&1)*170+((n>>4)&1)*85;
-  unsigned b=(n&1)*170+((n>>3)&1)*85;
+  /* EGALo (640x200): bit 4 is shared intensity; bits 3 and 5 are
+     ignored. The 350-line 64-colour interpretation is different. */
+  unsigned intensity=((n>>4)&1)*85;
+  unsigned r=((n>>2)&1)*170+intensity;
+  unsigned g=((n>>1)&1)*170+intensity;
+  unsigned b=(n&1)*170+intensity;
+  if((n&0x17)==6)g=85; /* RGBI monitor's dark-yellow to brown correction. */
   return 0xff000000u|(r<<16)|(g<<8)|b;
 }
 static void audio_samples(void *unused, Uint8 *stream, int length) {
@@ -141,7 +145,7 @@ void vp_init(void) {
   SDL_SetWindowSize(bgi_window,1280,800);
   screen_texture=SDL_CreateTexture(bgi_renderer,SDL_PIXELFORMAT_ARGB8888,SDL_TEXTUREACCESS_STREAMING,WIDTH,HEIGHT);
   if(!screen_texture){fprintf(stderr,"SDL texture: %s\n",SDL_GetError());exit(1);}
-  const int initial[16]={0,1,2,3,4,5,20,7,56,57,58,59,60,61,62,63};
+  const int initial[16]={0,1,2,3,4,5,6,7,16,17,18,19,20,21,22,23};
   struct palettetype markers={0};markers.size=16;
   for(int i=0;i<16;i++){markers.colors[i]=0xff000000u|i;palette[i]=ega_color(initial[i]);}
   setallpalette(&markers);

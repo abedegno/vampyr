@@ -10,6 +10,8 @@ worker, using original assets and a small indexed BGI browser adapter.
 - Real Chromium tests for creation, movement, save/refresh/resume, import/export,
   invalid-save rejection and user-gesture audio/mute controls.
 - A tested static preview published by the browser workflow.
+- Correct EGALo 200-line colours in browser/native adapters, checked against all
+  64 palette inputs read back from the original Turbo Pascal driver.
 
 The byte-matching Turbo Pascal reference and published native `v0.2.0` preview
 remain unchanged. Other browsers, touch controls and a complete browser story

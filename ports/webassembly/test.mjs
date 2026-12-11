@@ -16,6 +16,13 @@ fs.writeFileSync(path.join(out,'verification.json'),JSON.stringify({status:'runn
 const memory=new WebAssembly.Memory({initial:1});let frame;
 const graphics=new Graphics(new Uint8Array(fs.readFileSync(path.join(site,'font.bin'))),()=>memory,message=>{if(message.type==='frame')frame=message.pixels;});
 graphics.pixel(1,1,3);graphics.present(true);
+const oracle=fs.readFileSync(path.join(root,'ports/freepascal/tests/ega200-palette.csv'),'utf8').trim().split(/\r?\n/).slice(2).map(line=>line.split(',').map(Number));
+assert.equal(oracle.length,64);
+for(const [input,attribute,r,g,b]of oracle){
+  assert.equal(attribute,input);graphics.palette[3]=input;graphics.dirty=true;graphics.present(true);
+  assert.deepEqual([...frame.slice((640+1)*4,(640+1)*4+4)],[r*255/63,g*255/63,b*255/63,255],`Turbo Pascal EGALo palette ${input}`);
+}
+graphics.palette[3]=3;graphics.dirty=true;graphics.present(true);
 assert.deepEqual([...frame.slice((640+1)*4,(640+1)*4+4)],[0,170,170,255]);
 graphics.palette.fill(0);graphics.dirty=true;graphics.present(true);
 assert.deepEqual([...frame.slice((640+1)*4,(640+1)*4+4)],[0,0,0,255]);
@@ -26,7 +33,7 @@ graphics.putImage(1,1,0,1);assert.equal(graphics.get(1,1),3);
 const capacity=graphics.imageSize(0,0,23,79);new Uint8Array(memory.buffer).fill(165);
 graphics.getImage(0,0,22,79,0);
 assert.ok(new Uint8Array(memory.buffer,capacity,16).every(value=>value===165));
-console.log('PASS: browser EGA palette restoration, XOR and aligned image capacity');
+console.log('PASS: all 64 palette inputs match the Turbo Pascal EGALo oracle; restoration, XOR and image capacity');
 const mime={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.wasm':'application/wasm','.json':'application/json','.css':'text/css'};
 const server=http.createServer((req,res)=>{
   const filename=path.resolve(site,'.'+decodeURIComponent(req.url.split('?')[0]==='/'?'/index.html':req.url.split('?')[0]));
@@ -61,6 +68,13 @@ try {
   fs.writeFileSync(path.join(out,'browser-smoke.json'),JSON.stringify({state,logs},null,2));
   await page.screenshot({path:path.join(out,'browser-title.png')});
   assert.notEqual(state.mode,'error',state.error);assert.ok(state.frames>0);
+  const titleColors=await page.evaluate(()=>{
+    const bytes=document.querySelector('canvas').getContext('2d').getImageData(0,0,640,200).data;
+    const colors=new Set();for(let i=0;i<bytes.length;i+=4)colors.add((bytes[i]<<16)|(bytes[i+1]<<8)|bytes[i+2]);return[...colors];
+  });
+  const rgbi=[0x000000,0x0000aa,0x00aa00,0x00aaaa,0xaa0000,0xaa00aa,0xaa5500,0xaaaaaa,0x555555,0x5555ff,0x55ff55,0x55ffff,0xff5555,0xff55ff,0xffff55,0xffffff];
+  assert.ok(titleColors.length>=8);
+  for(const color of titleColors)assert.ok(rgbi.includes(color),'title contains a colour unavailable in EGALo: '+color.toString(16));
   console.log('PASS: Pascal WebAssembly loaded original assets and reached its title menu');
   async function healthy(){assert.equal(await page.evaluate(()=>vampyr.error),null);}
   async function text(value){
