@@ -168,3 +168,9 @@ compatible newer glibc environment. macOS binaries are ad-hoc signed, not notari
 See [release automation](../../docs/releasing.md) for source, original DOS and web
 bundles and for the distinction between hosted integrity checks and the private
 Turbo Pascal byte-exact compilation gate.
+
+CI uses the official macOS FPC 3.2.2 binary distribution, verified by SHA-256
+and extracted into `build/native-fpc-macos`, so Intel builds do not depend on
+Homebrew bottle availability. To use the same compiler locally, run
+`python3 ports/freepascal/macos_compiler.py` and prepend the printed directory to
+`PATH`. No system compiler installation is changed.

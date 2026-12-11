@@ -110,6 +110,7 @@ ports/freepascal/README.md
 ports/freepascal/build.py
 ports/freepascal/dependencies.lock.json
 ports/freepascal/design.md
+ports/freepascal/macos_compiler.py
 ports/freepascal/native/platform.c
 ports/freepascal/package.py
 ports/freepascal/runtime.py
