@@ -79,6 +79,8 @@ docs/provenance.md
 docs/releasing.md
 docs/state-semantics.md
 exhume.toml
+licenses/Free-Pascal-LGPL.txt
+licenses/Free-Pascal-runtime.txt
 licenses/game-original-notice.txt
 licenses/tooling-MIT.txt
 original/README.md

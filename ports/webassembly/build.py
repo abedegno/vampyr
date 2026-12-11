@@ -81,6 +81,8 @@ exports WebAsyncData name 'web_async_data';
         (PORT/'node_modules/@bjorn3/browser_wasi_shim/LICENSE-APACHE','browser-wasi-apache.txt'),
         (FPC/'rtl/COPYING.FPC','Free-Pascal-runtime.txt'),
         (FPC/'rtl/COPYING.txt','Free-Pascal-LGPL.txt')]:shutil.copy2(source,licenses/name)
+    shutil.copy2(ROOT/'licenses/game-original-notice.txt',licenses/'game-original-notice.txt')
+    shutil.copy2(ROOT/'licenses/tooling-MIT.txt',licenses/'tooling-MIT.txt')
     # A newly deployed page must not load an older cached palette adapter.
     tagged=[site/name for name in ['index.html','main.js','worker.js','graphics.js','touch.js','style.css','vampyr.wasm','font.bin','assets.json']]
     tagged+=sorted(runtime.rglob('*.js'))+sorted(runtime.rglob('*.mjs'))

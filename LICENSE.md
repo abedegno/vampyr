@@ -36,3 +36,15 @@ Vendored SDL_bgi source retains its zlib license in
 Exhume has its own MIT license in `tools/Exhume/LICENSE`. Its source is pinned and
 retained unchanged. Borland compiler and graphics components remain separately
 supplied dependencies and are not included in the repository or source bundle.
+
+Free Pascal's runtime is linked into the native and WebAssembly ports under its
+Library/Lesser GPL terms and static-linking exception. Native FPC 3.2.2 notices
+are retained in `licenses/Free-Pascal-runtime.txt` and
+`licenses/Free-Pascal-LGPL.txt`; the browser bundle includes the notices from its
+pinned compiler source revision. The runtime is unmodified. Upstream compiler
+and runtime source: https://www.freepascal.org/download.var.
+
+SDL2 is distributed under its zlib license, copied from the pinned 2.32.10
+distribution into native packages. Browser bundles also include the Apache 2.0 license
+for `asyncify-wasm` and MIT/Apache notices for `browser_wasi_shim`, alongside the
+historical game notice and scoped tooling MIT license.
