@@ -1,4 +1,4 @@
-# Unreleased 0.3.0: browser WebAssembly preview
+# 0.3.0: browser and native preview
 
 The shared Free Pascal gameplay now builds to WebAssembly and runs in a browser
 worker, using original assets and a small indexed BGI browser adapter.
@@ -10,6 +10,9 @@ worker, using original assets and a small indexed BGI browser adapter.
 - Real Chromium tests for creation, movement, save/refresh/resume, import/export,
   invalid-save rejection and user-gesture audio/mute controls.
 - A tested static preview published by the browser workflow.
+- Windows x64, Linux x64/ARM64 and macOS Apple Silicon/Intel downloads.
+- Tagged releases built, tested and packaged automatically, with checksums and
+  self-contained source, original DOS and offline web bundles.
 - Correct EGALo 200-line colours in browser/native adapters, checked against all
   64 palette inputs read back from the original Turbo Pascal driver.
 - Safari playback audio-session selection and Sound-toggle recovery after audio

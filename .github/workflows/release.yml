@@ -1,0 +1,71 @@
+name: Build and publish release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  version:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Require tag to match VERSION
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          python3 -c 'import os,pathlib; assert os.environ["RELEASE_TAG"] == "v"+pathlib.Path("VERSION").read_text().strip(), "Tag must match VERSION"'
+  integrity:
+    needs: version
+    uses: ./.github/workflows/verify.yml
+  native:
+    needs: version
+    uses: ./.github/workflows/native.yml
+  web:
+    needs: version
+    uses: ./.github/workflows/web.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+  publish:
+    needs: [integrity, native, web]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          path: build/release-artifacts
+      - name: Validate and assemble tested distributions
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: python tools/package_release.py --artifacts build/release-artifacts --output dist/release --tag "$RELEASE_TAG"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: release-bundle
+          path: dist/release
+          if-no-files-found: error
+      - name: Prepare release notes
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          text = Path('RELEASE_NOTES.md').read_text().split('\n# ', 1)[0]
+          text += '\n\nPlay online: https://abedegno.github.io/vampyr/\n\n'
+          text += 'Download the ZIP for your platform, or the web ZIP for local HTTP hosting. '
+          text += 'The source tarball includes the pinned Exhume dependency. '
+          text += 'SHA256SUMS covers all downloads. Native and browser ports remain previews.\n\n'
+          text += 'The DOS ZIP contains integrity-checked original files. Hosted CI does not run '
+          text += 'the proprietary Turbo Pascal compiler; see docs/releasing.md for the separate byte-exact rebuild.\n'
+          Path('build/release-body.md').write_text(text)
+          PY
+      - name: Publish preview with checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: gh release create "$RELEASE_TAG" dist/release/* --verify-tag --prerelease --title "Vampyr $RELEASE_TAG — browser and native preview" --notes-file build/release-body.md

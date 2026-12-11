@@ -1,8 +1,10 @@
 name: Verify preservation and release packaging
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
 jobs:

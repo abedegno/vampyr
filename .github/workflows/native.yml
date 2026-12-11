@@ -1,13 +1,23 @@
 name: Native Free Pascal port
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
 jobs:
   linux:
-    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            arch: x86_64
+          - runner: ubuntu-24.04-arm
+            arch: arm64
+    runs-on: ${{ matrix.runner }}
     env:
       SDL2_PREFIX: ${{ github.workspace }}/build/sdl2
       LD_LIBRARY_PATH: ${{ github.workspace }}/build/sdl2/lib
@@ -28,7 +38,7 @@ jobs:
         run: python ports/freepascal/package.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: native-linux
+          name: native-linux-${{ matrix.arch }}
           path: dist/*-linux-*.zip
           if-no-files-found: error
   windows:
@@ -63,11 +73,19 @@ jobs:
         run: python ports/freepascal/package.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: native-windows
+          name: native-windows-x86_64
           path: dist/*-windows-*.zip
           if-no-files-found: error
   macos:
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            arch: arm64
+          - runner: macos-15-intel
+            arch: x86_64
+    runs-on: ${{ matrix.runner }}
     env:
       SDL2_PREFIX: ${{ github.workspace }}/build/sdl2
     steps:
@@ -85,6 +103,6 @@ jobs:
         run: python ports/freepascal/package.py
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: native-macos
+          name: native-macos-${{ matrix.arch }}
           path: dist/*-darwin-*.zip
           if-no-files-found: error

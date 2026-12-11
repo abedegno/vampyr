@@ -1,0 +1,35 @@
+name: Bug report
+description: Report a reproducible game, build or preservation problem.
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: v0.3.0, main commit, or live browser build
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      description: OS/device, architecture and browser/version if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include where you are in the game and the keys or touch controls used.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots, logs or save
+      description: Optional. Remove personal information before attaching a save or log.

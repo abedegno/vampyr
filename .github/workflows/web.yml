@@ -17,6 +17,7 @@ on:
       - 'ports/freepascal/tests/ega200-palette.csv'
       - '.github/workflows/web.yml'
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
 concurrency:
@@ -53,7 +54,7 @@ jobs:
           name: web-preview
           path: build/webassembly/site
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
           path: build/webassembly/site
   webkit-audio:
@@ -84,7 +85,7 @@ jobs:
             build/webassembly/touch-webkit-portrait.png
             build/webassembly/touch-webkit-landscape.png
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: [build, webkit-audio]
     runs-on: ubuntu-24.04
     permissions:

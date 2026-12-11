@@ -1,0 +1,15 @@
+name: Feature or portability request
+description: Suggest an improvement to the ports, tooling or documentation.
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: What problem would this solve? Include the platform or game behavior involved.
+    validations:
+      required: true
+  - type: textarea
+    id: preservation
+    attributes:
+      label: Relationship to the original game
+      description: Would this preserve existing behavior or introduce an intentional change?

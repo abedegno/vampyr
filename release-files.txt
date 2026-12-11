@@ -1,10 +1,20 @@
+.editorconfig
 .gitattributes
+.github/ISSUE_TEMPLATE/bug.yml
+.github/ISSUE_TEMPLATE/config.yml
+.github/ISSUE_TEMPLATE/feature.yml
+.github/actionlint.yaml
+.github/dependabot.yml
+.github/pull_request_template.md
 .github/workflows/native.yml
 .github/workflows/rebuild.yml
+.github/workflows/release.yml
 .github/workflows/verify.yml
 .github/workflows/web.yml
 .gitignore
 .gitmodules
+CHANGELOG.md
+CONTRIBUTING.md
 LICENSE.md
 Makefile
 README.md
@@ -61,6 +71,9 @@ assets/original/VCASTLE.MAP
 assets/original/WORLD.MAP
 docs/build.md
 docs/data-formats.md
+docs/images/gameplay.png
+docs/images/title.png
+docs/images/touch-controls.png
 docs/palette.md
 docs/provenance.md
 docs/releasing.md
@@ -150,6 +163,7 @@ ports/webassembly/web/style.css
 ports/webassembly/web/touch.js
 ports/webassembly/web/worker.js
 release-files.txt
+tests/test_package_release.py
 tests/test_release.py
 tools/Exhume/.github/dependabot.yml
 tools/Exhume/.github/workflows/ci.yml
@@ -733,4 +747,6 @@ tools/Exhume/tools/verified_snapshot.py
 tools/Exhume/tools/verify.py
 tools/Exhume/tools/webcheck.mjs
 tools/Exhume/tools/widths.py
+tools/package_release.py
 tools/release.py
+tools/update_release_inventory.py

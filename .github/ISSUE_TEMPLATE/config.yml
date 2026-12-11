@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Play in your browser
+    url: https://abedegno.github.io/vampyr/
+    about: Try the current WebAssembly preview with keyboard or touch controls.
