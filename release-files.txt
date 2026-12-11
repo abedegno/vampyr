@@ -74,6 +74,9 @@ docs/data-formats.md
 docs/images/gameplay.png
 docs/images/title.png
 docs/images/touch-controls.png
+docs/images/vampyr-social-banner-prompt.md
+docs/images/vampyr-social-banner.jpg
+docs/images/vampyr-social-banner.png
 docs/palette.md
 docs/provenance.md
 docs/releasing.md
