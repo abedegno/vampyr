@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node test.mjs && node audio.test.mjs",
-    "test:webkit": "node audio.test.mjs --webkit"
+    "test": "node test.mjs && node audio.test.mjs && node touch.test.mjs",
+    "test:webkit": "node audio.test.mjs --webkit && node touch.test.mjs --webkit"
   },
   "dependencies": {
     "@bjorn3/browser_wasi_shim": "0.4.2",

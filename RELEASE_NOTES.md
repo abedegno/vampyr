@@ -14,9 +14,11 @@ worker, using original assets and a small indexed BGI browser adapter.
   64 palette inputs read back from the original Turbo Pascal driver.
 - Safari playback audio-session selection and Sound-toggle recovery after audio
   suspension, with real PCM checks in Chromium and touch-profile WebKit.
+- On-screen movement, prompt/command keys and phone text entry, with portrait and
+  landscape touch-only gameplay tests and safe skill-key repeat cancellation.
 
 The byte-matching Turbo Pascal reference and published native `v0.2.0` preview
-remain unchanged. Other browsers, touch controls and a complete browser story
+remain unchanged. Other browsers and a complete browser story
 playthrough remain additional validation work.
 
 # 0.2.0: native Free Pascal preview

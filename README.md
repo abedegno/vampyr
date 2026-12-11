@@ -83,7 +83,8 @@ The main branch contains the native port; `v0.1.0` remains the preservation base
 The shared Pascal gameplay also compiles to WebAssembly, with original assets,
 browser graphics/audio and persistent DOS-compatible saves. See the
 [browser build and test guide](ports/webassembly/README.md). The proof of concept
-is tested through character creation, movement, saving and reloading in Chromium;
+is tested through character creation, movement, saving and reloading in Chromium
+and a WebKit iPhone profile. On-screen controls support keyboard-free play;
 a complete browser story playthrough and other browsers remain unverified.
 
 ## Releases

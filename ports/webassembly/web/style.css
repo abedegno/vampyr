@@ -1,3 +1,49 @@
 /* SPDX-License-Identifier: MIT */
 :root{color-scheme:dark;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;background:#111016;color:#e9e1d4}
+[hidden]{display:none!important}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 body{margin:0;padding:24px}main{max-width:1120px;margin:auto}header{text-align:center;padding:12px 0 24px}.eyebrow{font-size:12px;color:#aaa09a;letter-spacing:.08em}h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(48px,9vw,88px);letter-spacing:.08em;color:#c8a365;margin:8px 0 0}.subtitle{margin:0;color:#b9ada0;font-family:Georgia,serif;font-size:20px}.game{border:1px solid #524336;background:#080809;padding:12px}canvas{display:block;width:100%;height:auto;aspect-ratio:8/5;image-rendering:pixelated;background:#000;outline-offset:4px}.toolbar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:14px}button,.import{font:inherit;font-size:13px;background:#29232a;color:#eee1cb;border:1px solid #776148;border-radius:3px;padding:9px 13px;cursor:pointer}button:hover,.import:hover{background:#42343a}button:disabled{opacity:.45;cursor:default}.toolbar>label{font-size:13px}.import input{display:none}#status{font-size:12px;color:#c8bfae;margin-bottom:0;min-height:1.3em}.controls{font-size:13px;line-height:1.9}.note,footer,details{font-size:12px;line-height:1.7;color:#a69e97}a{color:#c8a365}details{border-top:1px solid #393038;padding:12px 0}pre{white-space:pre-wrap;max-height:240px;overflow:auto;color:#c8bfae}footer{padding:16px 0 12px}
+
+/* On-screen keys remain outside the original game picture. */
+.touch-controls{border-top:1px solid #524336;padding-top:14px;margin-top:12px}
+.touch-controls fieldset{border:0;padding:0;margin:0;min-width:0}
+.touch-controls button{min-height:44px;min-width:44px;padding:7px;font-size:12px;touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;scroll-margin-top:250px}
+.touch-controls button:active{background:#6b5035;border-color:#d4b681}
+.touch-controls small{display:block;font-size:10px;line-height:1.3;color:#b9ada0}
+.touch-main{display:grid;grid-template-columns:minmax(140px,1fr) minmax(140px,1fr);gap:12px;align-items:center}
+.dpad{display:grid;grid-template-columns:repeat(3,minmax(44px,1fr));grid-template-rows:repeat(3,48px);gap:5px;max-width:230px;margin:auto;width:100%}
+.dpad .up{grid-column:2;grid-row:1}.dpad .left{grid-column:1;grid-row:2}.dpad .center{grid-column:2;grid-row:2}.dpad .right{grid-column:3;grid-row:2}.dpad .down{grid-column:2;grid-row:3}
+.dpad button:not(.center){font-size:25px;line-height:1}
+.touch-replies{display:grid;grid-template-columns:repeat(2,minmax(44px,1fr));gap:6px}
+.touch-quick,.touch-command-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.touch-quick{grid-template-columns:repeat(4,minmax(0,1fr));margin:10px 0 14px}
+.touch-help{font-size:11px;line-height:1.5;color:#b9ada0;margin:8px 0}
+#touch-text-form label{display:block;font-size:12px;margin-bottom:5px}
+.touch-text-row{display:flex;gap:8px}
+.touch-text-row input{font:inherit;font-size:16px;min-width:0;width:100%;padding:9px 10px;background:#161219;color:#eee1cb;border:1px solid #776148;border-radius:3px;scroll-margin-top:250px}
+.touch-text-row button{white-space:nowrap;min-width:88px}
+#touch-more{padding:4px 0 0;margin-top:10px}
+#touch-more summary{min-height:44px;display:list-item;align-content:center;color:#e9e1d4;cursor:pointer;touch-action:manipulation;scroll-margin-top:250px}
+.touch-letter-grid{display:grid;grid-template-columns:repeat(6,minmax(44px,1fr));gap:5px}
+.touch-letter-grid button{font-size:16px}
+.touch-enabled header{padding:4px 0 12px}.touch-enabled .eyebrow{display:none}.touch-enabled h1{font-size:42px;margin:0}.touch-enabled .subtitle{font-size:16px}
+.touch-enabled .game{display:flex;flex-direction:column}
+.touch-enabled .toolbar{order:-2;padding:0 0 10px;gap:8px}
+.touch-enabled .toolbar button,.touch-enabled .import{min-height:44px;box-sizing:border-box}
+.touch-enabled .toolbar>label:not(.import){min-height:44px;display:flex;align-items:center;gap:5px}
+.touch-enabled #status{order:-1;margin:0 0 10px}
+.touch-enabled .game-screen{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:#000;width:min(100%,calc((100svh - 280px)*1.6));margin-inline:auto}
+.touch-enabled.game-running header{display:none}
+@media(max-width:760px){
+  body{padding:12px}.game{padding:8px}
+  .touch-enabled .controls{display:none}
+  .touch-quick{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(orientation:landscape) and (max-height:600px){
+  .touch-enabled{padding:6px}.touch-enabled header{display:none}
+  .touch-enabled .game{padding:6px}
+  .touch-enabled .play-area{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:12px;align-items:start}
+  .touch-enabled .touch-controls{max-height:calc(100svh - 95px);overflow-y:auto;overscroll-behavior:contain;border-top:0;padding-top:0;margin-top:0}
+  .touch-enabled .touch-controls button,.touch-enabled .touch-text-row input,.touch-enabled #touch-more summary{scroll-margin-top:6px}
+  .touch-enabled .game-screen{align-self:start;width:min(100%,calc((100svh - 105px)*1.6))}
+}

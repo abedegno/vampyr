@@ -142,10 +142,12 @@ ports/webassembly/package-lock.json
 ports/webassembly/package.json
 ports/webassembly/test.mjs
 ports/webassembly/toolchain.lock.json
+ports/webassembly/touch.test.mjs
 ports/webassembly/web/graphics.js
 ports/webassembly/web/index.html
 ports/webassembly/web/main.js
 ports/webassembly/web/style.css
+ports/webassembly/web/touch.js
 ports/webassembly/web/worker.js
 release-files.txt
 tests/test_release.py

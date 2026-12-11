@@ -6,9 +6,44 @@
 <header><p class="eyebrow">Brian Weston &amp; Victor Shao · 1989–1990</p>
 <h1>Vampyr</h1><p class="subtitle">The Talisman of Invocation</p></header>
 <section class="game" aria-label="Vampyr game">
-<canvas id="screen" width="640" height="200" tabindex="0" aria-label="Game display. Use the keyboard to play."></canvas>
+<div class="play-area">
+<div class="game-screen"><canvas id="screen" width="640" height="200" tabindex="0" aria-label="Game display. Use touch controls or a keyboard to play."></canvas></div>
+<section id="touch-controls" class="touch-controls" aria-label="Touch controls" hidden>
+<fieldset id="touch-keys" disabled><legend class="sr-only">Game keys</legend>
+<div class="touch-main">
+<div class="dpad" role="group" aria-label="Movement">
+<button type="button" class="up" data-key="ArrowUp" aria-label="Move up">↑</button>
+<button type="button" class="left" data-key="ArrowLeft" aria-label="Move left">←</button>
+<button type="button" class="center" data-key="Enter" aria-label="Enter / wait">Enter<small>wait</small></button>
+<button type="button" class="right" data-key="ArrowRight" aria-label="Move right">→</button>
+<button type="button" class="down" data-key="ArrowDown" aria-label="Move down">↓</button>
+</div>
+<div class="touch-replies" role="group" aria-label="Replies and skills">
+<button type="button" data-key="Y">Yes (Y)</button><button type="button" data-key="N">No (N)</button>
+<button type="button" data-key=" " aria-label="Continue / Space">Continue<small>Space</small></button><button type="button" data-key="Escape">Esc</button>
+<button type="button" data-key="+" data-repeat aria-label="Increase skill">+</button><button type="button" data-key="-" data-repeat aria-label="Decrease skill">−</button>
+<button type="button" data-key="+" data-count="10">+10</button><button type="button" data-key="Backspace" aria-label="Backspace">⌫</button>
+</div></div>
+<p class="touch-help">Tap arrows to move. Hold + / − to repeat.</p>
+<div class="touch-quick" role="group" aria-label="Common commands">
+<button type="button" data-key="C">Create (C)</button><button type="button" data-key="J">Journey (J)</button>
+<button type="button" data-key="E">Enter place (E)</button><button type="button" data-key="S">Save / swap (S)</button>
+</div>
+<form id="touch-text-form">
+<label for="touch-text">Name or amount</label>
+<div class="touch-text-row"><input id="touch-text" type="text" maxlength="10" pattern="[ -~]*" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-describedby="touch-text-help"><button type="submit">Type text</button></div>
+<p class="touch-help" id="touch-text-help">Type text, then tap Enter to confirm.</p>
+</form>
+<details id="touch-more"><summary>Commands &amp; keys</summary>
+<div id="touch-commands" class="touch-command-grid" role="group" aria-label="Game commands"></div>
+<p class="touch-help">Letter and number keys for menus, races, spells and items.</p>
+<div id="touch-letters" class="touch-letter-grid" role="group" aria-label="Letter and number keys"></div>
+</details>
+</fieldset></section>
+</div>
 <div class="toolbar"><button id="start">Start game</button><label><input id="sound" type="checkbox" checked> Sound</label>
-<button id="export" disabled>Export save</button><label class="import">Import save<input id="import" type="file" accept=".sav,.SAV"></label></div>
+<button id="export" disabled>Export save</button><label class="import">Import save<input id="import" type="file" accept=".sav,.SAV"></label>
+<button id="touch-toggle" aria-expanded="false" aria-controls="touch-controls">Touch controls</button></div>
 <p id="status" role="status">Ready to begin.</p></section>
 <p class="controls"><b>C</b> create · <b>J</b> journey · <b>Arrows</b> move · <b>+</b>/<b>−</b>/<b>Enter</b> allocate skills · <b>S</b> save · <b>Q</b>, then <b>Y</b> quit</p>
 <p class="note">Progress is stored in this browser when you save in the game. Export a copy to keep it elsewhere. Original DOS saves are supported.</p>

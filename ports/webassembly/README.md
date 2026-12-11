@@ -28,8 +28,10 @@ python3 ports/webassembly/build.py
 python3 -m http.server 8080 --directory build/webassembly/site
 ```
 
-Open `http://localhost:8080/`, select **Start game**, and play with the keyboard.
-Click the game display to restore keyboard focus after using the page controls.
+Open `http://localhost:8080/` and select **Start game**. Phones/tablets and narrow
+windows show on-screen controls automatically. The **Touch controls** button
+shows or hides them on any device. A hardware keyboard still works; click the
+game display to restore its focus after using the page controls.
 The native game controls apply: **C** to create, **J** to journey, arrows to move,
 **S** to save on the overworld, and **Q**, then **Y**, to quit.
 
@@ -72,7 +74,29 @@ If Safari pauses audio after an interruption, turn Sound off and on to resume
 the existing audio context without restarting the game.
 Browser shortcuts involving Command/Alt are left available. The game display
 captures arrows, DOS control letters, Enter, Escape, Backspace and Tab while
-focused. A physical keyboard is currently required; touch controls are pending.
+focused.
+
+## Touch controls
+
+- The directional pad sends one move per tap. Its **Enter / wait** key also
+  confirms typed input and passes a turn where the game expects that.
+- **Yes**, **No**, **Continue / Space**, **Esc** and **Backspace** handle prompts.
+- Hold **+** or **−** to repeat during skill allocation; **+10** types ten plus
+  presses. Repeating stops on release, cancellation, page blur, hiding the panel
+  or game exit. Direction buttons do not repeat automatically.
+- **Create**, **Journey**, **Enter place** and **Save / swap** are quick keys.
+  **Commands & keys** contains the other commands and all letters/numbers for
+  races, spells, equipment and menus. Keys retain their original contextual
+  meanings: C, for example, creates at the title, casts in combat or climbs
+  walls during exploration.
+- For a name or numeric amount, use the **Name or amount** field and **Type text**,
+  then tap **Enter / wait** when the game needs confirmation. Typing deliberately
+  does not append Enter: doing so could consume an extra turn in other prompts.
+
+Controls are outside the original picture. The display stays visible while
+scrolling the portrait controls; short landscape windows use a scrolling side
+panel. Touch targets are at least 44 CSS pixels. Controls are disabled before
+startup and after exit. No game rules, assets or save formats are changed.
 
 ## Verification
 
@@ -80,7 +104,7 @@ focused. A physical keyboard is currently required; touch controls are pending.
 python3 ports/webassembly/build.py
 # Auto-detects local Chrome/Chromium, or set BROWSER_EXECUTABLE explicitly:
 npm --prefix ports/webassembly test
-# Optional WebKit audio checks (requires its browser download):
+# Optional WebKit audio and touch checks (requires its browser download):
 node ports/webassembly/node_modules/playwright-core/cli.js install webkit
 npm --prefix ports/webassembly run test:webkit
 ```
@@ -93,6 +117,9 @@ The browser checks exercise the actual compiled game with real keyboard events:
 - A real file download of the exact 77-byte save and importing a changed player.
 - Rejection of a truncated import without replacing the valid save.
 - Audio startup from a user gesture and live mute/unmute.
+- Touch-only character creation, text entry, skill allocation, directional
+  movement, confirmation prompts, saving and quitting in portrait/landscape.
+- Single-tap safety, no implicit Enter from text entry and repeat cancellation.
 
 The additional audio regression suite observes real PCM samples after the
 game's output gain, rather than only checking oscillator settings. WebKit tests
@@ -108,10 +135,10 @@ automation starts the same worker with fast delays and a fixed random seed;
 normal play uses the game's original delays. The audio scenario uses normal
 timing and browser user activation.
 
-Gameplay validation uses Chromium, with additional WebKit audio validation.
-Full Firefox/Safari gameplay, a complete browser story
-playthrough, touch controls and broader browser compatibility remain additional
-work. Native and browser versions use Free Pascal arithmetic/random facilities;
+Gameplay smoke tests run in Chromium and a WebKit iPhone profile, including
+touch controls. Full Firefox/Safari gameplay, a complete browser story
+playthrough and broader browser compatibility remain additional work.
+Native and browser versions use Free Pascal arithmetic/random facilities;
 neither claims the DOS executable's instruction or random-stream identity.
 
 ## Source and notices

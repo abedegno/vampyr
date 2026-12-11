@@ -1,4 +1,5 @@
 // SPDX-License-Identifier: MIT
+import {TouchControls} from './touch.js';
 const $=selector=>document.querySelector(selector),canvas=$('#screen'),context=canvas.getContext('2d');
 const storageKey='vampyr.player.v1';
 let worker=null,audio=null,oscillator=null,gain=null,lastSave=null,currentHz=0;
@@ -30,6 +31,7 @@ async function start(options={}){
       if(!oscillator){oscillator=audio.createOscillator();oscillator.type='square';gain=audio.createGain();gain.gain.value=0;oscillator.connect(gain).connect(audio.destination);oscillator.start();}
     }
     game.mode='loading';game.input=null;game.error=null;game.text=[];$('#transcript').textContent='';
+    touch.setEnabled(false);
     $('#start').disabled=true;$('#import').disabled=true;status('Loading the original game…');
     worker=new Worker('./worker.js',{type:'module'});
     worker.onmessage=({data})=>{
@@ -37,7 +39,7 @@ async function start(options={}){
       else if(data.type==='text'){
         game.text.push(data.text);if(game.text.length>2000)game.text.splice(0,1000);
         $('#transcript').textContent=game.text.slice(-100).join('\n');
-      }else if(data.type==='ready'){game.mode='running';status('Use C to create a character, or J to continue.');}
+      }else if(data.type==='ready'){game.mode='running';touch.setEnabled(true);status('Use C to create a character, or J to continue.');}
       else if(data.type==='input'){game.input=data.mode;}
       else if(data.type==='save')updateSave(data.bytes);
       else if(data.type==='sound')frequency(data.frequency);
@@ -51,6 +53,7 @@ async function start(options={}){
   }catch(error){finish(error.message);}
 }
 function finish(error){
+  touch.setEnabled(false);
   frequency(0);worker?.terminate();worker=null;game.mode=error?'error':'stopped';game.error=error;
   $('#start').disabled=false;$('#start').textContent='Start game';$('#import').disabled=false;
   status(error?'Game stopped: '+error:'Game closed. Your saved progress is kept in this browser.');
@@ -64,7 +67,15 @@ function bytesForKey(event){
   if(event.key.length===1&&event.key.charCodeAt(0)<=255&&!event.metaKey&&!event.altKey)return[event.key.charCodeAt(0)];
   return[];
 }
-canvas.addEventListener('keydown',event=>{const bytes=bytesForKey(event);if(worker&&bytes.length){event.preventDefault();worker.postMessage({type:'keys',bytes});}});
+function sendBytes(bytes){
+  if(!worker||game.mode!=='running'||!bytes.length)return false;
+  worker.postMessage({type:'keys',bytes});return true;
+}
+const touch=new TouchControls($('#touch-controls'),{
+  send:keys=>sendBytes(keys.flatMap(key=>bytesForKey({key:key.startsWith('Ctrl+')?key.slice(5):key,ctrlKey:key.startsWith('Ctrl+')}))),
+  focusGame:()=>canvas.focus({preventScroll:true}),
+});
+canvas.addEventListener('keydown',event=>{if(sendBytes(bytesForKey(event)))event.preventDefault();});
 $('#start').onclick=()=>start();
 $('#sound').onchange=async()=>{
   try{

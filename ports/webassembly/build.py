@@ -44,7 +44,7 @@ exports WebAsyncData name 'web_async_data';
         '--enable-bulk-memory','--enable-sign-ext','--enable-reference-types','--asyncify',
         '--pass-arg=asyncify-imports@vampyr.vp_delay,vampyr.vp_keypressed,vampyr.vp_readkey',
         '-o',str(site/'vampyr.wasm')],check=True)
-    for name in ['index.html','main.js','worker.js','graphics.js','style.css']:
+    for name in ['index.html','main.js','worker.js','graphics.js','touch.js','style.css']:
         shutil.copy2(PORT/'web'/name,site/name)
     runtime=site/'vendor';runtime.mkdir(exist_ok=True)
     shutil.copytree(PORT/'node_modules/@bjorn3/browser_wasi_shim/dist',runtime/'wasi',dirs_exist_ok=True)
@@ -82,10 +82,10 @@ exports WebAsyncData name 'web_async_data';
         (FPC/'rtl/COPYING.FPC','Free-Pascal-runtime.txt'),
         (FPC/'rtl/COPYING.txt','Free-Pascal-LGPL.txt')]:shutil.copy2(source,licenses/name)
     # A newly deployed page must not load an older cached palette adapter.
-    tagged=[site/name for name in ['index.html','main.js','worker.js','graphics.js','style.css','vampyr.wasm','font.bin','assets.json']]
+    tagged=[site/name for name in ['index.html','main.js','worker.js','graphics.js','touch.js','style.css','vampyr.wasm','font.bin','assets.json']]
     tagged+=sorted(runtime.rglob('*.js'))+sorted(runtime.rglob('*.mjs'))
     tag=hashlib.sha256(b''.join(path.read_bytes()for path in tagged)).hexdigest()[:16]
-    for path in [site/'main.js',site/'worker.js',*runtime.rglob('*.js'),*runtime.rglob('*.mjs')]:
+    for path in [site/'main.js',site/'worker.js',site/'touch.js',*runtime.rglob('*.js'),*runtime.rglob('*.mjs')]:
         text=path.read_text()
         text=re.sub(r"(['\"])(\./[^'\"]+\.(?:js|mjs|wasm|json|bin))\1",lambda match:match[1]+match[2]+'?v='+tag+match[1],text)
         path.write_text(text)
