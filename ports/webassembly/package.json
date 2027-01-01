@@ -11,7 +11,7 @@
     "asyncify-wasm": "1.2.1"
   },
   "devDependencies": {
-    "binaryen": "132.0.0",
+    "binaryen": "134.0.0",
     "playwright-core": "1.65.0",
     "puppeteer-core": "26.1.0"
   }
